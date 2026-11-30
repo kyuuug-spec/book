@@ -481,22 +481,46 @@ def collect_kyobo(book, overall, children):
         "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
     }
 
-    # 상품 상세에 명시된 주간 베스트 순위를 보조 출처로 사용
-    if out["overallRank"] is None or out["childrenRank"] is None:
-        try:
-            soup = BeautifulSoup(get(url).text, "html.parser")
-            for a in soup.select('a[href*="/bestseller/online/weekly"]'):
-                label = text_clean(a.get_text(" ", strip=True))
-                for key, pattern in (
-                    ("overallRank", r"국내도서\s*([\d,]+)\s*위"),
-                    ("childrenRank", r"어린이\s*\(초등\)\s*([\d,]+)\s*위"),
-                ):
-                    m = re.search(pattern, label)
-                    if m and out[key] is None:
-                        out[key] = positive_rank(m.group(1))
+    # 상세 페이지에 표시된 명시적 순위를 우선 수집
+    patterns = (
+        ("overallRank", r"(?:국내도서|종합)\s*([\d,]+)\s*위"),
+        ("childrenRank", r"어린이\s*(?:\(\s*초등\s*\))?\s*([\d,]+)\s*위"),
+    )
+    def read_badges(labels):
+        for label in labels:
+            for key, pattern in patterns:
+                m = re.search(pattern, text_clean(label))
+                if m:
+                    rank = positive_rank(m.group(1))
+                    if rank:
+                        out[key] = rank
                         out[key + "Source"] = "product_weekly_badge"
+    try:
+        soup = BeautifulSoup(get(url).text, "html.parser")
+        read_badges([el.get_text(" ", strip=True) for el in soup.select("a, .prod_best, .prod_best_list, .prod_best_item, [class*='best_rank']")])
+    except Exception as e:
+        print(f"[kyobo detail HTML] {pid}: {e}")
+    if any(out.get(k + "Source") != "product_weekly_badge" for k, _ in patterns):
+        try:
+            from selenium.webdriver.support.ui import WebDriverWait
+            d = get_driver()
+            d.get(url)
+            js = """
+                return Array.from(document.querySelectorAll('a, .prod_best, .prod_best_list, .prod_best_item, [class*="best_rank"]'))
+                  .filter(e => e.getClientRects().length)
+                  .map(e => e.innerText).filter(t => t && t.length < 300);
+            """
+            try:
+                WebDriverWait(d, 10).until(lambda x: any(re.search(p, text_clean(t)) for t in (x.execute_script(js) or []) for _, p in patterns))
+            except Exception:
+                pass
+            read_badges(d.execute_script(js) or [])
         except Exception as e:
-            print(f"[kyobo detail rank] {pid}: {e}")
+            print(f"[kyobo detail rendered] {pid}: {e}")
+    for key, _ in patterns:
+        if out.get(key) is not None:
+            out.setdefault(key + "Source", "weekly_list")
+    print(f"[kyobo detail rank] {pid}: {out.get('overallRank')} / {out.get('childrenRank')}")
 
     # 상단 JSON
     try:
