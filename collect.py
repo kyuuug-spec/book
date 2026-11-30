@@ -481,6 +481,23 @@ def collect_kyobo(book, overall, children):
         "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
     }
 
+    # 상품 상세에 명시된 주간 베스트 순위를 보조 출처로 사용
+    if out["overallRank"] is None or out["childrenRank"] is None:
+        try:
+            soup = BeautifulSoup(get(url).text, "html.parser")
+            for a in soup.select('a[href*="/bestseller/online/weekly"]'):
+                label = text_clean(a.get_text(" ", strip=True))
+                for key, pattern in (
+                    ("overallRank", r"국내도서\s*([\d,]+)\s*위"),
+                    ("childrenRank", r"어린이\s*\(초등\)\s*([\d,]+)\s*위"),
+                ):
+                    m = re.search(pattern, label)
+                    if m and out[key] is None:
+                        out[key] = positive_rank(m.group(1))
+                        out[key + "Source"] = "product_weekly_badge"
+        except Exception as e:
+            print(f"[kyobo detail rank] {pid}: {e}")
+
     # 상단 JSON
     try:
         j = get(f"https://product.kyobobook.co.kr/api/gw/pdt/v2/product/component/{pid}/top").json()
