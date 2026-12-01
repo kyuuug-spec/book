@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -196,7 +196,7 @@
         },
         {
           "name": "칠곡",
-          "stock": 5,
+          "stock": 4,
           "address": "대구광역시 북구 동암로 104, 3층"
         },
         {
@@ -205,8 +205,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 37,
-      "onlineStock": 2,
+      "storeStockTotal": 36,
+      "onlineStock": 1,
       "likeCount": 398,
       "flags": {
         "mdChoice": true,
@@ -405,7 +405,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -611,7 +611,7 @@
         }
       ],
       "storeStockTotal": 20,
-      "onlineStock": 7,
+      "onlineStock": 6,
       "likeCount": 38,
       "flags": {
         "mdChoice": true,
@@ -804,7 +804,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1181,7 +1181,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1586,7 +1586,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1982,7 +1982,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2113,7 +2113,7 @@
         },
         {
           "name": "평촌",
-          "stock": 1,
+          "stock": 0,
           "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
         },
         {
@@ -2187,7 +2187,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 34,
+      "storeStockTotal": 33,
       "onlineStock": 11,
       "likeCount": 29,
       "flags": {
@@ -2378,7 +2378,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2777,7 +2777,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3182,7 +3182,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3299,7 +3299,7 @@
         },
         {
           "name": "송도",
-          "stock": 0,
+          "stock": 1,
           "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
         },
         {
@@ -3393,7 +3393,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 61,
+      "storeStockTotal": 62,
       "onlineStock": 44,
       "likeCount": 19,
       "flags": {
@@ -3593,7 +3593,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3709,7 +3709,7 @@
         },
         {
           "name": "인천",
-          "stock": 3,
+          "stock": 2,
           "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
         },
         {
@@ -3798,8 +3798,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 43,
-      "onlineStock": 8,
+      "storeStockTotal": 42,
+      "onlineStock": 6,
       "likeCount": 55,
       "flags": {
         "mdChoice": true,
@@ -3998,7 +3998,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4204,7 +4204,7 @@
         }
       ],
       "storeStockTotal": 51,
-      "onlineStock": 3,
+      "onlineStock": 0,
       "likeCount": 39,
       "flags": {
         "mdChoice": true,
@@ -4369,7 +4369,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4581,7 +4581,7 @@
         }
       ],
       "storeStockTotal": 58,
-      "onlineStock": 0,
+      "onlineStock": 19,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4761,7 +4761,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -4942,7 +4942,7 @@
         },
         {
           "name": "전주",
-          "stock": 7,
+          "stock": 6,
           "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
         },
         {
@@ -4966,8 +4966,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 69,
-      "onlineStock": 5,
+      "storeStockTotal": 68,
+      "onlineStock": 23,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -5105,7 +5105,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5311,7 +5311,7 @@
         }
       ],
       "storeStockTotal": 73,
-      "onlineStock": 15,
+      "onlineStock": 13,
       "likeCount": 24,
       "flags": {
         "mdChoice": true,
@@ -5510,7 +5510,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5722,7 +5722,7 @@
         }
       ],
       "storeStockTotal": 114,
-      "onlineStock": 43,
+      "onlineStock": 40,
       "likeCount": 15,
       "flags": {
         "mdChoice": true,
@@ -5921,7 +5921,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -5958,7 +5958,7 @@
         },
         {
           "name": "강남",
-          "stock": 27,
+          "stock": 26,
           "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
         },
         {
@@ -6063,7 +6063,7 @@
         },
         {
           "name": "평촌",
-          "stock": 15,
+          "stock": 13,
           "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
         },
         {
@@ -6137,8 +6137,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 399,
-      "onlineStock": 16,
+      "storeStockTotal": 396,
+      "onlineStock": 115,
       "likeCount": 17,
       "flags": {
         "mdChoice": true,
@@ -6342,7 +6342,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6554,7 +6554,7 @@
         }
       ],
       "storeStockTotal": 75,
-      "onlineStock": 54,
+      "onlineStock": 53,
       "likeCount": 3,
       "flags": {
         "mdChoice": true,
@@ -6667,7 +6667,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-01T17:07:15+09:00",
+    "t": "2026-12-01T22:10:32+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -6864,7 +6864,7 @@
         },
         {
           "name": "천안",
-          "stock": 7,
+          "stock": 1,
           "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
         },
         {
@@ -6878,8 +6878,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 108,
-      "onlineStock": 72,
+      "storeStockTotal": 102,
+      "onlineStock": 70,
       "likeCount": 12,
       "flags": {
         "mdChoice": true,
