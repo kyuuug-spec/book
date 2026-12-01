@@ -682,7 +682,7 @@ def dedicated_reviews(store, book):
     unique_rows = {}
     for row in rows:
         if row.get("content"):
-            unique_rows[(row.get("id"), row.get("date"), row["content"])] = row
+            unique_rows[(row.get("id"), row.get("type"), row.get("date"), row["content"])] = row
     return list(unique_rows.values())
 
 def save_reviews(book, snap):
@@ -699,7 +699,7 @@ def save_reviews(book, snap):
             merged = {}
             for row in rows + previous.get(store, []):
                 if row.get("content"):
-                    key = (row.get("date"), row["content"])
+                    key = (row.get("type"), row.get("date"), row["content"])
                     if key not in merged:
                         merged[key] = row
             result[store] = list(merged.values())
