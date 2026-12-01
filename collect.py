@@ -695,7 +695,14 @@ def save_reviews(book, snap):
             rows = dedicated_reviews(store, book)
             if not rows and (snap.get(store, {}).get("reviewCount") or 0)>0:
                 raise ValueError("Review count positive but no review bodies parsed")
-            result[store] = rows
+            # Keep previously collected review bodies when the public endpoint is paginated.
+            merged = {}
+            for row in rows + previous.get(store, []):
+                if row.get("content"):
+                    key = (row.get("date"), row["content"])
+                    if key not in merged:
+                        merged[key] = row
+            result[store] = list(merged.values())
         except Exception as e:
             result[store] = previous.get(store, [])
             result["errors"][store] = str(e)
