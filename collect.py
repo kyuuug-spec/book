@@ -533,6 +533,20 @@ def collect_kyobo(book, overall, children):
     except Exception:
         pass
 
+    # Related books and review statistics: independent public endpoints.
+    try:
+        barcode = info.get("cmdtCode")
+        if barcode:
+            related = get(f"https://product.kyobobook.co.kr/api/ai/picks-bought-together?barcode={quote(str(barcode))}&ejk_gb=KOR&size=10", referer=url).json()
+            out["boughtTogether"] = [{"title": x.get("book_nm"), "author": x.get("author_nm"), "id": x.get("sale_cmdtid")} for x in (related.get("persona") or []) if isinstance(x, dict) and x.get("book_nm")]
+    except Exception as e:
+        out["relatedError"] = str(e)
+    try:
+        stats = get(f"https://product.kyobobook.co.kr/api/gw/shrd/review/Statistics?saleCmdtid={pid}&saleCmdtids={pid}", referer=url).json().get("data") or {}
+        out["reviewStats"] = {k: stats.get(k) for k in ("whlRevwCont", "buyRevwNumc", "revwRvgrAvg", "revwRvgrNumc1", "revwRvgrNumc2", "revwRvgrNumc3", "revwRvgrNumc4")}
+    except Exception as e:
+        out["reviewStatsError"] = str(e)
+
     # 실제 렌더링된 Klover 리뷰
     try:
         out["reviews"] = selenium_reviews("kyobo", url, limit=5)
