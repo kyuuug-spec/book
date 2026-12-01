@@ -95,7 +95,7 @@ def compact_history_snapshot(snap):
     }
 
 def rewrite_history(new_rows, now, keep_days=90):
-    """기존의 큰 상세 스냅샷을 작은 지표 행으로 압축하고 최근 기간만 보관."""
+    """기존 상세 스냅샷을 보존하고 새 지표 행을 추가."""
     cutoff = datetime.min.replace(tzinfo=KST)  # preserve existing historical dates
     kept = {}
 
@@ -113,8 +113,7 @@ def rewrite_history(new_rows, now, keep_days=90):
                         dt = dt.replace(tzinfo=KST)
                     if dt < cutoff:
                         continue
-                    small = compact_history_snapshot(row)
-                    kept[(book, t)] = small
+                    kept[(book, t)] = row
                 except Exception:
                     continue
 
@@ -496,7 +495,7 @@ def collect_kyobo(book, overall, children):
             if label in ("국내도서", "종합", "국내도서 종합"):
                 out["overallRank"] = rank
                 out["overallRankSource"] = "weeklyBest API"
-            elif label in ("어린이", "어린이 종합", "어린이(초등)", "어린이(초등) 종합"):
+            elif label in ("어린이", "어린이 종합"):
                 out["childrenRank"] = rank
                 out["childrenRankSource"] = "weeklyBest API"
         review = info.get("review") or {}
