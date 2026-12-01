@@ -547,12 +547,6 @@ def collect_kyobo(book, overall, children):
     except Exception as e:
         out["reviewStatsError"] = str(e)
 
-    # 실제 렌더링된 Klover 리뷰
-    try:
-        out["reviews"] = selenium_reviews("kyobo", url, limit=5)
-    except Exception as e:
-        out["reviews"] = []
-        out["reviewContentError"] = f"{type(e).__name__}: {e}"
     return out
 
 def collect_yes24(book, overall, children):
@@ -605,33 +599,6 @@ def collect_yes24(book, overall, children):
     try: out["reviewScore"] = float(m.group(1)) if m else None
     except: out["reviewScore"] = None
 
-    # 먼저 리뷰 모듈, 실패 시 Selenium
-    reviews = []
-    try:
-        sortno = "001001016"
-        m = re.search(r'goodsSortNo["\']?\s*[:=]\s*["\']([0-9]+)', h, re.I)
-        if m: sortno = m.group(1)
-        params = f"goodsSortNo={sortno}&resourceKeyGb=01&goodsStateGb=02&goodsSetYn=N&Sort=1&PageNumber=1"
-        review_url = f"https://www.yes24.com/Product/CommunityModules/GoodsReviewList/{gid}?{params}"
-        rh = get(review_url, referer=url).text
-        rsoup = BeautifulSoup(rh, "html.parser")
-        # 모듈 내 카드 단위 후보
-        for el in rsoup.select("li, .reviewInfoGrp, .review_cont, .reviewInfo, [class*='review']"):
-            txt = text_clean(el.get_text("\n", strip=True))
-            if len(txt) < 20 or len(txt) > 1500: continue
-            dm = re.search(r"(20\d{2}-\d{2}-\d{2})", txt)
-            if not dm: continue
-            body = re.sub(r"\s+", " ", txt)
-            key = re.sub(r"\W+", "", body)[:120]
-            if any(re.sub(r"\W+", "", x["content"])[:120] == key for x in reviews): continue
-            reviews.append({"author":"YES24 회원","date":dm.group(1),"content":body[:1000]})
-            if len(reviews) >= 5: break
-        if not reviews:
-            reviews = selenium_reviews("yes24", url, review_link=review_url, limit=5)
-    except Exception:
-        try: reviews = selenium_reviews("yes24", url, limit=5)
-        except Exception: reviews = []
-    out["reviews"] = reviews
     return out
 
 def collect_aladin(book, overall, children):
@@ -673,23 +640,70 @@ def collect_aladin(book, overall, children):
     try: out["reviewScore"] = float(m.group(1)) if m else None
     except: out["reviewScore"] = None
 
-    # 상품 페이지의 '리뷰(N)' 링크를 실제로 따라감
-    review_link = None
-    for a in soup.find_all("a", href=True):
-        label = text_clean(a.get_text(" ", strip=True))
-        if re.search(r"리뷰\s*\(\s*\d+\s*\)", label):
-            candidate = urljoin(url, a["href"])
-            if candidate.startswith(("https://", "http://")) and not a["href"].startswith("#"):
-                review_link = candidate
-                break
-
-    try:
-        out["reviews"] = selenium_reviews("aladin", url, review_link=review_link, limit=5)
-        out["reviewSourceUrl"] = review_link
-    except Exception as e:
-        out["reviews"] = []
-        out["reviewContentError"] = f"{type(e).__name__}: {e}"
     return out
+
+def dedicated_reviews(store, book):
+    rows = []
+    if store == "kyobo":
+        pid = book["kyobo"]
+        for page in range(1, 11):
+            data = get(f"https://product.kyobobook.co.kr/api/gw/shrd/review/list?page={page}&pageLimit=50&reviewSort=002&revwPatrCode=001&saleCmdtid={pid}").json()["data"]
+            items = data.get("reviewList") or []
+            for item in items:
+                body = text_clean(item.get("revwCntt"))
+                if body:
+                    rows.append(dict(id=str(item.get("revwNum")), content=body, date=str(item.get("cretDttm") or "")[:10], author=item.get("mmbrId"), score=item.get("revwRvgr")))
+            if len(items) < 50: break
+    elif store == "yes24":
+        gid = book["yes24"]
+        for page in range(1, 11):
+            url = f"https://www.yes24.com/Product/communityModules/GoodsReviewList/{gid}?goodsSetYn=N&Sort=1&PageNumber={page}"
+            soup = BeautifulSoup(get(url, referer=f"https://www.yes24.com/product/goods/{gid}").text, "html.parser")
+            cards = soup.select(".reviewInfoGrp")
+            for card in cards:
+                body = card.select_one(".reviewInfoBot.origin .review_cont, .review_cont")
+                date = card.select_one(".txt_date")
+                if body and date:
+                    rows.append(dict(content=text_clean(body.get_text(" ", strip=True)), date=date.get_text(strip=True)))
+            if not cards or not any(int(n)>page for n in re.findall(r"PageNumber=(\d+)", str(soup))): break
+    else:
+        aid = book["aladinItemId"]
+        for kind in ("MyReview", "CommentReview"):
+            for start in range(1, 1001, 100):
+                url = f"https://www.aladin.co.kr/ucl/shop/product/ajax/GetCommunityListAjax.aspx?ProductItemId={aid}&itemId={aid}&communitytype={kind}&nStart={start}&nEnd={start+99}&IsOrderTime=true&pageCount=100"
+                soup = BeautifulSoup(get(url, referer=f"https://www.aladin.co.kr/shop/wproduct.aspx?ItemId={aid}").text, "html.parser")
+                cards = soup.select(".hundred_list")
+                for card in cards:
+                    body = card.select_one('[id^="divPaper"], [id^="paperShort_"]')
+                    date = DATE_RE.search(card.get_text(" ", strip=True))
+                    if body and date:
+                        rows.append(dict(content=text_clean(body.get_text(" ", strip=True)), date=date.group(), type=kind))
+                if len(cards)<100: break
+    unique_rows = {}
+    for row in rows:
+        if row.get("content"):
+            unique_rows[(row.get("id"), row.get("date"), row["content"])] = row
+    return list(unique_rows.values())
+
+def save_reviews(book, snap):
+    path = DATA / "reviews" / (book["id"] + ".json")
+    path.parent.mkdir(exist_ok=True)
+    previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    result = {"updated": snap["t"], "errors": {}}
+    for store in ("kyobo", "yes24", "aladin"):
+        try:
+            rows = dedicated_reviews(store, book)
+            if not rows and (snap.get(store, {}).get("reviewCount") or 0)>0:
+                raise ValueError("Review count positive but no review bodies parsed")
+            result[store] = rows
+        except Exception as e:
+            result[store] = previous.get(store, [])
+            result["errors"][store] = str(e)
+        if store in snap:
+            snap[store]["reviews"] = result[store][:5]
+            if store in result["errors"]:
+                snap[store]["reviewContentError"] = result["errors"][store]
+    path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
 
 def main():
     DATA.mkdir(exist_ok=True)
@@ -759,6 +773,7 @@ def main():
             if info is not None:
                 for field in ("overallRank", "childrenRank"):
                     info[field + "Status"] = ("reported_unverified" if info.get(field) is not None else "not_verified")
+        save_reviews(b, snap)
         latest[b["id"]] = snap
         history_rows.append(snap)
         time.sleep(.18)
