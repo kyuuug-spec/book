@@ -256,6 +256,7 @@ function renderAll(){
     </section>
 
     <section class="panel"><h3>교보문고 매장별 재고</h3><div style="max-height:220px;overflow:auto"><table class="review-table"><tbody>${(s.kyobo?.stores||[]).map(x=>`<tr><td>${esc(x.name)}</td><td>${fmt(x.stock)}</td></tr>`).join('')}</tbody></table></div><div class="small-note">${esc(s.kyobo?.inventoryError||'')}</div></section>
+    <section class="panel"><h3>교보문고 함께 구매한 도서</h3><div>${(s.kyobo?.boughtTogether||[]).map(x=>`<div>${esc(x.title)} · ${esc(x.author||"")}</div>`).join("")||"수집된 연관 도서 없음"}</div></section>
     <section class="middle">
       <div class="panel">
         <div class="panel-title"><h3>추이 그래프</h3><div class="tabs">
