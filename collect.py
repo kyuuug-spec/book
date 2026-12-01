@@ -694,7 +694,11 @@ def save_reviews(book, snap):
         try:
             rows = dedicated_reviews(store, book)
             if not rows and (snap.get(store, {}).get("reviewCount") or 0)>0:
-                raise ValueError("Review count positive but no review bodies parsed")
+                if store == "kyobo":
+                    # Try the public rendered review section if the dedicated endpoint is empty.
+                    rows = selenium_reviews(store, snap[store]["url"], limit=5)
+                if not rows:
+                    raise ValueError("Review count positive but no review bodies parsed")
             # Keep previously collected review bodies when the public endpoint is paginated.
             merged = {}
             for row in rows + previous.get(store, []):
