@@ -96,7 +96,7 @@ def compact_history_snapshot(snap):
 
 def rewrite_history(new_rows, now, keep_days=90):
     """기존의 큰 상세 스냅샷을 작은 지표 행으로 압축하고 최근 기간만 보관."""
-    cutoff = now - timedelta(days=keep_days)
+    cutoff = datetime.min.replace(tzinfo=KST)  # preserve existing historical dates
     kept = {}
 
     if HISTORY_PATH.exists():
@@ -481,52 +481,24 @@ def collect_kyobo(book, overall, children):
         "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
     }
 
-    # 상세 페이지에 표시된 명시적 순위를 우선 수집
-    patterns = (
-        ("overallRank", r"(?:국내도서|종합)\s*([\d,]+)\s*위"),
-        ("childrenRank", r"어린이\s*(?:\(\s*초등\s*\))?\s*([\d,]+)\s*위"),
-    )
-    def read_badges(labels):
-        for label in labels:
-            for key, pattern in patterns:
-                m = re.search(pattern, text_clean(label))
-                if m:
-                    rank = positive_rank(m.group(1))
-                    if rank:
-                        out[key] = rank
-                        out[key + "Source"] = "product_weekly_badge"
-    try:
-        soup = BeautifulSoup(get(url).text, "html.parser")
-        read_badges([el.get_text(" ", strip=True) for el in soup.select("a, .prod_best, .prod_best_list, .prod_best_item, [class*='best_rank']")])
-    except Exception as e:
-        print(f"[kyobo detail HTML] {pid}: {e}")
-    if any(out.get(k + "Source") != "product_weekly_badge" for k, _ in patterns):
-        try:
-            from selenium.webdriver.support.ui import WebDriverWait
-            d = get_driver()
-            d.get(url)
-            js = """
-                return Array.from(document.querySelectorAll('a, .prod_best, .prod_best_list, .prod_best_item, [class*="best_rank"]'))
-                  .filter(e => e.getClientRects().length)
-                  .map(e => e.innerText).filter(t => t && t.length < 300);
-            """
-            try:
-                WebDriverWait(d, 10).until(lambda x: any(re.search(p, text_clean(t)) for t in (x.execute_script(js) or []) for _, p in patterns))
-            except Exception:
-                pass
-            read_badges(d.execute_script(js) or [])
-        except Exception as e:
-            print(f"[kyobo detail rendered] {pid}: {e}")
-    for key, _ in patterns:
-        if out.get(key) is not None:
-            out.setdefault(key + "Source", "weekly_list")
-    print(f"[kyobo detail rank] {pid}: {out.get('overallRank')} / {out.get('childrenRank')}")
-
     # 상단 JSON
     try:
         j = get(f"https://product.kyobobook.co.kr/api/gw/pdt/v2/product/component/{pid}/top").json()
         top = (((j or {}).get("data") or {}).get("top") or {})
         info = top.get("info") or {}
+        out["rank"] = []
+        for item in info.get("weeklyBest") or []:
+            label = str(item.get("label") or "").strip()
+            rank = positive_rank(item.get("rank"))
+            if not rank:
+                continue
+            out["rank"].append({"label": label, "rank": rank})
+            if label in ("국내도서", "종합", "국내도서 종합"):
+                out["overallRank"] = rank
+                out["overallRankSource"] = "weeklyBest API"
+            elif "어린이" in label:
+                out["childrenRank"] = rank
+                out["childrenRankSource"] = "weeklyBest API"
         review = info.get("review") or {}
         out["reviewCount"] = as_int(review.get("count"))
         try: out["reviewScore"] = float(review.get("score")) if review.get("score") is not None else None
@@ -536,7 +508,7 @@ def collect_kyobo(book, overall, children):
 
     # 재고
     try:
-        j = get(f"https://product.kyobobook.co.kr/api/gw/pdt/product/{pid}/location-inventory").json()
+        j = get(f"https://product.kyobobook.co.kr/api/gw/pdt/v2/product/{pid}/location-inventory").json()
         stores = []
         for group in (j.get("data") or []):
             for s in (group.get("list") or []):
@@ -555,6 +527,9 @@ def collect_kyobo(book, overall, children):
         p = (j.get("data") or {})
         info = p.get("info") or {}
         out["onlineStock"] = as_int(info.get("realInvnQntt"))
+        policy = p.get("policy") or {}
+        out["likeCount"] = as_int(policy.get("likeCount"))
+        out["flags"] = {k: policy.get(k) for k in ("mdChoice", "soldout", "reStock", "todayBook", "limitSale", "coupon")}
     except Exception:
         pass
 
@@ -581,6 +556,22 @@ def collect_yes24(book, overall, children):
         "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
     }
 
+    out["rank"] = []
+    for cat in unique(re.findall(r"BestSellerRank_Book/\d+/\?categoryNumber=(\d+)", h, re.I)):
+        try:
+            module = get(f"https://www.yes24.com/Product/addModules/BestSellerRank_Book/{gid}/?categoryNumber={cat}&FreePrice=N", referer=url).text
+            for el in BeautifulSoup(module, "html.parser").select(".gd_best"):
+                label = text_clean(el.get_text(" ", strip=True))
+                out.setdefault("rankText", []).append(label)
+                for name, n in re.findall(r"([가-힣() ]+?)\s*([\d,]+)위", label):
+                    name = name.strip()
+                    rank = positive_rank(n)
+                    if rank:
+                        out["rank"].append({"label": name, "rank": rank})
+                        if "어린이" in name: out["childrenRank"] = rank
+                        elif "종합" in name or "국내도서" in name: out["overallRank"] = rank
+        except Exception as e:
+            out["rankError"] = str(e)
     m = re.search(r"판매지수\s*([\d,]+)", t)
     out["salesIndex"] = as_int(m.group(1)) if m else None
 
@@ -647,6 +638,15 @@ def collect_aladin(book, overall, children):
     m = re.search(r"(?:Sales\s*Point|세일즈포인트)\s*:?\s*([\d,]+)", t, re.I)
     out["salesPoint"] = as_int(m.group(1)) if m else None
 
+    head = t.split("기본정보", 1)[0][:20000]
+    out["rank"] = []
+    for name, period, n in re.findall(r"([가-힣A-Za-z0-9/ ]{1,20}?)\s*(주간|월간)\s*([\d,]+)위", head):
+        rank = positive_rank(n)
+        if rank:
+            out["rank"].append({"label": name.strip(), "period": period, "rank": rank})
+            if period == "주간":
+                if "어린이" in name: out["childrenRank"] = rank
+                elif "종합" in name or "국내도서" in name: out["overallRank"] = rank
     m = re.search(r"100자평\s*\(\s*([\d,]+)\s*\)\s*리뷰\s*\(\s*([\d,]+)\s*\)", t)
     if m:
         out["commentCount"] = as_int(m.group(1))
@@ -702,11 +702,11 @@ def main():
         BOOKS_PATH.write_text(json.dumps(books, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     print("[RANK] Kyobo")
-    ko, kc = kyobo_rank_maps(books)
+    ko, kc = {}, {}  # explicit product API only
     print("[RANK] YES24")
-    yo, yc = yes24_rank_maps(books)
+    yo, yc = {}, {}  # no inferred ranks
     print("[RANK] Aladin")
-    ao, ac = aladin_rank_maps(books)
+    ao, ac = {}, {}  # no inferred ranks
 
     now = datetime.now(KST).replace(microsecond=0)
     history_rows = []
