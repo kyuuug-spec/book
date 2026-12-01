@@ -259,36 +259,12 @@ def kyobo_rank_maps(books):
     return scan("https://store.kyobobook.co.kr/bestseller/online/weekly/domestic"), scan("https://store.kyobobook.co.kr/bestseller/online/weekly/domestic/42")
 
 def yes24_rank_maps(books):
-    ids = [b.get("yes24") for b in books]
-    patterns = [r'/Product/Goods/(\d+)']
-    overall = crawl_rank(
-        ids,
-        lambda p: f"https://www.yes24.com/Product/Category/BestSeller?categoryNumber=001&pageNumber={p}&pageSize=120",
-        patterns, 12
-    )
-    children = crawl_rank(
-        ids,
-        lambda p: f"https://www.yes24.com/Product/Category/BestSeller?categoryNumber=001001016&pageNumber={p}&pageSize=120",
-        patterns, 12
-    )
-    return overall, children
+    # Product rank module supplies explicit ranks; generic link order is not evidence.
+    return {}, {}
 
 def aladin_rank_maps(books):
-    ids = [b.get("aladinItemId") for b in books]
-    patterns = [r'wproduct\.aspx\?ItemId=(\d+)']
-    overall = crawl_rank(
-        ids,
-        lambda p: ("https://www.aladin.co.kr/shop/common/wbest.aspx?"
-                   f"BestType=Bestseller&BranchType=1&CID=0&page={p}&cnt=100"),
-        patterns, 20
-    )
-    children = crawl_rank(
-        ids,
-        lambda p: ("https://www.aladin.co.kr/shop/common/wbest.aspx?"
-                   f"BestType=Bestseller&BranchType=1&CID=1108&page={p}&cnt=100"),
-        patterns, 20
-    )
-    return overall, children
+    # Only explicitly labelled weekly ranks on product pages are accepted.
+    return {}, {}
 
 # ---------- Selenium: 공개 리뷰 본문 ----------
 _DRIVER = None
