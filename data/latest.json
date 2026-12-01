@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -405,7 +405,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -804,7 +804,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1181,7 +1181,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1189,7 +1189,7 @@
       "id": "S000221142533",
       "url": "https://product.kyobobook.co.kr/detail/S000221142533",
       "overallRank": null,
-      "childrenRank": 916,
+      "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
       "rank": [
         {
@@ -1197,7 +1197,6 @@
           "rank": 916
         }
       ],
-      "childrenRankSource": "weeklyBest API",
       "reviewCount": 30,
       "reviewScore": 10.0,
       "stores": [
@@ -1465,7 +1464,7 @@
         "revwRvgrNumc4": 30
       },
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "id": "17752614",
@@ -1592,7 +1591,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1988,7 +1987,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2384,7 +2383,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2783,7 +2782,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3188,7 +3187,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3196,7 +3195,7 @@
       "id": "S000220616258",
       "url": "https://product.kyobobook.co.kr/detail/S000220616258",
       "overallRank": null,
-      "childrenRank": 750,
+      "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
       "rank": [
         {
@@ -3204,7 +3203,6 @@
           "rank": 750
         }
       ],
-      "childrenRankSource": "weeklyBest API",
       "reviewCount": 47,
       "reviewScore": 10.0,
       "stores": [
@@ -3472,7 +3470,7 @@
         "revwRvgrNumc4": 46
       },
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "id": "17682955",
@@ -3599,7 +3597,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -4004,7 +4002,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4375,7 +4373,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4383,7 +4381,7 @@
       "id": "S000217006715",
       "url": "https://product.kyobobook.co.kr/detail/S000217006715",
       "overallRank": null,
-      "childrenRank": 994,
+      "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
       "rank": [
         {
@@ -4391,7 +4389,6 @@
           "rank": 994
         }
       ],
-      "childrenRankSource": "weeklyBest API",
       "reviewCount": 65,
       "reviewScore": 10.0,
       "stores": [
@@ -4659,7 +4656,7 @@
         "revwRvgrNumc4": 52
       },
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "id": "16335985",
@@ -4767,7 +4764,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5141,7 +5138,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5546,7 +5543,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5554,7 +5551,7 @@
       "id": "S000220339967",
       "url": "https://product.kyobobook.co.kr/detail/S000220339967",
       "overallRank": null,
-      "childrenRank": 930,
+      "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
       "rank": [
         {
@@ -5562,7 +5559,6 @@
           "rank": 930
         }
       ],
-      "childrenRankSource": "weeklyBest API",
       "reviewCount": 65,
       "reviewScore": 10.0,
       "stores": [
@@ -5830,7 +5826,7 @@
         "revwRvgrNumc4": 63
       },
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "id": "17379754",
@@ -5957,7 +5953,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -5965,7 +5961,7 @@
       "id": "S000221936389",
       "url": "https://product.kyobobook.co.kr/detail/S000221936389",
       "overallRank": 521,
-      "childrenRank": 22,
+      "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
       "rank": [
         {
@@ -5978,7 +5974,6 @@
         }
       ],
       "overallRankSource": "weeklyBest API",
-      "childrenRankSource": "weeklyBest API",
       "reviewCount": 19,
       "reviewScore": 9.5,
       "stores": [
@@ -6246,7 +6241,7 @@
         "revwRvgrNumc4": 16
       },
       "overallRankStatus": "reported_unverified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "id": "17904855",
@@ -6378,7 +6373,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6386,7 +6381,7 @@
       "id": "S000222070747",
       "url": "https://product.kyobobook.co.kr/detail/S000222070747",
       "overallRank": null,
-      "childrenRank": 594,
+      "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
       "rank": [
         {
@@ -6394,7 +6389,6 @@
           "rank": 594
         }
       ],
-      "childrenRankSource": "weeklyBest API",
       "reviewCount": 0,
       "reviewScore": 0.0,
       "stores": [
@@ -6662,7 +6656,7 @@
         "revwRvgrNumc4": 0
       },
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": []
     },
     "yes24": {
@@ -6703,7 +6697,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-02T06:52:11+09:00",
+    "t": "2026-12-02T07:39:07+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -6711,7 +6705,7 @@
       "id": "S000221804123",
       "url": "https://product.kyobobook.co.kr/detail/S000221804123",
       "overallRank": null,
-      "childrenRank": 342,
+      "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
       "rank": [
         {
@@ -6719,7 +6713,6 @@
           "rank": 342
         }
       ],
-      "childrenRankSource": "weeklyBest API",
       "reviewCount": 23,
       "reviewScore": 10.0,
       "stores": [
@@ -6987,7 +6980,7 @@
         "revwRvgrNumc4": 22
       },
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "id": "17829809",
