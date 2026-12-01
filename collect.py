@@ -514,11 +514,11 @@ def collect_kyobo(book, overall, children):
             for s in (group.get("list") or []):
                 stores.append({
                     "name": s.get("strName"),
-                    "stock": as_int(s.get("realInvnQntt")) or 0,
+                    "stock": as_int(s.get("realInvnQntt")),
                     "address": text_clean(s.get("strAdrs") or ""),
                 })
         out["stores"] = stores
-        out["storeStockTotal"] = sum(x["stock"] for x in stores)
+        out["storeStockTotal"] = sum(x["stock"] for x in stores) if stores and all(x["stock"] is not None for x in stores) else None
     except Exception as e:
         out["inventoryError"] = str(e)
 
@@ -530,12 +530,12 @@ def collect_kyobo(book, overall, children):
         policy = p.get("policy") or {}
         out["likeCount"] = as_int(policy.get("likeCount"))
         out["flags"] = {k: policy.get(k) for k in ("mdChoice", "soldout", "reStock", "todayBook", "limitSale", "coupon")}
-    except Exception:
-        pass
+    except Exception as e:
+        out["productError"] = str(e)
 
     # Related books and review statistics: independent public endpoints.
     try:
-        barcode = info.get("cmdtCode")
+        barcode = isbn
         if barcode:
             related = get(f"https://product.kyobobook.co.kr/api/ai/picks-bought-together?barcode={quote(str(barcode))}&ejk_gb=KOR&size=10", referer=url).json()
             out["boughtTogether"] = [{"title": x.get("book_nm"), "author": x.get("author_nm"), "id": x.get("sale_cmdtid")} for x in (related.get("persona") or []) if isinstance(x, dict) and x.get("book_nm")]
