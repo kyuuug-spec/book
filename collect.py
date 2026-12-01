@@ -496,7 +496,7 @@ def collect_kyobo(book, overall, children):
             if label in ("국내도서", "종합", "국내도서 종합"):
                 out["overallRank"] = rank
                 out["overallRankSource"] = "weeklyBest API"
-            elif "어린이" in label:
+            elif label in ("어린이", "어린이 종합", "어린이(초등)", "어린이(초등) 종합"):
                 out["childrenRank"] = rank
                 out["childrenRankSource"] = "weeklyBest API"
         review = info.get("review") or {}
@@ -576,8 +576,8 @@ def collect_yes24(book, overall, children):
                     rank = positive_rank(n)
                     if rank:
                         out["rank"].append({"label": name, "rank": rank})
-                        if "어린이" in name: out["childrenRank"] = rank
-                        elif "종합" in name or "국내도서" in name: out["overallRank"] = rank
+                        if name in ("어린이", "어린이 종합"): out["childrenRank"] = rank
+                        elif name in ("종합", "국내도서", "국내도서 종합"): out["overallRank"] = rank
         except Exception as e:
             out["rankError"] = str(e)
     m = re.search(r"판매지수\s*([\d,]+)", t)
@@ -626,8 +626,8 @@ def collect_aladin(book, overall, children):
         if rank:
             out["rank"].append({"label": name.strip(), "period": period, "rank": rank})
             if period == "주간":
-                if "어린이" in name: out["childrenRank"] = rank
-                elif "종합" in name or "국내도서" in name: out["overallRank"] = rank
+                if name.strip() in ("어린이", "어린이 종합"): out["childrenRank"] = rank
+                elif name.strip() in ("종합", "국내도서", "국내도서 종합"): out["overallRank"] = rank
     m = re.search(r"100자평\s*\(\s*([\d,]+)\s*\)\s*리뷰\s*\(\s*([\d,]+)\s*\)", t)
     if m:
         out["commentCount"] = as_int(m.group(1))
