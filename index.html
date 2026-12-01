@@ -218,10 +218,11 @@ function svgChart(b){
   [0,Math.floor(rows.length/2),rows.length-1].forEach(i=>{const d=new Date(rows[i].t);s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}</text>`});
   s+=`</svg>`;return s;
 }
+let comparisonOpen=false;
 function comparison(){
  const fields=[['kyobo','overallRank','교보 종합'],['kyobo','childrenRank','교보 어린이'],['yes24','overallRank','YES24 종합'],['yes24','childrenRank','YES24 어린이'],['aladin','overallRank','알라딘 종합'],['aladin','childrenRank','알라딘 어린이'],['yes24','salesIndex','판매지수'],['aladin','salesPoint','Sales Point']];
  const rows=[...filteredBooks()].sort((a,b)=>{if(sortField==='title')return a.title.localeCompare(b.title,'ko');const [k,f]=sortField.split('.');const av=num(snap(a)[k]?.[f]),bv=num(snap(b)[k]?.[f]);return av===null?1:bv===null?-1:f.includes('Rank')?av-bv:bv-av;});
- return `<section class="panel"><div class="panel-title"><h3>전체 도서 비교</h3><select id="compareSort"><option value="title">도서명</option>${fields.map(([k,f,l])=>`<option value="${k}.${f}" ${sortField===k+'.'+f?'selected':''}>${l}</option>`).join('')}</select></div><div style="overflow:auto"><table class="review-table"><thead><tr><th>도서</th>${fields.map(x=>`<th>${x[2]}</th>`).join('')}</tr></thead><tbody>${rows.map(b=>`<tr><td><a href="#${encodeURIComponent(b.id)}">${esc(b.title)}</a></td>${fields.map(([k,f])=>`<td>${f.includes('Rank')?rank(snap(b)[k]?.[f]):fmt(snap(b)[k]?.[f])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
+ return `<details class="panel" id="comparisonPanel" ${comparisonOpen?"open":""}><summary style="cursor:pointer;font-weight:700">전체 도서 비교</summary><div class="panel-title" style="margin-top:12px;justify-content:flex-end"><select id="compareSort"><option value="title">도서명</option>${fields.map(([k,f,l])=>`<option value="${k}.${f}" ${sortField===k+'.'+f?'selected':''}>${l}</option>`).join('')}</select></div><div style="overflow:auto"><table class="review-table"><thead><tr><th>도서</th>${fields.map(x=>`<th>${x[2]}</th>`).join('')}</tr></thead><tbody>${rows.map(b=>`<tr><td><a href="#${encodeURIComponent(b.id)}">${esc(b.title)}</a></td>${fields.map(([k,f])=>`<td>${f.includes('Rank')?rank(snap(b)[k]?.[f]):fmt(snap(b)[k]?.[f])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
 }
 function renderAll(){
   renderBookList();
@@ -291,6 +292,7 @@ function renderAll(){
     <section class="panel" style="margin-top:12px"><h3>교보문고 함께 구매한 도서</h3><div>${(s.kyobo?.boughtTogether||[]).map(x=>`<div>${esc(x.title)} · ${esc(x.author||"")}</div>`).join("")||"수집된 연관 도서 없음"}</div></section>`;
   document.querySelectorAll('[data-m]').forEach(x=>x.onclick=()=>{metric=x.dataset.m;renderAll()});
   document.querySelectorAll('[data-days]').forEach(x=>x.onclick=()=>{days=Number(x.dataset.days);renderAll()});
+  $('#comparisonPanel').ontoggle=e=>{if(e.target.isConnected)comparisonOpen=e.target.open};
   $('#compareSort').onchange=e=>{sortField=e.target.value;renderAll()};
 }
 $('#search').addEventListener('input',renderBookList);
