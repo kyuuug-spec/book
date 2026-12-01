@@ -144,16 +144,22 @@ function deltaRank(cur,prev){
 }
 function summaryStats(){
   let rising=0,newReviews=0,collected=0;
+  const midnight=Math.floor((Date.now()+9*3600000)/86400000)*86400000-9*3600000;
   for(const b of books){
     const s=snap(b); if(s?.t)collected++;
-    const p=prevSnap(b,s?.t);
+    const p=prevSnap(b.id,s?.t);
     if(p){
       const pairs=[['kyobo','overallRank'],['yes24','overallRank'],['aladin','overallRank']];
       if(pairs.some(([k,f])=>num(s[k]?.[f])&&num(p[k]?.[f])&&num(s[k][f])<num(p[k][f]))) rising++;
-      for(const k of ['kyobo','yes24','aladin']){
-        const d=(num(s[k]?.reviewCount)||0)-(num(p[k]?.reviewCount)||0);
-        if(d>0)newReviews+=d;
-      }
+    }
+    if(!s?.t||Date.parse(s.t)<midnight)continue;
+    const rows=hist.filter(x=>x?.book===b.id&&x?.t&&Date.parse(x.t)<Date.parse(s.t)).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t));
+    for(const k of ['kyobo','yes24','aladin']){
+      const valid=x=>x?.[k]?.reviewCount!=null&&x[k].reviewCount!==''&&num(x[k].reviewCount)!==null&&!x[k].reviewCountError;
+      if(!valid(s))continue;
+      const prior=rows.filter(x=>valid(x)&&Date.parse(x.t)<=midnight);
+      const base=prior[prior.length-1]||rows.find(x=>valid(x)&&Date.parse(x.t)>=midnight);
+      if(base)newReviews+=Math.max(0,num(s[k].reviewCount)-num(base[k].reviewCount));
     }
   }
   return {rising,newReviews,collected};
@@ -237,7 +243,7 @@ function renderAll(){
     <section class="summary">
       <div class="sum-card"><div class="sum-icon i1">▣</div><div><div class="sum-k">모니터링 도서</div><div class="sum-v">${books.length}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i2">↗</div><div><div class="sum-k">순위 상승</div><div class="sum-v">${sum.rising}권</div></div></div>
-      <div class="sum-card"><div class="sum-icon i3">●</div><div><div class="sum-k">신규 리뷰</div><div class="sum-v">${sum.newReviews}건</div></div></div>
+      <div class="sum-card"><div class="sum-icon i3">●</div><div><div class="sum-k" title="한국 시간 자정 기준 리뷰 수 순증가분. 자정 이전 기록이 없으면 당일 첫 정상 기록 기준.">오늘 신규 리뷰</div><div class="sum-v">${sum.newReviews}건</div></div></div>
       <div class="sum-card"><div class="sum-icon i4">✓</div><div><div class="sum-k">오늘 수집 상태</div><div class="sum-v">${sum.collected?'정상':'대기'}</div></div></div>
     </section>
 
