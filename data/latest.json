@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -405,7 +405,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -804,7 +804,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1181,7 +1181,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1189,15 +1189,9 @@
       "id": "S000221142533",
       "url": "https://product.kyobobook.co.kr/detail/S000221142533",
       "overallRank": null,
-      "childrenRank": 879,
+      "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
-      "rank": [
-        {
-          "label": "어린이(초등)",
-          "rank": 879
-        }
-      ],
-      "childrenRankSource": "weeklyBest API",
+      "rank": [],
       "reviewCount": 30,
       "reviewScore": 10.0,
       "stores": [
@@ -1465,7 +1459,7 @@
         "revwRvgrNumc4": 30
       },
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "id": "17752614",
@@ -1586,7 +1580,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1792,7 +1786,7 @@
         }
       ],
       "storeStockTotal": 30,
-      "onlineStock": 18,
+      "onlineStock": 17,
       "likeCount": 42,
       "flags": {
         "mdChoice": true,
@@ -1982,7 +1976,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2188,7 +2182,7 @@
         }
       ],
       "storeStockTotal": 33,
-      "onlineStock": 11,
+      "onlineStock": 9,
       "likeCount": 29,
       "flags": {
         "mdChoice": true,
@@ -2378,7 +2372,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2584,7 +2578,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 24,
+      "onlineStock": 22,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -2777,7 +2771,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3182,7 +3176,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3394,7 +3388,7 @@
         }
       ],
       "storeStockTotal": 62,
-      "onlineStock": 44,
+      "onlineStock": 43,
       "likeCount": 19,
       "flags": {
         "mdChoice": true,
@@ -3593,7 +3587,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3998,7 +3992,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4344,7 +4338,7 @@
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=360975965",
       "itemId": "360975965",
       "overallRank": null,
-      "childrenRank": 29,
+      "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
       "salesPoint": 2905,
       "rank": [
@@ -4358,7 +4352,7 @@
       "reviewCount": 1,
       "reviewScore": null,
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "content": "1편도 넘나 재밌게 봐서 2편 나오길 기다리고 있었는데 역시나 기대만큼 재밌고 유익해요. 아이와 함께 보며 사자성어 익히기 좋습니다.",
@@ -4369,7 +4363,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4581,7 +4575,7 @@
         }
       ],
       "storeStockTotal": 58,
-      "onlineStock": 19,
+      "onlineStock": 16,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4761,7 +4755,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -4967,7 +4961,7 @@
         }
       ],
       "storeStockTotal": 68,
-      "onlineStock": 23,
+      "onlineStock": 22,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -5105,7 +5099,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5311,7 +5305,7 @@
         }
       ],
       "storeStockTotal": 73,
-      "onlineStock": 13,
+      "onlineStock": 12,
       "likeCount": 24,
       "flags": {
         "mdChoice": true,
@@ -5510,7 +5504,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5722,7 +5716,7 @@
         }
       ],
       "storeStockTotal": 114,
-      "onlineStock": 40,
+      "onlineStock": 38,
       "likeCount": 15,
       "flags": {
         "mdChoice": true,
@@ -5921,7 +5915,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -5943,7 +5937,7 @@
       ],
       "overallRankSource": "weeklyBest API",
       "childrenRankSource": "weeklyBest API",
-      "reviewCount": 18,
+      "reviewCount": 19,
       "reviewScore": 9.5,
       "stores": [
         {
@@ -6138,7 +6132,7 @@
         }
       ],
       "storeStockTotal": 396,
-      "onlineStock": 115,
+      "onlineStock": 113,
       "likeCount": 17,
       "flags": {
         "mdChoice": true,
@@ -6201,13 +6195,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 18,
-        "buyRevwNumc": 11,
+        "whlRevwCont": 19,
+        "buyRevwNumc": 12,
         "revwRvgrAvg": 9.5,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 1,
         "revwRvgrNumc3": 1,
-        "revwRvgrNumc4": 15
+        "revwRvgrNumc4": 16
       },
       "overallRankStatus": "reported_unverified",
       "childrenRankStatus": "reported_unverified",
@@ -6254,7 +6248,7 @@
       "url": "https://www.yes24.com/product/goods/200097678",
       "cover": "https://image.yes24.com/goods/200097678/XL",
       "overallRank": null,
-      "childrenRank": 42,
+      "childrenRank": null,
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [
         {
@@ -6269,7 +6263,7 @@
       "reviewCount": 31,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "content": "외계인의 시선으로 인간을 바라보고 탐구하는 모습을흥미진진한 이야기로 풀어지는 내용이라읽다보면 요 매력에 쏙 빠져들게되고안읽을수가 없어요 ㅎ20권의 주제는 바로 우정🩷학습만화와 글줄이 혼합된 읽기물형식이라신간나올때마다엄마도 기다리는 책인데요ㅎ혼자보다는 친구들과 어울려놀기를 좋아하고자신과 비슷한 친구에게 끌리며함께 보내는 시간에 따라... 더보기",
@@ -6297,7 +6291,7 @@
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406234319",
       "itemId": "406234319",
       "overallRank": null,
-      "childrenRank": 31,
+      "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
       "salesPoint": 7140,
       "rank": [
@@ -6311,7 +6305,7 @@
       "reviewCount": 18,
       "reviewScore": null,
       "overallRankStatus": "not_verified",
-      "childrenRankStatus": "reported_unverified",
+      "childrenRankStatus": "not_verified",
       "reviews": [
         {
           "content": "외계인의 시선으로 인간을 바라보고 탐구하는 모습을흥미진진한 이야기로 풀어지는 내용이라읽다보면 요 매력에 쏙 빠져들게되고안읽을수가 없어요 ㅎ20권의 주제는 바로 우정🩷학습만화와 글줄이 혼합된 읽기물형식이라 신간나올때마다엄마도 기다리는 책인데요ㅎ혼자보다는 친구들과 어울려놀기를 좋아하고자신과 비슷한 친구에게 끌리며함께 보내는 시간에 따라 우정의 깊이가 달라지기도하는 지구인심지어 우정은 장수의 비결이 되기도 한다는데요~~일원장의 과거 스토리 ~~아이들보다는 엄마가 더 많이 공감하면서 읽고 와닿는 부분이 많더라구요 :)ㅋㅋㅋ애둘이 엄마도 ... + 더보기",
@@ -6342,7 +6336,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6554,7 +6548,7 @@
         }
       ],
       "storeStockTotal": 75,
-      "onlineStock": 53,
+      "onlineStock": 49,
       "likeCount": 3,
       "flags": {
         "mdChoice": true,
@@ -6667,7 +6661,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-01T22:10:32+09:00",
+    "t": "2026-12-02T02:22:24+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -6879,7 +6873,7 @@
         }
       ],
       "storeStockTotal": 102,
-      "onlineStock": 70,
+      "onlineStock": 68,
       "likeCount": 12,
       "flags": {
         "mdChoice": true,
