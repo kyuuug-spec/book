@@ -71,7 +71,7 @@ button,input,select{font:inherit}
 </div>
 <script>
 const $=s=>document.querySelector(s);
-let books=[], latest={}, hist=[], metric='overallRank';
+let books=[], latest={}, hist=[], metric='overallRank', days=7, sortField='title';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const has=n=>n!==null&&n!==undefined&&n!==''&&Number.isFinite(Number(n));
@@ -163,7 +163,7 @@ function metricCard(label,val,sub='',d=''){
 function storeCard(cls,name,s,p,kind){
   const pp=p?.[kind]||{};
   let extra='';
-  if(kind==='kyobo') extra=metricCard('온라인 재고',fmt(s.onlineStock))+metricCard('매장 재고',fmt(s.storeStockTotal));
+  if(kind==='kyobo') extra=metricCard('온라인 재고',fmt(s.onlineStock))+metricCard('매장 재고',fmt(s.storeStockTotal))+metricCard('찜',fmt(s.likeCount))+metricCard('MD 추천',s.flags?.mdChoice===true?'추천':s.flags?.mdChoice===false?'없음':'–');
   if(kind==='yes24') extra=`<div class="metric wide"><div class="mk">판매지수</div><div class="mv">${fmt(s.salesIndex)}</div></div>`;
   if(kind==='aladin') extra=`<div class="metric wide"><div class="mk">Sales Point</div><div class="mv">${fmt(s.salesPoint)}</div></div>`;
   return `<section class="store">
@@ -185,7 +185,7 @@ function reviewArray(s){
   return arr.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,6);
 }
 function chartRows(b){
-  return hist.filter(x=>x?.book===b.id&&x?.t).sort((a,b)=>String(a.t).localeCompare(String(b.t))).slice(-30);
+  return hist.filter(x=>x?.book===b.id&&x?.t).sort((a,b)=>String(a.t).localeCompare(String(b.t))).filter(x=>days===0||Date.parse(x.t)>=Date.now()-days*86400000);
 }
 function metricValue(row,store){
   const x=row?.[store]||{};
@@ -205,7 +205,7 @@ function svgChart(b){
   const isRank=metric.includes('Rank');
   if(isRank){mn=Math.max(0,mn-5);mx+=5}else{mn=Math.max(0,mn-(mx-mn)*.08);mx+=(mx-mn)*.08}
   const x=i=>pad.l+i*(W-pad.l-pad.r)/Math.max(1,rows.length-1);
-  const y=v=>pad.t+(v-mn)*(H-pad.t-pad.b)/(mx-mn);
+  const y=v=>pad.t+(isRank?(v-mn):(mx-v))*(H-pad.t-pad.b)/(mx-mn);
   let s=`<svg viewBox="0 0 ${W} ${H}" class="chart">`;
   for(let i=0;i<4;i++){const yy=pad.t+i*(H-pad.t-pad.b)/3;s+=`<line class="gridline" x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}"/>`}
   stores.forEach(([k,c])=>{
@@ -217,6 +217,11 @@ function svgChart(b){
   [0,Math.floor(rows.length/2),rows.length-1].forEach(i=>{const d=new Date(rows[i].t);s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}</text>`});
   s+=`</svg>`;return s;
 }
+function comparison(){
+ const fields=[['kyobo','overallRank','교보 종합'],['kyobo','childrenRank','교보 어린이'],['yes24','overallRank','YES24 종합'],['yes24','childrenRank','YES24 어린이'],['aladin','overallRank','알라딘 종합'],['aladin','childrenRank','알라딘 어린이'],['yes24','salesIndex','판매지수'],['aladin','salesPoint','Sales Point']];
+ const rows=[...filteredBooks()].sort((a,b)=>{if(sortField==='title')return a.title.localeCompare(b.title,'ko');const [k,f]=sortField.split('.');const av=num(snap(a)[k]?.[f]),bv=num(snap(b)[k]?.[f]);return av===null?1:bv===null?-1:f.includes('Rank')?av-bv:bv-av;});
+ return `<section class="panel"><div class="panel-title"><h3>전체 도서 비교</h3><select id="compareSort"><option value="title">도서명</option>${fields.map(([k,f,l])=>`<option value="${k}.${f}" ${sortField===k+'.'+f?'selected':''}>${l}</option>`).join('')}</select></div><div style="overflow:auto"><table class="review-table"><thead><tr><th>도서</th>${fields.map(x=>`<th>${x[2]}</th>`).join('')}</tr></thead><tbody>${rows.map(b=>`<tr><td><a href="#${encodeURIComponent(b.id)}">${esc(b.title)}</a></td>${fields.map(([k,f])=>`<td>${f.includes('Rank')?rank(snap(b)[k]?.[f]):fmt(snap(b)[k]?.[f])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
+}
 function renderAll(){
   renderBookList();
   const b=selected();if(!b)return;
@@ -226,7 +231,7 @@ function renderAll(){
 
   $('#appBody').className='';
   $('#appBody').innerHTML=`
-    <div class="topline">◷ 마지막 업데이트&nbsp; <b>${dt?dt.toLocaleString('ko-KR'):'아직 수집 전'}</b></div>
+    <div class="topline"><a href="https://github.com/kyuuug-spec/book/actions" target="_blank" rel="noopener">수동 수집 / 실행 기록</a> · <button onclick="load()">새로고침</button> · ◷ 마지막 업데이트&nbsp; <b>${dt?dt.toLocaleString('ko-KR'):'아직 수집 전'}</b></div>
     <section class="summary">
       <div class="sum-card"><div class="sum-icon i1">▣</div><div><div class="sum-k">모니터링 도서</div><div class="sum-v">${books.length}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i2">↗</div><div><div class="sum-k">순위 상승</div><div class="sum-v">${sum.rising}권</div></div></div>
@@ -234,6 +239,8 @@ function renderAll(){
       <div class="sum-card"><div class="sum-icon i4">✓</div><div><div class="sum-k">오늘 수집 상태</div><div class="sum-v">${sum.collected?'정상':'대기'}</div></div></div>
     </section>
 
+    ${comparison()}
+    <div class="small-note">${['kyobo','yes24','aladin'].flatMap(k=>[s[k+'Error'],...Object.entries(s[k]||{}).filter(([f])=>f.endsWith('Error')).map(([f,v])=>k+' '+f+': '+v)]).filter(Boolean).map(esc).join(' · ')}</div>
     <section class="hero">
       <img class="hero-cover" src="${cover(b)}" onerror="this.style.visibility='hidden'">
       <div><h2>${esc(b.title)}</h2><div class="meta">ISBN ${esc(b.isbn)} · 아울북</div>
@@ -248,6 +255,7 @@ function renderAll(){
       ${storeCard('ah','알라딘',s.aladin||{},p,'aladin')}
     </section>
 
+    <section class="panel"><h3>교보문고 매장별 재고</h3><div style="max-height:220px;overflow:auto"><table class="review-table"><tbody>${(s.kyobo?.stores||[]).map(x=>`<tr><td>${esc(x.name)}</td><td>${fmt(x.stock)}</td></tr>`).join('')}</tbody></table></div><div class="small-note">${esc(s.kyobo?.inventoryError||'')}</div></section>
     <section class="middle">
       <div class="panel">
         <div class="panel-title"><h3>추이 그래프</h3><div class="tabs">
@@ -256,6 +264,7 @@ function renderAll(){
           <button class="tab ${metric==='sales'?'active':''}" data-m="sales">판매지수</button>
           <button class="tab ${metric==='reviews'?'active':''}" data-m="reviews">리뷰 수</button>
         </div></div>
+        <div class="tabs">${[7,30,90,0].map(d=>`<button class="tab ${days===d?'active':''}" data-days="${d}">${d?d+'일':'전체'}</button>`).join('')}</div>
         ${svgChart(b)}
         <div class="small-note">초록 교보문고 · 파랑 YES24 · 보라 알라딘</div>
       </div>
@@ -278,7 +287,9 @@ function renderAll(){
           <div class="review-text">“${esc(r.content||'')}”</div>
         </article>`).join(''):`<div class="empty">현재 수집된 리뷰 본문이 없습니다.</div>`}</div>
     </section>`;
-  document.querySelectorAll('.tab').forEach(x=>x.onclick=()=>{metric=x.dataset.m;renderAll()});
+  document.querySelectorAll('[data-m]').forEach(x=>x.onclick=()=>{metric=x.dataset.m;renderAll()});
+  document.querySelectorAll('[data-days]').forEach(x=>x.onclick=()=>{days=Number(x.dataset.days);renderAll()});
+  $('#compareSort').onchange=e=>{sortField=e.target.value;renderAll()};
 }
 $('#search').addEventListener('input',renderBookList);
 $('#series').addEventListener('change',renderBookList);
