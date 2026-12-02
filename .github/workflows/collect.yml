@@ -39,6 +39,11 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Validate collector syntax and book configuration
+        run: |
+          python -m py_compile collect.py
+          python -m json.tool books.json > /dev/null
+
       - name: Collect bookstore data
         env:
           PYTHONUNBUFFERED: "1"
