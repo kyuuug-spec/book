@@ -453,7 +453,7 @@ def collect_kyobo(book, overall, children):
         "id": pid, "url": url,
         "overallRank": positive_rank(overall),
         "childrenRank": positive_rank(children),
-        "rankBasis": "종합 주간 베스트 / 어린이(초등) 분야 베스트",
+        "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
     }
 
     # 상단 JSON
@@ -668,7 +668,7 @@ def save_reviews(book, snap):
     for store in ("kyobo", "yes24", "aladin"):
         try:
             rows = dedicated_reviews(store, book)
-            if not rows and (snap.get(store, {}).get("reviewCount") or 0)>0:
+            if not rows and ((snap.get(store, {}).get("reviewCount") or 0)>0 or (store == "aladin" and (snap.get(store, {}).get("commentCount") or 0)>0)):
                 if store == "kyobo":
                     # Try the public rendered review section if the dedicated endpoint is empty.
                     rows = selenium_reviews(store, snap[store]["url"], limit=5)
