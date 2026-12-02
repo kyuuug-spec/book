@@ -169,6 +169,12 @@ function summaryStats(){
 function metricCard(label,val,sub='',d=''){
   return `<div class="metric"><div class="mk">${label}</div><div class="mv">${val}${d}</div>${sub?`<div class="ms">${sub}</div>`:''}</div>`;
 }
+function rankStatus(s,field){
+  if(s[field+'Status']==='conflicting_source')return '원문 순위 충돌';
+  if(s[field]!=null)return '';
+  if(s.rankError||s.detailError)return '순위 수집 오류';
+  return '순위 미확인';
+}
 function storeCard(cls,name,s,p,kind){
   const pp=p?.[kind]||{};
   let extra='';
@@ -178,8 +184,8 @@ function storeCard(cls,name,s,p,kind){
   return `<section class="store">
     <div class="store-head ${cls}">${name}</div>
     <div class="metrics">
-      ${metricCard('종합 베스트',rank(s.overallRank),'',deltaRank(s.overallRank,pp.overallRank))}
-      ${metricCard('어린이 베스트',rank(s.childrenRank),'',deltaRank(s.childrenRank,pp.childrenRank))}
+      ${metricCard('종합 베스트',rank(s.overallRank),rankStatus(s,'overallRank'),deltaRank(s.overallRank,pp.overallRank))}
+      ${metricCard('어린이 베스트',rank(s.childrenRank),rankStatus(s,'childrenRank'),deltaRank(s.childrenRank,pp.childrenRank))}
       ${metricCard('리뷰 수',fmt(s.reviewCount))}
       ${metricCard('평점',has(s.reviewScore)?fmt(s.reviewScore):'–')}
       ${extra}
