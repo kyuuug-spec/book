@@ -120,7 +120,13 @@ def rewrite_history(new_rows, now, keep_days=90):
     for row in new_rows:
         small = compact_history_snapshot(row)
         if small.get("book") and small.get("t"):
-            kept[(small["book"], small["t"])] = small
+            key = (small["book"], small["t"])
+            # A retry at the same timestamp must not erase existing detail fields.
+            old = kept.get(key, {})
+            merged = {**old, **small}
+            for store in ("kyobo", "yes24", "aladin"):
+                merged[store] = {**(old.get(store) or {}), **(small.get(store) or {})}
+            kept[key] = merged
 
     rows = sorted(kept.values(), key=lambda x: (x.get("t") or "", x.get("book") or ""))
     with HISTORY_PATH.open("w", encoding="utf-8") as f:
