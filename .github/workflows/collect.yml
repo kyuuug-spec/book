@@ -3,8 +3,8 @@ name: collect-book-data
 on:
   workflow_dispatch:
   schedule:
-    # 3시간마다 37분에 자동 수집
-    - cron: "37 */3 * * *"
+    # 1시간마다 37분에 자동 수집
+    - cron: "37 * * * *"
   push:
     branches: [main]
     paths:
@@ -60,7 +60,7 @@ jobs:
             echo "No changes"
             exit 0
           fi
-          git commit -m "data: scheduled 3-hour update"
+          git commit -m "data: scheduled hourly update"
           # Rebase only after refreshing the branch at checkout; if another
           # writer changes data during collection, retry from current main.
           if ! git pull --rebase origin main; then
@@ -70,7 +70,7 @@ jobs:
             python collect.py
             git add books.json data/
             if ! git diff --cached --quiet; then
-              git commit -m "data: scheduled 3-hour update (fresh collection)"
+              git commit -m "data: scheduled hourly update (fresh collection)"
             fi
           fi
           git push origin main
