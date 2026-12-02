@@ -468,6 +468,8 @@ def collect_kyobo(book, overall, children):
         top = (((j or {}).get("data") or {}).get("top") or {})
         info = top.get("info") or {}
         out["rank"] = []
+        if "weeklyBest" not in info:
+            out["rankError"] = "Kyobo weeklyBest field missing from product API"
         for item in info.get("weeklyBest") or []:
             label = str(item.get("label") or "").strip()
             rank = positive_rank(item.get("rank"))
@@ -546,7 +548,10 @@ def collect_yes24(book, overall, children):
     }
 
     out["rank"] = []
-    for cat in unique(re.findall(r"BestSellerRank_Book/\d+/\?categoryNumber=(\d+)", h, re.I)):
+    categories = unique(re.findall(r"BestSellerRank_Book/\d+/\?categoryNumber=(\d+)", h, re.I))
+    if not categories:
+        out["rankError"] = "YES24 rank module reference not found"
+    for cat in categories:
         try:
             module = get(f"https://www.yes24.com/Product/addModules/BestSellerRank_Book/{gid}/?categoryNumber={cat}&FreePrice=N", referer=url).text
             for el in BeautifulSoup(module, "html.parser").select(".gd_best"):
