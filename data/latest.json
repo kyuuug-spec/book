@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -330,7 +330,7 @@
       ],
       "salesIndex": 8397,
       "reviewCount": 125,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -401,11 +401,12 @@
           "date": "2024-08-27",
           "type": "MyReview"
         }
-      ]
+      ],
+      "reviewContentError": "HTTPSConnectionPool(host='www.aladin.co.kr', port=443): Read timed out. (read timeout=25)"
     }
   },
   "literacy-2": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -417,7 +418,7 @@
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
       "reviewCount": 20,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -735,7 +736,7 @@
       ],
       "salesIndex": 3318,
       "reviewCount": 47,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -804,7 +805,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -816,7 +817,7 @@
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
       "reviewCount": 7,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -1117,7 +1118,7 @@
       "rank": [],
       "salesIndex": 2406,
       "reviewCount": 7,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1181,7 +1182,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1198,7 +1199,7 @@
         }
       ],
       "reviewCount": 30,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -1516,7 +1517,7 @@
       ],
       "salesIndex": 6468,
       "reviewCount": 70,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1591,7 +1592,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1603,7 +1604,7 @@
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
       "reviewCount": 27,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -1918,7 +1919,7 @@
       "rank": [],
       "salesIndex": 5082,
       "reviewCount": 26,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1987,7 +1988,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2314,7 +2315,7 @@
       "rank": [],
       "salesIndex": 2466,
       "reviewCount": 50,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -2383,7 +2384,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2395,7 +2396,7 @@
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
       "reviewCount": 30,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -2713,7 +2714,7 @@
       ],
       "salesIndex": 1932,
       "reviewCount": 52,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -2782,7 +2783,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -2794,7 +2795,7 @@
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
       "reviewCount": 70,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -3112,7 +3113,7 @@
       ],
       "salesIndex": 12612,
       "reviewCount": 44,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -3187,7 +3188,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3204,7 +3205,7 @@
         }
       ],
       "reviewCount": 47,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -3522,7 +3523,7 @@
       ],
       "salesIndex": 6834,
       "reviewCount": 66,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -3597,7 +3598,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3609,7 +3610,7 @@
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
       "reviewCount": 105,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -3927,7 +3928,7 @@
       ],
       "salesIndex": 6597,
       "reviewCount": 48,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -4002,7 +4003,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4014,7 +4015,7 @@
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
       "reviewCount": 80,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -4373,7 +4374,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4390,7 +4391,7 @@
         }
       ],
       "reviewCount": 65,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -4764,7 +4765,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -4776,7 +4777,7 @@
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
       "reviewCount": 59,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -5089,7 +5090,7 @@
       ],
       "salesIndex": 7725,
       "reviewCount": 9,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -5138,7 +5139,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5468,7 +5469,7 @@
       ],
       "salesIndex": 6996,
       "reviewCount": 22,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -5543,7 +5544,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5560,7 +5561,7 @@
         }
       ],
       "reviewCount": 65,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -5878,7 +5879,7 @@
       ],
       "salesIndex": 4380,
       "reviewCount": 57,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -5953,7 +5954,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6289,7 +6290,7 @@
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [
         {
-          "label": "베스트 어린이",
+          "label": "어린이",
           "rank": 40
         }
       ],
@@ -6298,7 +6299,7 @@
       ],
       "salesIndex": 17466,
       "reviewCount": 31,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "reported_unverified",
       "reviews": [
@@ -6324,56 +6325,10 @@
         }
       ]
     },
-    "aladin": {
-      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406234319",
-      "itemId": "406234319",
-      "overallRank": null,
-      "childrenRank": null,
-      "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 7160,
-      "rank": [
-        {
-          "label": "검색 어린이",
-          "period": "주간",
-          "rank": 33
-        }
-      ],
-      "commentCount": 1,
-      "reviewCount": 18,
-      "reviewScore": null,
-      "overallRankStatus": "not_verified",
-      "childrenRankStatus": "not_verified",
-      "reviews": [
-        {
-          "content": "외계인의 시선으로 인간을 바라보고 탐구하는 모습을흥미진진한 이야기로 풀어지는 내용이라읽다보면 요 매력에 쏙 빠져들게되고안읽을수가 없어요 ㅎ20권의 주제는 바로 우정🩷학습만화와 글줄이 혼합된 읽기물형식이라 신간나올때마다엄마도 기다리는 책인데요ㅎ혼자보다는 친구들과 어울려놀기를 좋아하고자신과 비슷한 친구에게 끌리며함께 보내는 시간에 따라 우정의 깊이가 달라지기도하는 지구인심지어 우정은 장수의 비결이 되기도 한다는데요~~일원장의 과거 스토리 ~~아이들보다는 엄마가 더 많이 공감하면서 읽고 와닿는 부분이 많더라구요 :)ㅋㅋㅋ애둘이 엄마도 ... + 더보기",
-          "date": "2026-11-30",
-          "type": "MyReview"
-        },
-        {
-          "content": "외계인의 눈에 비친 우리 인간의 모습은 어떨까?어린아이들에게 다소 생소할 수 있는 뇌과학을 외계인의 시선에서 재미있게 풀어낸 <정재승의 인간 탐구 보고서>. 어느덧 20권이 출간되었다. 이번 주제는 우정이다.아이들이 커가면서 친구 관계에 대한 고민도 하나둘씩 생기는 듯하다. 가끔 학교에서 친구와 싸웠다거나 특정 친구와 사이가 좋지 않다는 이야기를 듣곤 하는데, 그럴 때마다 엄마로서 이런저런 이야기를 해주기는 하지만 아이들이 얼마나 귀담아듣고 있을지는 모르겠다. ㅎㅎ엄마가 하는 이야기보다 재미있는 책을 통해 스스로 느끼는 ... + 더보기",
-          "date": "2026-11-25",
-          "type": "MyReview"
-        },
-        {
-          "content": "| 글 정재은| 그림 김현민| 기획 정재승 | 출판사 아울북 아이들이 좋아하는 시리즈 중 하나인 『정재승의 인간 탐구 보고서』가 드디어 20권으로 시즌 2를 완간했습니다. 1권부터 19권까지 모두 소장하고 있는 우리 집에서는 20권 역시 꼭 읽어야 할 필독 도서였는데요. 출간 소식을 듣자마자 서둘러 읽어보았습니다. 20권의 주제는 ‘우정’이에요. 많은 지구인은 혼자 살아가기보다 다른 사람들과 어울리며 함께하는 것을 좋아합니다. 하지만 그렇다고 아무나 친구가 되는 ... + 더보기",
-          "date": "2026-11-24",
-          "type": "MyReview"
-        },
-        {
-          "content": "​​내가 떠나 보낸 것도 아닌데내가 떠나온 것도 아닌데김광석의 <서른 즈음에>​ 살다 보니 사랑만큼 복잡하고 어려운 것이 우정이다. 사랑이든 우정이든 운 좋게 적절한 상대를 찾았다면 관계 유지를 위해 시간과 노력을 정성껏 들여야 한다. 그래서 나처럼 게으르고 혼자 잘 노는 사람은 자발적 외톨이가 되기도 한다. 결혼하고 아이를 낳기 전에는 나만 괜찮으면 그만이다였는데 학부모가 되니 우정에 대한 재정립이 필요했다. 때마침 아이들과 1권부터 재미있게 보고 있는 <정재승의 인간 탐구 보고서>의 신간이 우정에 대한 이야... + 더보기",
-          "date": "2026-11-24",
-          "type": "MyReview"
-        },
-        {
-          "content": "<정재승의 인간 탐구 보고서>는 큰아이가 좋아하는 책이다. 처음에는 <정재승의 인류 탐구 보고서>를 더 좋아했는데, 아이가 커 가면서 <인간 탐구 보고서>에 더 자주 손이 갔던 것 같다.작가는 외계인의 마음으로 인간 탐험을 즐겨 보라고 권한다. 그동안 감정과 기억, 감각, 호기심, 사춘기처럼 우리에게 익숙한 주제를 다뤄 온 시리즈는 20권에서 ‘우정’을 들여다본다. 아우레 탐사대는 지구인들의 행동을 관찰하고 그 이유를 보고서에 적는다. 우리에겐 익숙한 일도 외계인들의 눈에는 하나하나 궁금하다. 지구인... + 더보기",
-          "date": "2026-11-24",
-          "type": "MyReview"
-        }
-      ]
-    }
+    "aladinError": "ReadTimeout: HTTPSConnectionPool(host='www.aladin.co.kr', port=443): Read timed out. (read timeout=25)"
   },
   "future-science-4": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6390,7 +6345,7 @@
         }
       ],
       "reviewCount": 0,
-      "reviewScore": 0,
+      "reviewScore": 0.0,
       "stores": [
         {
           "name": "광화문",
@@ -6697,7 +6652,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-02T12:38:31+09:00",
+    "t": "2026-12-02T12:47:51+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -6714,7 +6669,7 @@
         }
       ],
       "reviewCount": 23,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "stores": [
         {
           "name": "광화문",
@@ -7032,7 +6987,7 @@
       ],
       "salesIndex": 4914,
       "reviewCount": 28,
-      "reviewScore": 10,
+      "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -7103,7 +7058,8 @@
           "date": "2026-11-09",
           "type": "MyReview"
         }
-      ]
+      ],
+      "reviewContentError": "HTTPSConnectionPool(host='www.aladin.co.kr', port=443): Read timed out. (read timeout=25)"
     }
   }
 }
