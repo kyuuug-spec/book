@@ -206,8 +206,8 @@ function chartRows(b){
 }
 function metricValue(row,store){
   const x=row?.[store]||{};
-  if(metric==='overallRank')return num(x.overallRank);
-  if(metric==='childrenRank')return num(x.childrenRank);
+  if(metric==='overallRank')return num(x.overallRank)>0&&x.overallRankStatus!=='conflicting_source'?num(x.overallRank):null;
+  if(metric==='childrenRank')return num(x.childrenRank)>0&&x.childrenRankStatus!=='conflicting_source'?num(x.childrenRank):null;
   if(metric==='reviews')return num(x.reviewCount);
   if(metric==='sales')return store==='yes24'?num(x.salesIndex):store==='aladin'?num(x.salesPoint):null;
   return null;
@@ -227,8 +227,9 @@ function svgChart(b){
   for(let i=0;i<4;i++){const yy=pad.t+i*(H-pad.t-pad.b)/3;s+=`<line class="gridline" x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}"/>`}
   stores.forEach(([k,c])=>{
     const pts=rows.map((r,i)=>[x(i),metricValue(r,k)]).filter(p=>p[1]!==null);
-    if(pts.length<2)return;
-    s+=`<polyline points="${pts.map(p=>`${p[0]},${y(p[1])}`).join(' ')}" fill="none" stroke="${c}" stroke-width="2.2"/>`;
+    let segment=[];
+    const flush=()=>{if(segment.length>1)s+=`<polyline points="${segment.map(p=>`${p[0]},${y(p[1])}`).join(' ')}" fill="none" stroke="${c}" stroke-width="2.2"/>`;segment=[];};
+    rows.forEach((r,i)=>{const v=metricValue(r,k);if(v===null)flush();else segment.push([x(i),v]);});flush();
     for(const p of pts)s+=`<circle cx="${p[0]}" cy="${y(p[1])}" r="2.8" fill="${c}" stroke="#fff" stroke-width="1"/>`;
   });
   [0,Math.floor(rows.length/2),rows.length-1].forEach(i=>{const d=new Date(rows[i].t);s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}</text>`});
