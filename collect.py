@@ -697,6 +697,37 @@ def save_reviews(book, snap):
                 snap[store]["reviewContentError"] = result["errors"][store]
     path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
 
+def validate_ranks(store, info):
+    candidates = {"overallRank": set(), "childrenRank": set()}
+    for item in info.get("rank") or []:
+        if store == "aladin" and item.get("period") != "주간":
+            continue
+        label = re.sub(r"^베스트\s+", "", str(item.get("label") or "").strip())
+        label = re.sub(r"\s+", " ", label).strip()
+        field = ("childrenRank" if label in ("어린이", "어린이 종합", "어린이 전체")
+                 else "overallRank" if label in ("종합", "국내도서", "국내도서 종합") else None)
+        rank = positive_rank(item.get("rank"))
+        if field and rank:
+            candidates[field].add(rank)
+    issues = []
+    for field, values in candidates.items():
+        if len(values) == 1:
+            rank = next(iter(values))
+            if info.get(field) != rank:
+                issues.append(field + ": explicit rank restored")
+            info[field] = rank
+            info[field + "Status"] = "reported_unverified"
+        elif len(values) > 1:
+            info[field] = None
+            info[field + "Status"] = "conflicting_source"
+            issues.append(field + ": conflicting explicit ranks")
+        else:
+            info[field] = None
+            info[field + "Status"] = "not_verified"
+    if issues:
+        info["rankValidationIssues"] = issues
+    return issues
+
 def main():
     DATA.mkdir(exist_ok=True)
     books = json.loads(BOOKS_PATH.read_text(encoding="utf-8"))
@@ -763,8 +794,8 @@ def main():
         for store in ("kyobo", "yes24", "aladin"):
             info = snap.get(store)
             if info is not None:
-                for field in ("overallRank", "childrenRank"):
-                    info[field + "Status"] = ("reported_unverified" if info.get(field) is not None else "not_verified")
+                for issue in validate_ranks(store, info):
+                    print("[RANK VALIDATION]", b["id"], store, issue)
         save_reviews(b, snap)
         latest[b["id"]] = snap
         history_rows.append(snap)
