@@ -183,6 +183,8 @@ function storeCard(cls,name,s,p,kind){
   if(kind==='aladin') extra=`<div class="metric wide"><div class="mk">Sales Point</div><div class="mv">${fmt(s.salesPoint)}</div></div>`;
   return `<section class="store">
     <div class="store-head ${cls}">${name}</div>
+    ${Object.entries(s).filter(([k,v])=>k.endsWith('Error')&&v).map(([k,v])=>`<div class="ms" style="padding:4px 10px" role="status">${esc(({reviewContentError:'리뷰 본문',inventoryError:'재고',productError:'상품 정보',relatedError:'연관 도서',reviewStatsError:'리뷰 통계',rankError:'순위',detailError:'상세 정보'})[k]||k)} 수집 오류: ${esc(String(v))}</div>`).join('')}
+    ${(s.rankValidationIssues||[]).map(v=>`<div class="ms" style="padding:4px 10px">${esc(String(v))}</div>`).join('')}
     <div class="metrics">
       ${metricCard('종합 베스트',rank(s.overallRank),rankStatus(s,'overallRank'),deltaRank(s.overallRank,pp.overallRank))}
       ${metricCard('어린이 베스트',rank(s.childrenRank),rankStatus(s,'childrenRank'),deltaRank(s.childrenRank,pp.childrenRank))}
