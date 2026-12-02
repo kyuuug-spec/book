@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -206,7 +206,7 @@
         }
       ],
       "storeStockTotal": 36,
-      "onlineStock": 1,
+      "onlineStock": 13,
       "likeCount": 398,
       "flags": {
         "mdChoice": true,
@@ -405,7 +405,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -804,7 +804,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1181,7 +1181,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1392,7 +1392,7 @@
         }
       ],
       "storeStockTotal": 38,
-      "onlineStock": 11,
+      "onlineStock": 9,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -1591,7 +1591,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1983,12 +1983,11 @@
           "date": "2026-01-07",
           "type": "MyReview"
         }
-      ],
-      "reviewContentError": "HTTPSConnectionPool(host='www.aladin.co.kr', port=443): Read timed out. (read timeout=25)"
+      ]
     }
   },
   "future-science-2": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2380,12 +2379,11 @@
           "date": "2026-05-16",
           "type": "MyReview"
         }
-      ],
-      "reviewContentError": "HTTPSConnectionPool(host='www.aladin.co.kr', port=443): Read timed out. (read timeout=25)"
+      ]
     }
   },
   "future-science-3": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2591,7 +2589,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 22,
+      "onlineStock": 21,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -2784,7 +2782,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3189,7 +3187,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3390,7 +3388,7 @@
         },
         {
           "name": "칠곡",
-          "stock": 2,
+          "stock": 1,
           "address": "대구광역시 북구 동암로 104, 3층"
         },
         {
@@ -3399,7 +3397,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 62,
+      "storeStockTotal": 61,
       "onlineStock": 43,
       "likeCount": 19,
       "flags": {
@@ -3599,7 +3597,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3805,7 +3803,7 @@
         }
       ],
       "storeStockTotal": 42,
-      "onlineStock": 6,
+      "onlineStock": 23,
       "likeCount": 55,
       "flags": {
         "mdChoice": true,
@@ -3955,10 +3953,56 @@
         }
       ]
     },
-    "aladinError": "ReadTimeout: HTTPSConnectionPool(host='www.aladin.co.kr', port=443): Read timed out. (read timeout=25)"
+    "aladin": {
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=351205337",
+      "itemId": "351205337",
+      "overallRank": null,
+      "childrenRank": null,
+      "rankBasis": "주간 베스트 종합 / 어린이",
+      "salesPoint": 3365,
+      "rank": [
+        {
+          "label": "검색 상식/교양",
+          "period": "주간",
+          "rank": 7
+        }
+      ],
+      "commentCount": 0,
+      "reviewCount": 11,
+      "reviewScore": null,
+      "overallRankStatus": "not_verified",
+      "childrenRankStatus": "not_verified",
+      "reviews": [
+        {
+          "content": "구독자 112만 명이 선택한빨간 내복 야코 캐릭터들과재미있는 속담 공부!초등 교과서에 수록된 속담뿐만 아니라,일상을 살아가며 두고두고 쓸 속담을 담아재미있게 즐기며 배워볼 수 있어요!만화로 재미있게 속담을 배우더니일상 생활에서도속담으로 말하는 땅콩이를 보면서제대로 익혔구나! 라고 느껴졌네요.",
+          "date": "2024-11-19",
+          "type": "MyReview"
+        },
+        {
+          "content": "어렵기만한 속담을야코와 함께 재미나게 신명나게 배워보아요!만화책 보듯이 보다보면속담이 머리 속에 쏙쏙~생활속 에서 만날 수 있는 속담을 인용하여야코와 친구들과 함께꿀잼으로 알려주니아이들이 이해도가 높아요!재미난 속담 노래 등다양한 노래가 수록되어 있어아이들이 흥얼 거리다 보면속담이 저절로 외워진답니다~",
+          "date": "2024-11-19",
+          "type": "MyReview"
+        },
+        {
+          "content": "113만 구독자 \"빨간내복야코\"의 새로운 시리즈, 야코와 친구들이 알려주는 꿀잼상식!빨간내복야코 어린이 상식 1권이 출간되었어요~~이거 모르면 지구인 아님 ㅋᩚㅋᩚㅋᩚ책 표지부터 재밌겠다며 좋아하는ㅋ~📘평소에도 속담은 말자체나 뜻이 재미있다며관심이 많고 좋아했는데요~이번에 야코랑 속담을 배워보았답니다~~!! 야코와 함께하니 더 재미있게 속담 배울 수 있겠어요이책을 다 읽고 아빠랑 속담 대결도 하기로 했답니다~재미있는 속담들이 많다며 읽는 내내 재미있어했구요이런상황에서 속담 이렇게 쓰는거 맞는거야?라고 하며 상황에 어울리는속담을 찾... + 더보기",
+          "date": "2024-11-16",
+          "type": "MyReview"
+        },
+        {
+          "content": "빨간내복야코 어린이 상식이거 모르면 지구인 아님빨간내복야코 덕분에책 읽기가 즐거워진 2학년 막둥이 슈슈받자마자 바로 읽어보고 또 읽어보는 책 빨간내복야코 좋아하는 남매 취향저격!!이번에는 어린이 상식 1 속담야코 속담 노래 수록 QR함께 따라부르며 즐기는 재미까지!!노래로 술술 배우는 초등 필수 속담!속담 잘하는 어린이가 국어를 지킨다! 112만 구독자 빨간 내복 야코 캐릭터들과 함께하는 속담 교양 툰! 속담으로 챙기는 초등 어휘력과 문해력아이들에게 중요한 가르침을 주는 삶의 지혜와 교훈을 담고 있는 속담교과서에 수록된 속담들은 물... + 더보기",
+          "date": "2024-11-15",
+          "type": "MyReview"
+        },
+        {
+          "content": "“속담”이 이렇게 재미있고 유쾌할 수 있다니!빨간내복야코의 세계관을 담은 <빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1 속담>은 단순히 속담을 알려주는 책이 아니라, 초등학생들의 눈높이에 맞춘 흥미로운 에피소드와 톡톡 튀는 활동들로, 속담을 머리와 가슴에 동시에 새겨 넣는 특별한 경험을 하게 해준다.​속담은 단순히 과거의 지혜를 전하는 말을 넘어서, 현대를 살아가는 데에도 깊은 통찰력을 주는 도구이지만 아이들에게는 어렵고 딱딱한 이미지로 다가오기도 한다. 이 책은 그런 고정관념을 가볍게 뒤엎으며, 아이들이 속담... + 더보기",
+          "date": "2024-11-15",
+          "type": "MyReview"
+        }
+      ]
+    }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4164,7 +4208,7 @@
         }
       ],
       "storeStockTotal": 51,
-      "onlineStock": 0,
+      "onlineStock": 12,
       "likeCount": 39,
       "flags": {
         "mdChoice": true,
@@ -4329,7 +4373,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4540,7 +4584,7 @@
         }
       ],
       "storeStockTotal": 59,
-      "onlineStock": 16,
+      "onlineStock": 15,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4720,7 +4764,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -4731,7 +4775,7 @@
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
-      "reviewCount": 59,
+      "reviewCount": 60,
       "reviewScore": 10.0,
       "stores": [
         {
@@ -4926,7 +4970,7 @@
         }
       ],
       "storeStockTotal": 69,
-      "onlineStock": 22,
+      "onlineStock": 21,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -4989,13 +5033,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 59,
-        "buyRevwNumc": 54,
+        "whlRevwCont": 60,
+        "buyRevwNumc": 55,
         "revwRvgrAvg": 10,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 0,
         "revwRvgrNumc3": 1,
-        "revwRvgrNumc4": 53
+        "revwRvgrNumc4": 54
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -5005,6 +5049,12 @@
           "date": "2025-11-05",
           "score": null,
           "content": "제조자 (수입자) 아울북 A/S책임자&연락처 정보준비중 색상 이미지참고 재질 정보준비중 작가정보 원작 빨간내복야코 막강 귀여움을 뿜어내는 캐릭터와 장르를 넘나드는 중독성 높은 노래로 팬들의 뜨거운 사랑을 받고 있는 유튜브 채널입니다. 일상에서 공감할 수 있는 다양한 소재와 트렌드를 짧은 노래와 함께 애니메이션으로 만들어 강한 몰입과 재미를 선사하고 있습니다. 남녀노소 누구나 즐길 수 있는 콘텐츠를 만들기 위해 애쓰고 있습니다. 국내도서 빨간내복야코 안 읽으면 완전 위험한 과학책 6: 우주 진출이 위기 국내도서"
+        },
+        {
+          "author": "종이책",
+          "date": "2026-12-02",
+          "score": null,
+          "content": "cl****** 차단 간단간단한 상식 알아가는 용으로 좋아요. 잘보네요. 0 댓글 0 종이책 ko**** 2026.11.25"
         },
         {
           "author": "종이책",
@@ -5023,12 +5073,6 @@
           "date": "2026-09-09",
           "score": null,
           "content": "oo****** 차단 아이가 정말 좋아해요 0 댓글 0 종이책 mi****** 2026.08.23"
-        },
-        {
-          "author": "종이책",
-          "date": "2026-08-23",
-          "score": null,
-          "content": "mi****** 차단 선물해주었는데 정말 마음에 들어했어요^^ 0 댓글 0 종이책 bl******** 2026.08.18"
         }
       ]
     },
@@ -5094,7 +5138,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5300,7 +5344,7 @@
         }
       ],
       "storeStockTotal": 74,
-      "onlineStock": 11,
+      "onlineStock": 10,
       "likeCount": 24,
       "flags": {
         "mdChoice": true,
@@ -5499,7 +5543,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5515,7 +5559,7 @@
           "rank": 930
         }
       ],
-      "reviewCount": 65,
+      "reviewCount": 66,
       "reviewScore": 10.0,
       "stores": [
         {
@@ -5710,7 +5754,7 @@
         }
       ],
       "storeStockTotal": 115,
-      "onlineStock": 37,
+      "onlineStock": 35,
       "likeCount": 15,
       "flags": {
         "mdChoice": true,
@@ -5773,13 +5817,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 65,
-        "buyRevwNumc": 33,
+        "whlRevwCont": 66,
+        "buyRevwNumc": 34,
         "revwRvgrAvg": 10,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 0,
         "revwRvgrNumc3": 0,
-        "revwRvgrNumc4": 63
+        "revwRvgrNumc4": 64
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -5909,7 +5953,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6045,7 +6089,7 @@
         },
         {
           "name": "판교",
-          "stock": 19,
+          "stock": 18,
           "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
         },
         {
@@ -6070,7 +6114,7 @@
         },
         {
           "name": "대구",
-          "stock": 18,
+          "stock": 16,
           "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
         },
         {
@@ -6095,7 +6139,7 @@
         },
         {
           "name": "울산",
-          "stock": 8,
+          "stock": 7,
           "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
         },
         {
@@ -6124,8 +6168,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 396,
-      "onlineStock": 111,
+      "storeStockTotal": 392,
+      "onlineStock": 104,
       "likeCount": 18,
       "flags": {
         "mdChoice": true,
@@ -6329,7 +6373,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6520,7 +6564,7 @@
         },
         {
           "name": "창원",
-          "stock": 1,
+          "stock": 0,
           "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
         },
         {
@@ -6539,8 +6583,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 75,
-      "onlineStock": 49,
+      "storeStockTotal": 74,
+      "onlineStock": 47,
       "likeCount": 3,
       "flags": {
         "mdChoice": true,
@@ -6653,7 +6697,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-02T12:53:27+09:00",
+    "t": "2026-12-02T18:56:03+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
