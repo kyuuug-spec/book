@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - "collect.py"
+      - "test_rank_validation.py"
       - "requirements.txt"
       - "books.json"
       - ".github/workflows/collect.yml"
@@ -42,6 +43,7 @@ jobs:
       - name: Validate collector syntax and book configuration
         run: |
           python -m py_compile collect.py
+          python -m unittest test_rank_validation
           python -m json.tool books.json > /dev/null
 
       - name: Collect bookstore data
