@@ -553,7 +553,7 @@ def collect_yes24(book, overall, children):
                 label = text_clean(el.get_text(" ", strip=True))
                 out.setdefault("rankText", []).append(label)
                 for name, n in re.findall(r"([가-힣() ]+?)\s*([\d,]+)위", label):
-                    name = name.strip()
+                    name = re.sub(r"^베스트\s+", "", name.strip()).strip()
                     rank = positive_rank(n)
                     if rank:
                         out["rank"].append({"label": name, "rank": rank})
