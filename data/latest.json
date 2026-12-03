@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -31,7 +31,7 @@
         },
         {
           "name": "건대",
-          "stock": 1,
+          "stock": 0,
           "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
         },
         {
@@ -205,7 +205,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 36,
+      "storeStockTotal": 35,
       "onlineStock": 14,
       "likeCount": 398,
       "flags": {
@@ -218,19 +218,24 @@
       },
       "boughtTogether": [
         {
-          "title": "똑똑 초등신문 지식 스터디",
-          "author": "나나샘(김노엘)",
-          "id": "S000217575435"
-        },
-        {
           "title": "초등 첫 문해력 신문 2",
           "author": "이다희. 서희진",
           "id": "S000215056017"
         },
         {
+          "title": "똑똑 초등신문 지식 스터디",
+          "author": "나나샘(김노엘)",
+          "id": "S000217575435"
+        },
+        {
           "title": "Go Go 카카오프렌즈 초등 수해력 신문 1: 수의 개념",
           "author": "김남준. 장선영",
           "id": "S000219785693"
+        },
+        {
+          "title": "초등 첫 문해력 신문 3",
+          "author": "이다희. 서희진",
+          "id": "S000217058335"
         },
         {
           "title": "신문 읽고 써보는 똑똑한 초등 글쓰기",
@@ -243,11 +248,6 @@
           "id": "S000218323081"
         },
         {
-          "title": "산타 목욕탕",
-          "author": "김은비. 김은비. 김은비",
-          "id": "S000216664089"
-        },
-        {
           "title": "국어 실력을 키워주는 초등 신문",
           "author": "올바른초등교육연구소",
           "id": "S000216522566"
@@ -258,14 +258,14 @@
           "id": "S000218039503"
         },
         {
-          "title": "초등 첫 문해력 신문 3",
-          "author": "이다희. 서희진",
-          "id": "S000217058335"
+          "title": "산타 목욕탕",
+          "author": "김은비. 김은비. 김은비",
+          "id": "S000216664089"
         },
         {
-          "title": "초등 필독 신문",
-          "author": "이혜정",
-          "id": "S000216668733"
+          "title": "뚝딱! 미니논술",
+          "author": "오현선",
+          "id": "S000208432282"
         }
       ],
       "reviewStats": {
@@ -328,7 +328,7 @@
       "rankText": [
         "베스트 국내도서 top20 2주"
       ],
-      "salesIndex": 8397,
+      "salesIndex": 8253,
       "reviewCount": 125,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -362,12 +362,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 3521,
+      "salesPoint": 3471,
       "rank": [
         {
           "label": "검색 책읽기",
           "period": "주간",
-          "rank": 8
+          "rank": 11
         }
       ],
       "commentCount": 8,
@@ -405,7 +405,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -431,12 +431,12 @@
         },
         {
           "name": "강남",
-          "stock": 3,
+          "stock": 2,
           "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
         },
         {
           "name": "건대",
-          "stock": 1,
+          "stock": 0,
           "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
         },
         {
@@ -610,7 +610,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 20,
+      "storeStockTotal": 18,
       "onlineStock": 6,
       "likeCount": 38,
       "flags": {
@@ -622,6 +622,11 @@
         "coupon": false
       },
       "boughtTogether": [
+        {
+          "title": "초등 첫 문해력 신문",
+          "author": "이다희. 서희진",
+          "id": "S000213805875"
+        },
         {
           "title": "열려라! 초등 문해력 논술의 힘",
           "author": "엄인정. 신영서. 김슬옹",
@@ -638,9 +643,9 @@
           "id": "S000215529050"
         },
         {
-          "title": "초등 첫 문해력 신문",
+          "title": "초등 첫 문해력 신문 3",
           "author": "이다희. 서희진",
-          "id": "S000213805875"
+          "id": "S000217058335"
         },
         {
           "title": "신문 읽고 써보는 똑똑한 초등 글쓰기",
@@ -653,19 +658,14 @@
           "id": "S000218323081"
         },
         {
-          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술 2",
-          "author": "오현선. 피넛",
-          "id": "S000217378295"
-        },
-        {
           "title": "100일 신문 100점 독해 국내편",
           "author": "뉴스쿨. 불키드",
           "id": "S000218039503"
         },
         {
-          "title": "초등 첫 문해력 신문 3",
-          "author": "이다희. 서희진",
-          "id": "S000217058335"
+          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술 2",
+          "author": "오현선. 피넛",
+          "id": "S000217378295"
         },
         {
           "title": "어린이 반대말 사전",
@@ -733,7 +733,7 @@
       "rankText": [
         "베스트 국내도서 top20 1주"
       ],
-      "salesIndex": 3318,
+      "salesIndex": 3240,
       "reviewCount": 47,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -804,7 +804,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1022,11 +1022,6 @@
       },
       "boughtTogether": [
         {
-          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술",
-          "author": "오현선. 피넛",
-          "id": "S000215529050"
-        },
-        {
           "title": "초등 첫 문해력 신문 2",
           "author": "이다희. 서희진",
           "id": "S000215056017"
@@ -1035,6 +1030,16 @@
           "title": "초등 첫 문해력 신문",
           "author": "이다희. 서희진",
           "id": "S000213805875"
+        },
+        {
+          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술",
+          "author": "오현선. 피넛",
+          "id": "S000215529050"
+        },
+        {
+          "title": "생각대로 써지는 초등 글쓰기: 과학 편",
+          "author": "오현선",
+          "id": "S000219812706"
         },
         {
           "title": "기적의 초등 신문 2026",
@@ -1047,29 +1052,24 @@
           "id": "S000216522566"
         },
         {
-          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술 2",
-          "author": "오현선. 피넛",
-          "id": "S000217378295"
-        },
-        {
-          "title": "생각대로 써지는 초등 글쓰기: 과학 편",
-          "author": "오현선",
-          "id": "S000219812706"
-        },
-        {
           "title": "100일 신문 100점 독해 국내편",
           "author": "뉴스쿨. 불키드",
           "id": "S000218039503"
         },
         {
-          "title": "똑똑한 과학 문해력",
-          "author": "박소연. 김푸른",
-          "id": "S000217555185"
+          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술 2",
+          "author": "오현선. 피넛",
+          "id": "S000217378295"
         },
         {
           "title": "교과서가 쉬워지는 초등 신문",
           "author": "서미화",
           "id": "S000218751178"
+        },
+        {
+          "title": "하루 10분 한국사 신문",
+          "author": "오현선",
+          "id": "S000218278023"
         }
       ],
       "reviewStats": {
@@ -1115,7 +1115,7 @@
       "childrenRank": null,
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [],
-      "salesIndex": 2406,
+      "salesIndex": 2394,
       "reviewCount": 7,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -1149,7 +1149,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 730,
+      "salesPoint": 728,
       "rank": [],
       "commentCount": 1,
       "reviewCount": 4,
@@ -1181,7 +1181,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1194,7 +1194,7 @@
       "rank": [
         {
           "label": "어린이(초등)",
-          "rank": 916
+          "rank": 649
         }
       ],
       "reviewCount": 30,
@@ -1392,7 +1392,7 @@
         }
       ],
       "storeStockTotal": 38,
-      "onlineStock": 9,
+      "onlineStock": 25,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -1548,12 +1548,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 910,
+      "salesPoint": 830,
       "rank": [
         {
           "label": "검색 책읽기/글쓰기",
           "period": "주간",
-          "rank": 22
+          "rank": 25
         }
       ],
       "commentCount": 1,
@@ -1591,7 +1591,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1797,7 +1797,7 @@
         }
       ],
       "storeStockTotal": 30,
-      "onlineStock": 16,
+      "onlineStock": 15,
       "likeCount": 42,
       "flags": {
         "mdChoice": true,
@@ -1916,7 +1916,7 @@
       "childrenRank": null,
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [],
-      "salesIndex": 5082,
+      "salesIndex": 5013,
       "reviewCount": 26,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -1950,7 +1950,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 1244,
+      "salesPoint": 1204,
       "rank": [],
       "commentCount": 0,
       "reviewCount": 17,
@@ -1987,7 +1987,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2312,7 +2312,7 @@
       "childrenRank": null,
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [],
-      "salesIndex": 2466,
+      "salesIndex": 2439,
       "reviewCount": 50,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -2346,7 +2346,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 783,
+      "salesPoint": 743,
       "rank": [],
       "commentCount": 1,
       "reviewCount": 22,
@@ -2383,7 +2383,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2589,7 +2589,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 20,
+      "onlineStock": 19,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -2626,14 +2626,14 @@
           "id": "S000219751695"
         },
         {
-          "title": "암석과 광물",
-          "author": "존 판던. 윤영. 시호 페이트. 김환철",
-          "id": "S000220845910"
-        },
-        {
           "title": "법의학자 유성호의 인체 탐구 프로젝트 2: 순환 기관 쿵쾅쿵쾅 멈추지 않는 심장!",
           "author": "류미정. 김래현. 유성호",
           "id": "S000220616258"
+        },
+        {
+          "title": "암석과 광물",
+          "author": "존 판던. 윤영. 시호 페이트. 김환철",
+          "id": "S000220845910"
         },
         {
           "title": "미래 과학 신문 몰입 읽기 “나라면?”",
@@ -2711,7 +2711,7 @@
       "rankText": [
         "베스트 3-4학년 top100 1주"
       ],
-      "salesIndex": 1932,
+      "salesIndex": 1905,
       "reviewCount": 52,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -2745,7 +2745,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 868,
+      "salesPoint": 762,
       "rank": [],
       "commentCount": 1,
       "reviewCount": 28,
@@ -2782,7 +2782,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -2988,7 +2988,7 @@
         }
       ],
       "storeStockTotal": 51,
-      "onlineStock": 9,
+      "onlineStock": 7,
       "likeCount": 90,
       "flags": {
         "mdChoice": true,
@@ -3110,7 +3110,7 @@
       "rankText": [
         "베스트 어린이 top100 6주"
       ],
-      "salesIndex": 12612,
+      "salesIndex": 12672,
       "reviewCount": 44,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -3144,12 +3144,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 2279,
+      "salesPoint": 2197,
       "rank": [
         {
           "label": "검색 우리 몸",
           "period": "주간",
-          "rank": 11
+          "rank": 12
         }
       ],
       "commentCount": 1,
@@ -3187,7 +3187,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3200,7 +3200,7 @@
       "rank": [
         {
           "label": "어린이(초등)",
-          "rank": 750
+          "rank": 779
         }
       ],
       "reviewCount": 47,
@@ -3398,8 +3398,8 @@
         }
       ],
       "storeStockTotal": 61,
-      "onlineStock": 43,
-      "likeCount": 19,
+      "onlineStock": 39,
+      "likeCount": 20,
       "flags": {
         "mdChoice": true,
         "soldout": false,
@@ -3450,14 +3450,14 @@
           "id": "S000220761628"
         },
         {
-          "title": "정재승의 로봇 탐구 보고서 1: 소셜 로봇 라보코 학교에 가다",
-          "author": "정재은. 정재승. 김현민",
-          "id": "S000219751695"
-        },
-        {
           "title": "어린이 물리학",
           "author": "고희정. 김진화",
           "id": "S000219743012"
+        },
+        {
+          "title": "정재승의 로봇 탐구 보고서 1: 소셜 로봇 라보코 학교에 가다",
+          "author": "정재은. 정재승. 김현민",
+          "id": "S000219751695"
         }
       ],
       "reviewStats": {
@@ -3520,7 +3520,7 @@
       "rankText": [
         "베스트 어린이 top20 1주"
       ],
-      "salesIndex": 6834,
+      "salesIndex": 6864,
       "reviewCount": 66,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -3554,12 +3554,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 1681,
+      "salesPoint": 1565,
       "rank": [
         {
           "label": "검색 우리 몸",
           "period": "주간",
-          "rank": 10
+          "rank": 9
         }
       ],
       "commentCount": 1,
@@ -3597,7 +3597,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3713,7 +3713,7 @@
         },
         {
           "name": "인천",
-          "stock": 2,
+          "stock": 3,
           "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
         },
         {
@@ -3802,8 +3802,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 42,
-      "onlineStock": 24,
+      "storeStockTotal": 43,
+      "onlineStock": 14,
       "likeCount": 55,
       "flags": {
         "mdChoice": true,
@@ -3825,6 +3825,11 @@
           "id": "S000221696672"
         },
         {
+          "title": "모두 행복해지는 말(리커버:K)",
+          "author": "이금희. 김성라",
+          "id": "S000218629968"
+        },
+        {
           "title": "흔한남매의 흔한 국어 1",
           "author": "최재연. 도니패밀리. 흔한컴퍼니. 미래엔 국어 교과서 집필진. 흔한남매",
           "id": "S000220512394"
@@ -3833,6 +3838,11 @@
           "title": "처음 읽는 삼국지 1: 영웅과의 만남",
           "author": "이문열. 한현동. 윤종문",
           "id": "S000214866502"
+        },
+        {
+          "title": "모두의 수영장",
+          "author": "신현경. 노예지",
+          "id": "S000218300516"
         },
         {
           "title": "처음 읽는 삼국지 5: 세 번의 발걸음",
@@ -3845,19 +3855,9 @@
           "id": "S000214762788"
         },
         {
-          "title": "모두의 수영장",
-          "author": "신현경. 노예지",
-          "id": "S000218300516"
-        },
-        {
           "title": "내 친구는 왜 그럴까?",
           "author": "최현주. 이화경",
           "id": "S000218678049"
-        },
-        {
-          "title": "어쩔뚱땡! 고구마머리TV 4: 지구 탐험(1)",
-          "author": "서동건. 백시월. 이명현",
-          "id": "S000061896347"
         },
         {
           "title": "슈뻘맨의 숨은 과학 찾기 1",
@@ -3925,7 +3925,7 @@
       "rankText": [
         "베스트 어린이 top20 2주"
       ],
-      "salesIndex": 6597,
+      "salesIndex": 6729,
       "reviewCount": 48,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -3959,7 +3959,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 3365,
+      "salesPoint": 3415,
       "rank": [
         {
           "label": "검색 상식/교양",
@@ -4002,7 +4002,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4208,7 +4208,7 @@
         }
       ],
       "storeStockTotal": 51,
-      "onlineStock": 15,
+      "onlineStock": 7,
       "likeCount": 39,
       "flags": {
         "mdChoice": true,
@@ -4316,7 +4316,7 @@
       "rankText": [
         "베스트 어린이 top20 2주"
       ],
-      "salesIndex": 6849,
+      "salesIndex": 6945,
       "reviewCount": 17,
       "reviewScore": 9.6,
       "overallRankStatus": "not_verified",
@@ -4350,12 +4350,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 2952,
+      "salesPoint": 2978,
       "rank": [
         {
           "label": "검색 어린이 한자",
           "period": "주간",
-          "rank": 15
+          "rank": 22
         }
       ],
       "commentCount": 0,
@@ -4373,7 +4373,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4584,7 +4584,7 @@
         }
       ],
       "storeStockTotal": 59,
-      "onlineStock": 15,
+      "onlineStock": 12,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4616,14 +4616,24 @@
           "id": "S000214846411"
         },
         {
+          "title": "모두의 수영장",
+          "author": "신현경. 노예지",
+          "id": "S000218300516"
+        },
+        {
+          "title": "뉴욕 양말 탐정단",
+          "author": "샤넬 밀러. 심연희",
+          "id": "S000216668054"
+        },
+        {
           "title": "슈뻘맨의 숨은 국어 찾기 1",
           "author": "권나혜. 류수형. 샌드박스네트워크. 윤신원. 슈뻘맨",
           "id": "S000214762788"
         },
         {
-          "title": "모두의 수영장",
-          "author": "신현경. 노예지",
-          "id": "S000218300516"
+          "title": "고구마머리TV 음식 탐험대 1: 이탈리아 피자 괴물의 습격!",
+          "author": "서후. 김기수. 고구마머리TV",
+          "id": "S000219646644"
         },
         {
           "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1: 속담",
@@ -4634,16 +4644,6 @@
           "title": "슈뻘맨의 숨은 과학 찾기 1",
           "author": "서후. 류수형. 샌드박스네트워크. 정재형. 슈뻘맨",
           "id": "S000201291998"
-        },
-        {
-          "title": "뉴욕 양말 탐정단",
-          "author": "샤넬 밀러. 심연희",
-          "id": "S000216668054"
-        },
-        {
-          "title": "흔한남매의 흔한 호기심 15",
-          "author": "안치현. 유난희. 이정모. 흔한컴퍼니. 흔한남매",
-          "id": "S000220350440"
         }
       ],
       "reviewStats": {
@@ -4692,12 +4692,16 @@
       "rankText": [
         "베스트 어린이 top100 5주"
       ],
-      "salesIndex": 6870,
-      "reviewCount": 13,
-      "reviewScore": 9.6,
+      "salesIndex": 6876,
+      "reviewCount": 14,
+      "reviewScore": 9.8,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
+        {
+          "content": "평소 야코 노래는 진짜 많이 들었는데 책으로 보니 느낌이 또 다릅니다 아이가 정말좋아해서 시리즈로 사야할것같습니다 상식적인부분을 초등눈높이에 맞게 잘 구성하여 완성도있게 만든 책입니다 한글공부에도 좋고 상식공부에도 추천합니다!! 더보기",
+          "date": "2026.12.03."
+        },
         {
           "content": "아이가 너무 좋아해서 나올 때마다 시리즈로 챙겨 사주고 있는 책이에요. 재미있는 상식 퀴즈가 알차게 들어있어서 아이가 시간 가는 줄 모르고 깔깔거리며 읽더라고요. 유익하면서도 즐겁게 읽을 수 있어서 앞으로 나올 시리즈도 계속 사줄 생각입니다. 더보기",
           "date": "2026.11.01."
@@ -4713,10 +4717,6 @@
         {
           "content": "야코 덕에 재미있게 배우고 기억해요! 빨간내복 야코 책 제미있어요! 상식이 풍부해 지고 있어요. 많은 정보를 재미있는 만화와 글로 읽고 유튜브더 보니까 기억에 쏙쏙 남아서 보고 또 보게 되요! 아주 많이 재미있어요. 앞으로도 계속 책 시리즈 내주세요. 더보기",
           "date": "2026.04.05."
-        },
-        {
-          "content": "야코의 어린이 상식 신간이 빠르게 출시되었네요^^ 야코 시리즈를 다 좋아하지만 그 중 어린이 상식 도서는 정말 더 재미있게 보는 것 같아요. 개인적으로 출시되는 속도가 빨라서인지 지난 도서보다 쪼금 내용이 부실한 것 같은 어른의 느낌이나...아이는 뭐 너무 좋아하네요♡ 더보기",
-          "date": "2026.02.11."
         }
       ]
     },
@@ -4726,12 +4726,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 4095,
+      "salesPoint": 4161,
       "rank": [
         {
           "label": "검색 상식/교양",
           "period": "주간",
-          "rank": 10
+          "rank": 11
         }
       ],
       "commentCount": 0,
@@ -4764,7 +4764,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -4970,7 +4970,7 @@
         }
       ],
       "storeStockTotal": 69,
-      "onlineStock": 21,
+      "onlineStock": 17,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -5022,14 +5022,14 @@
           "id": "S000218678049"
         },
         {
-          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1: 속담",
-          "author": "전판교. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
-          "id": "S000214679586"
-        },
-        {
           "title": "Go Go 카카오프렌즈 자연탐사 13: 아타카마 사막",
           "author": "조주희. 김정한. 김미영",
           "id": "S000218185517"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1: 속담",
+          "author": "전판교. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000214679586"
         }
       ],
       "reviewStats": {
@@ -5087,7 +5087,7 @@
       "rankText": [
         "베스트 어린이 top20 1주"
       ],
-      "salesIndex": 7725,
+      "salesIndex": 7665,
       "reviewCount": 9,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -5121,12 +5121,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 5738,
+      "salesPoint": 5818,
       "rank": [
         {
           "label": "검색 상식/교양",
           "period": "주간",
-          "rank": 41
+          "rank": 20
         }
       ],
       "commentCount": 0,
@@ -5138,7 +5138,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5344,7 +5344,7 @@
         }
       ],
       "storeStockTotal": 74,
-      "onlineStock": 10,
+      "onlineStock": 11,
       "likeCount": 24,
       "flags": {
         "mdChoice": true,
@@ -5355,6 +5355,11 @@
         "coupon": false
       },
       "boughtTogether": [
+        {
+          "title": "모두 행복해지는 말(리커버:K)",
+          "author": "이금희. 김성라",
+          "id": "S000218629968"
+        },
         {
           "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 6: 문화 상식",
           "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
@@ -5381,14 +5386,14 @@
           "id": "S000220588853"
         },
         {
-          "title": "오해하면 큰일 나는 한자어 천재라면",
-          "author": "박정란. 서재인. 김기수. 서가윤",
-          "id": "S000219392119"
-        },
-        {
           "title": "Go Go 카카오프렌즈 40: 몽골",
           "author": "김미영. 김정한",
           "id": "S000219971948"
+        },
+        {
+          "title": "어쩔뚱땡! 고구마머리TV 11: 열대 무인도 새로운 모험!",
+          "author": "서동건. 김기수. 고구마머리TV",
+          "id": "S000219300099"
         },
         {
           "title": "타키 포오 언어 탐구 생활 1: 관용구 편",
@@ -5399,11 +5404,6 @@
           "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1: 속담",
           "author": "전판교. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
           "id": "S000214679586"
-        },
-        {
-          "title": "어쩔뚱땡! 고구마머리TV 11: 열대 무인도 새로운 모험!",
-          "author": "서동건. 김기수. 고구마머리TV",
-          "id": "S000219300099"
         }
       ],
       "reviewStats": {
@@ -5466,7 +5466,7 @@
       "rankText": [
         "베스트 어린이 top20 1주"
       ],
-      "salesIndex": 6996,
+      "salesIndex": 6948,
       "reviewCount": 22,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -5500,12 +5500,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 4333,
+      "salesPoint": 4311,
       "rank": [
         {
           "label": "검색 상식/교양",
           "period": "주간",
-          "rank": 6
+          "rank": 10
         }
       ],
       "commentCount": 0,
@@ -5543,7 +5543,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5556,7 +5556,7 @@
       "rank": [
         {
           "label": "어린이(초등)",
-          "rank": 930
+          "rank": 940
         }
       ],
       "reviewCount": 66,
@@ -5714,7 +5714,7 @@
         },
         {
           "name": "세종",
-          "stock": 9,
+          "stock": 2,
           "address": "세종특별자치시 한누리대로 411, AK& 3층"
         },
         {
@@ -5753,8 +5753,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 115,
-      "onlineStock": 35,
+      "storeStockTotal": 108,
+      "onlineStock": 32,
       "likeCount": 15,
       "flags": {
         "mdChoice": true,
@@ -5781,14 +5781,14 @@
           "id": "S000220451467"
         },
         {
-          "title": "빨간내복야코 7",
-          "author": "래아. 서후. 빨간내복야코",
-          "id": "S000221696672"
-        },
-        {
           "title": "처음 읽는 한국사 1: 나라를 세운 왕들",
           "author": "포도알친구. 강경효. 김현선",
           "id": "S000220929356"
+        },
+        {
+          "title": "빨간내복야코 7",
+          "author": "래아. 서후. 빨간내복야코",
+          "id": "S000221696672"
         },
         {
           "title": "소맥거핀 찰칵! 세계여행 7 : 대한민국",
@@ -5806,14 +5806,14 @@
           "id": "S000220342671"
         },
         {
-          "title": "어쩔뚱땡! 고구마머리TV 13: 몽골 대자연 사막과 초원을 달려라!",
-          "author": "서동건. 김기수. 고구마머리TV",
-          "id": "S000221728171"
-        },
-        {
           "title": "흔한남매의 흔한 국어 1",
           "author": "최재연. 도니패밀리. 흔한컴퍼니. 미래엔 국어 교과서 집필진. 흔한남매",
           "id": "S000220512394"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 4: 세계상식",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000218331545"
         }
       ],
       "reviewStats": {
@@ -5876,7 +5876,7 @@
       "rankText": [
         "베스트 어린이 top100 2주"
       ],
-      "salesIndex": 4380,
+      "salesIndex": 4296,
       "reviewCount": 57,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -5910,12 +5910,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 2810,
+      "salesPoint": 2728,
       "rank": [
         {
           "label": "검색 상식/교양",
           "period": "주간",
-          "rank": 13
+          "rank": 16
         }
       ],
       "commentCount": 0,
@@ -5953,24 +5953,24 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
     "kyobo": {
       "id": "S000221936389",
       "url": "https://product.kyobobook.co.kr/detail/S000221936389",
-      "overallRank": 521,
+      "overallRank": 554,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [
         {
           "label": "국내도서",
-          "rank": 521
+          "rank": 554
         },
         {
           "label": "어린이(초등)",
-          "rank": 22
+          "rank": 23
         }
       ],
       "overallRankSource": "weeklyBest API",
@@ -5994,12 +5994,12 @@
         },
         {
           "name": "건대",
-          "stock": 4,
+          "stock": 7,
           "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
         },
         {
           "name": "동대문",
-          "stock": 9,
+          "stock": 8,
           "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
         },
         {
@@ -6049,7 +6049,7 @@
         },
         {
           "name": "청량리",
-          "stock": 4,
+          "stock": 3,
           "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
         },
         {
@@ -6069,7 +6069,7 @@
         },
         {
           "name": "분당",
-          "stock": 9,
+          "stock": 19,
           "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
         },
         {
@@ -6094,7 +6094,7 @@
         },
         {
           "name": "평촌",
-          "stock": 13,
+          "stock": 23,
           "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
         },
         {
@@ -6114,7 +6114,7 @@
         },
         {
           "name": "대구",
-          "stock": 16,
+          "stock": 15,
           "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
         },
         {
@@ -6168,8 +6168,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 387,
-      "onlineStock": 104,
+      "storeStockTotal": 407,
+      "onlineStock": 67,
       "likeCount": 18,
       "flags": {
         "mdChoice": true,
@@ -6201,9 +6201,9 @@
           "id": "S000222043548"
         },
         {
-          "title": "정재승의 인간 탐구 보고서 19: 지구인의 뇌는 알쏭달쏭 타임머신",
-          "author": "정재은. 김현민. 정재승. 이고은",
-          "id": "S000219001128"
+          "title": "변신 슬랑이",
+          "author": "강효미. 이덕화",
+          "id": "S000222016280"
         },
         {
           "title": "파도 수영 교실",
@@ -6211,14 +6211,9 @@
           "id": "S000221816673"
         },
         {
-          "title": "이상한 과자 가게 전천당: 행운의 갈림길 5",
-          "author": "히로시마 레이코. 김정화. 쟈쟈",
-          "id": "S000221973783"
-        },
-        {
-          "title": "우리 집에 냄새가 산다",
-          "author": "최운정. 김진화",
-          "id": "S000221776413"
+          "title": "정재승의 인간 탐구 보고서 19: 지구인의 뇌는 알쏭달쏭 타임머신",
+          "author": "정재은. 김현민. 정재승. 이고은",
+          "id": "S000219001128"
         },
         {
           "title": "비밀이 대출되었습니다",
@@ -6226,9 +6221,14 @@
           "id": "S000221880920"
         },
         {
-          "title": "수상한 지하철역",
-          "author": "박현숙. 장덕현",
-          "id": "S000221459412"
+          "title": "우리 집에 냄새가 산다",
+          "author": "최운정. 김진화",
+          "id": "S000221776413"
+        },
+        {
+          "title": "마음 해결사 깜냥",
+          "author": "홍민정. 김재희. 김재희",
+          "id": "S000222027916"
         }
       ],
       "reviewStats": {
@@ -6285,18 +6285,18 @@
       "url": "https://www.yes24.com/product/goods/200097678",
       "cover": "https://image.yes24.com/goods/200097678/XL",
       "overallRank": null,
-      "childrenRank": 40,
+      "childrenRank": 41,
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [
         {
           "label": "어린이",
-          "rank": 40
+          "rank": 41
         }
       ],
       "rankText": [
-        "베스트 어린이 40위 | 어린이 top20 1주"
+        "베스트 어린이 41위 | 어린이 top20 1주"
       ],
-      "salesIndex": 17466,
+      "salesIndex": 17820,
       "reviewCount": 31,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -6330,12 +6330,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 7160,
+      "salesPoint": 7540,
       "rank": [
         {
           "label": "검색 어린이",
           "period": "주간",
-          "rank": 33
+          "rank": 30
         }
       ],
       "commentCount": 1,
@@ -6373,7 +6373,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6386,7 +6386,7 @@
       "rank": [
         {
           "label": "어린이(초등)",
-          "rank": 594
+          "rank": 524
         }
       ],
       "reviewCount": 0,
@@ -6584,7 +6584,7 @@
         }
       ],
       "storeStockTotal": 74,
-      "onlineStock": 46,
+      "onlineStock": 38,
       "likeCount": 3,
       "flags": {
         "mdChoice": true,
@@ -6621,19 +6621,14 @@
           "id": "S000221773365"
         },
         {
-          "title": "망했어요? 망고 맛 드림!",
-          "author": "서지원. 김기수. 모죠",
-          "id": "S000221816704"
-        },
-        {
-          "title": "포켓몬 대도감 1020+",
-          "author": "조연우. Junji KAWASHIMA",
-          "id": "S000219510084"
-        },
-        {
           "title": "파이팅은 영어로 유 캔 두 잇!",
           "author": "손지은. 이창우",
           "id": "S000222089664"
+        },
+        {
+          "title": "옹고집전",
+          "author": "양태석. 유희석",
+          "id": "S000221162908"
         },
         {
           "title": "블루위키의 마인크래프트 미스터리 괴담",
@@ -6644,6 +6639,11 @@
           "title": "김토끼와 친구들의 마음이 폴짝",
           "author": "지수",
           "id": "S000221979566"
+        },
+        {
+          "title": "포켓몬 대도감 1020+",
+          "author": "조연우. Junji KAWASHIMA",
+          "id": "S000219510084"
         }
       ],
       "reviewStats": {
@@ -6680,12 +6680,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 760,
+      "salesPoint": 730,
       "rank": [
         {
           "label": "검색 과학/수학/사회",
           "period": "주간",
-          "rank": 22
+          "rank": 21
         }
       ],
       "commentCount": 0,
@@ -6697,7 +6697,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-02T20:12:21+09:00",
+    "t": "2026-12-03T21:53:19+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -6710,7 +6710,7 @@
       "rank": [
         {
           "label": "어린이(초등)",
-          "rank": 342
+          "rank": 414
         }
       ],
       "reviewCount": 23,
@@ -6848,7 +6848,7 @@
         },
         {
           "name": "광주상무",
-          "stock": 2,
+          "stock": 3,
           "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
         },
         {
@@ -6898,7 +6898,7 @@
         },
         {
           "name": "칠곡",
-          "stock": 5,
+          "stock": 3,
           "address": "대구광역시 북구 동암로 104, 3층"
         },
         {
@@ -6907,8 +6907,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 102,
-      "onlineStock": 67,
+      "storeStockTotal": 101,
+      "onlineStock": 60,
       "likeCount": 12,
       "flags": {
         "mdChoice": true,
@@ -7030,7 +7030,7 @@
       "rankText": [
         "베스트 3-4학년 top100 1주"
       ],
-      "salesIndex": 4914,
+      "salesIndex": 4920,
       "reviewCount": 28,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -7064,12 +7064,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 1635,
+      "salesPoint": 1630,
       "rank": [
         {
-          "label": "검색 우리 몸",
+          "label": "검색 과학/수학/컴퓨터",
           "period": "주간",
-          "rank": 4
+          "rank": 46
         }
       ],
       "commentCount": 0,
