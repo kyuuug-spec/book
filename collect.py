@@ -190,46 +190,6 @@ def extract_ids_from_html(html, patterns):
         vals.extend(re.findall(p, html, re.I))
     return unique(vals)
 
-def crawl_rank(target_ids, url_builder, patterns, max_pages=20):
-    """
-    페이지의 실제 노출 순서를 순위로 사용.
-    URL 자체가 해당 베스트 목록이므로 다른 카테고리 순위를 추정하지 않음.
-    """
-    target_ids = {str(x) for x in target_ids if x}
-    if not target_ids:
-        return {}
-    found = {}
-    seen = set()
-    rank = 0
-    no_new = 0
-
-    for page in range(1, max_pages + 1):
-        try:
-            h = get(url_builder(page), timeout=30).text
-        except Exception as e:
-            print(f"[rank] page {page} error: {e}")
-            continue
-
-        ids = extract_ids_from_html(h, patterns)
-        new = [x for x in ids if x not in seen]
-        if not new:
-            no_new += 1
-            if no_new >= 2:
-                break
-            continue
-        no_new = 0
-
-        for pid in new:
-            seen.add(pid)
-            rank += 1
-            if pid in target_ids and pid not in found:
-                found[pid] = rank
-
-        if target_ids.issubset(found.keys()):
-            break
-        time.sleep(.12)
-    return found
-
 def kyobo_rank_maps(books):
     from selenium.webdriver.support.ui import WebDriverWait
     targets = {str(b["kyobo"]) for b in books if b.get("kyobo")}
