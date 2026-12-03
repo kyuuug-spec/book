@@ -202,7 +202,7 @@ function reviewArray(s){
   return arr.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,6);
 }
 function chartRows(b){
-  return hist.filter(x=>x?.book===b.id&&x?.t).sort((a,b)=>String(a.t).localeCompare(String(b.t))).filter(x=>days===0||Date.parse(x.t)>=Date.now()-days*86400000);
+  return hist.filter(x=>x?.book===b.id&&x?.t&&Number.isFinite(Date.parse(x.t))).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t)).filter(x=>days===0||Date.parse(x.t)>=Date.now()-days*86400000);
 }
 function metricValue(row,store){
   const x=row?.[store]||{};
@@ -218,7 +218,7 @@ function svgChart(b){
   let vals=[];
   for(const r of rows)for(const [k] of stores){const v=metricValue(r,k);if(v!==null)vals.push(v)}
   if(rows.length<2||!vals.length)return `<div class="empty">누적 데이터가 더 쌓이면 그래프가 표시됩니다.</div>`;
-  let mn=Math.min(...vals),mx=Math.max(...vals);if(mn===mx){mn=Math.max(0,mn-1);mx+=1}
+  let mn=vals.reduce((a,v)=>Math.min(a,v),Infinity),mx=vals.reduce((a,v)=>Math.max(a,v),-Infinity);if(mn===mx){mn=Math.max(0,mn-1);mx+=1}
   const isRank=metric.includes('Rank');
   if(isRank){mn=Math.max(0,mn-5);mx+=5}else{mn=Math.max(0,mn-(mx-mn)*.08);mx+=(mx-mn)*.08}
   const times=rows.map(r=>Date.parse(r.t));
@@ -234,7 +234,7 @@ function svgChart(b){
     rows.forEach((r,i)=>{const v=metricValue(r,k);if(v===null)flush();else segment.push([x(i),v]);});flush();
     for(const p of pts)s+=`<circle cx="${p[0]}" cy="${y(p[1])}" r="2.8" fill="${c}" stroke="#fff" stroke-width="1"/>`;
   });
-  [0,Math.floor(rows.length/2),rows.length-1].forEach(i=>{const d=new Date(rows[i].t);s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}</text>`});
+  [...new Set([0,Math.floor(rows.length/2),rows.length-1])].forEach(i=>{const d=new Date(rows[i].t);s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}</text>`});
   s+=`</svg>`;return s;
 }
 let comparisonOpen=false;
