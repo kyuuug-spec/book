@@ -60,8 +60,18 @@ def as_int(v):
         return None
 
 def positive_rank(v):
-    n = as_int(v)
-    return n if n and n > 0 else None
+    # A rank must be an explicit positive integer, not a substring of a metric.
+    if isinstance(v, bool) or v is None:
+        return None
+    if isinstance(v, int):
+        return v if v > 0 else None
+    if not isinstance(v, str):
+        return None
+    match = re.fullmatch(r'\s*([0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)\s*(?:위)?\s*', v)
+    if not match:
+        return None
+    n = int(match.group(1).replace(',', ''))
+    return n if n > 0 else None
 
 def unique(seq):
     out, seen = [], set()
