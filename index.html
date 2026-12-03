@@ -78,7 +78,7 @@ let books=[], latest={}, hist=[], metric='overallRank', days=7, sortField='title
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const has=n=>n!==null&&n!==undefined&&n!==''&&Number.isFinite(Number(n));
-const num=n=>has(n)?Number(n):null;
+const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n==='string'&&!n.trim()))return null;const v=Number(n);return Number.isFinite(v)?v:null;};
 const fmt=n=>has(n)?Number(n).toLocaleString('ko-KR'):'–';
 const rank=n=>{n=num(n);return n&&n>0?`${n.toLocaleString('ko-KR')}위`:'–'};
 const cover=b=>b?.yes24?`https://image.yes24.com/goods/${b.yes24}/XL`:`https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/${b.isbn}.jpg`;
@@ -259,7 +259,7 @@ function renderAll(){
       <div class="sum-card"><div class="sum-icon i1">▣</div><div><div class="sum-k">모니터링 도서</div><div class="sum-v">${books.length}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i2">↗</div><div><div class="sum-k">순위 상승</div><div class="sum-v">${sum.rising}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i3">●</div><div><div class="sum-k" title="한국 시간 자정 기준 리뷰 수 순증가분. 자정 이전 기록이 없으면 당일 첫 정상 기록 기준.">오늘 신규 리뷰</div><div class="sum-v">${sum.newReviews}건</div></div></div>
-      <div class="sum-card"><div class="sum-icon i4">✓</div><div><div class="sum-k">오늘 수집 상태</div><div class="sum-v">${sum.collected===books.length?'정상':sum.collected?`${sum.collected}/${books.length}권`:'대기'}</div></div></div>
+      <div class="sum-card"><div class="sum-icon i4">✓</div><div><div class="sum-k">오늘 수집 상태</div><div class="sum-v">${books.length>0&&sum.collected===books.length?'정상':sum.collected?`${sum.collected}/${books.length}권`:'대기'}</div></div></div>
     </section>
 
     ${comparison()}
