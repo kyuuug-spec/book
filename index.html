@@ -131,7 +131,7 @@ function renderBookList(){
   document.querySelectorAll('.book-row').forEach(x=>x.onclick=()=>{location.hash=encodeURIComponent(x.dataset.id)});
 }
 function latestTime(){
-  const ss=Object.values(latest).filter(x=>x?.t).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
+  const ss=Object.values(latest).filter(x=>Number.isFinite(Date.parse(x?.t))).sort((a,b)=>Date.parse(b.t)-Date.parse(a.t));
   return ss[0]?.t?new Date(ss[0].t):null;
 }
 function prevSnap(id,currentT){
@@ -150,7 +150,7 @@ function summaryStats(){
   let rising=0,newReviews=0,collected=0;
   const midnight=Math.floor((Date.now()+9*3600000)/86400000)*86400000-9*3600000;
   for(const b of books){
-    const s=snap(b); if(s?.t)collected++;
+    const s=snap(b); if(Number.isFinite(Date.parse(s?.t))&&Date.parse(s.t)>=midnight&&Date.parse(s.t)<=Date.now())collected++;
     const p=prevSnap(b.id,s?.t);
     if(p){
       const pairs=[['kyobo','overallRank'],['yes24','overallRank'],['aladin','overallRank']];
@@ -259,7 +259,7 @@ function renderAll(){
       <div class="sum-card"><div class="sum-icon i1">▣</div><div><div class="sum-k">모니터링 도서</div><div class="sum-v">${books.length}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i2">↗</div><div><div class="sum-k">순위 상승</div><div class="sum-v">${sum.rising}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i3">●</div><div><div class="sum-k" title="한국 시간 자정 기준 리뷰 수 순증가분. 자정 이전 기록이 없으면 당일 첫 정상 기록 기준.">오늘 신규 리뷰</div><div class="sum-v">${sum.newReviews}건</div></div></div>
-      <div class="sum-card"><div class="sum-icon i4">✓</div><div><div class="sum-k">오늘 수집 상태</div><div class="sum-v">${sum.collected?'정상':'대기'}</div></div></div>
+      <div class="sum-card"><div class="sum-icon i4">✓</div><div><div class="sum-k">오늘 수집 상태</div><div class="sum-v">${sum.collected===books.length?'정상':sum.collected?`${sum.collected}/${books.length}권`:'대기'}</div></div></div>
     </section>
 
     ${comparison()}
