@@ -135,7 +135,9 @@ function latestTime(){
   return ss[0]?.t?new Date(ss[0].t):null;
 }
 function prevSnap(id,currentT){
-  const rows=hist.filter(x=>x?.book===id&&x?.t&&x.t!==currentT).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
+  const cutoff=Date.parse(currentT);
+  if(!Number.isFinite(cutoff))return null;
+  const rows=hist.filter(x=>x?.book===id&&Number.isFinite(Date.parse(x.t))&&Date.parse(x.t)<cutoff).sort((a,b)=>Date.parse(b.t)-Date.parse(a.t));
   return rows[0]||null;
 }
 function deltaRank(cur,prev){
