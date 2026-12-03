@@ -140,7 +140,7 @@ function prevSnap(id,currentT){
 }
 function deltaRank(cur,prev){
   cur=num(cur);prev=num(prev);
-  if(!cur||!prev||cur===prev)return '';
+  if(cur===null||prev===null||cur<=0||prev<=0||cur===prev)return '';
   const d=prev-cur;
   return `<span class="delta ${d>0?'up':'down'}">${d>0?'▲':'▼'} ${Math.abs(d)}</span>`;
 }
@@ -152,7 +152,7 @@ function summaryStats(){
     const p=prevSnap(b.id,s?.t);
     if(p){
       const pairs=[['kyobo','overallRank'],['yes24','overallRank'],['aladin','overallRank']];
-      if(pairs.some(([k,f])=>num(s[k]?.[f])&&num(p[k]?.[f])&&num(s[k][f])<num(p[k][f]))) rising++;
+      if(pairs.some(([k,f])=>s[k]?.[f+'Status']!=='conflicting_source'&&p[k]?.[f+'Status']!=='conflicting_source'&&num(s[k]?.[f])>0&&num(p[k]?.[f])>0&&num(s[k][f])<num(p[k][f]))) rising++;
     }
     if(!s?.t||Date.parse(s.t)<midnight)continue;
     const rows=hist.filter(x=>x?.book===b.id&&x?.t&&Date.parse(x.t)<Date.parse(s.t)).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t));
@@ -171,7 +171,7 @@ function metricCard(label,val,sub='',d=''){
 }
 function rankStatus(s,field){
   if(s[field+'Status']==='conflicting_source')return '원문 순위 충돌';
-  if(s[field]!=null)return '';
+  if(num(s[field])>0)return '';
   if(s.rankError||s.detailError)return '순위 수집 오류';
   return '순위 미확인';
 }
@@ -186,8 +186,8 @@ function storeCard(cls,name,s,p,kind){
     ${Object.entries(s).filter(([k,v])=>k.endsWith('Error')&&v).map(([k,v])=>`<div class="ms" style="padding:4px 10px" role="status">${esc(({reviewContentError:'리뷰 본문',inventoryError:'재고',productError:'상품 정보',relatedError:'연관 도서',reviewStatsError:'리뷰 통계',rankError:'순위',detailError:'상세 정보'})[k]||k)} 수집 오류: ${esc(String(v))}</div>`).join('')}
     ${(s.rankValidationIssues||[]).map(v=>`<div class="ms" style="padding:4px 10px">${esc(String(v))}</div>`).join('')}
     <div class="metrics">
-      ${metricCard('종합 베스트',rank(s.overallRank),rankStatus(s,'overallRank'),deltaRank(s.overallRank,pp.overallRank))}
-      ${metricCard('어린이 베스트',rank(s.childrenRank),rankStatus(s,'childrenRank'),deltaRank(s.childrenRank,pp.childrenRank))}
+      ${metricCard('종합 베스트',s.overallRankStatus==='conflicting_source'?'–':rank(s.overallRank),rankStatus(s,'overallRank'),s.overallRankStatus==='conflicting_source'||pp.overallRankStatus==='conflicting_source'?'':deltaRank(s.overallRank,pp.overallRank))}
+      ${metricCard('어린이 베스트',s.childrenRankStatus==='conflicting_source'?'–':rank(s.childrenRank),rankStatus(s,'childrenRank'),s.childrenRankStatus==='conflicting_source'||pp.childrenRankStatus==='conflicting_source'?'':deltaRank(s.childrenRank,pp.childrenRank))}
       ${metricCard('리뷰 수',fmt(s.reviewCount))}
       ${metricCard('평점',has(s.reviewScore)?fmt(s.reviewScore):'–')}
       ${extra}
