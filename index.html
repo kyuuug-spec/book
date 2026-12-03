@@ -77,9 +77,9 @@ const $=s=>document.querySelector(s);
 let books=[], latest={}, hist=[], metric='overallRank', days=7, sortField='title';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-const has=n=>n!==null&&n!==undefined&&n!==''&&Number.isFinite(Number(n));
+const has=n=>(typeof n==='number'||(typeof n==='string'&&n.trim()!==''))&&Number.isFinite(Number(n));
 const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n==='string'&&!n.trim()))return null;const v=Number(n);return Number.isFinite(v)?v:null;};
-const fmt=n=>has(n)?Number(n).toLocaleString('ko-KR'):'–';
+const fmt=n=>num(n)!==null?num(n).toLocaleString('ko-KR'):'–';
 const rank=n=>{n=num(n);return n&&n>0?`${n.toLocaleString('ko-KR')}위`:'–'};
 const cover=b=>b?.yes24?`https://image.yes24.com/goods/${b.yes24}/XL`:`https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/${b.isbn}.jpg`;
 const snap=b=>latest[b?.id]||{};
