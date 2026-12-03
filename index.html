@@ -221,7 +221,9 @@ function svgChart(b){
   let mn=Math.min(...vals),mx=Math.max(...vals);if(mn===mx){mn=Math.max(0,mn-1);mx+=1}
   const isRank=metric.includes('Rank');
   if(isRank){mn=Math.max(0,mn-5);mx+=5}else{mn=Math.max(0,mn-(mx-mn)*.08);mx+=(mx-mn)*.08}
-  const x=i=>pad.l+i*(W-pad.l-pad.r)/Math.max(1,rows.length-1);
+  const times=rows.map(r=>Date.parse(r.t));
+  const first=times[0],last=times[times.length-1];
+  const x=i=>pad.l+(Number.isFinite(first)&&Number.isFinite(last)&&last>first&&Number.isFinite(times[i])?(times[i]-first)/(last-first):i/Math.max(1,rows.length-1))*(W-pad.l-pad.r);
   const y=v=>pad.t+(isRank?(v-mn):(mx-v))*(H-pad.t-pad.b)/(mx-mn);
   let s=`<svg viewBox="0 0 ${W} ${H}" class="chart">`;
   for(let i=0;i<4;i++){const yy=pad.t+i*(H-pad.t-pad.b)/3;s+=`<line class="gridline" x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}"/>`}
