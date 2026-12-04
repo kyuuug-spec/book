@@ -303,14 +303,7 @@ def review_candidates_from_dom(driver, store, limit=5):
     """
     raw = driver.execute_script(js, selectors) or []
 
-    # body 전체의 날짜 기반 블록도 fallback 후보로 추가
-    body = driver.execute_script("return document.body ? document.body.innerText : ''") or ""
-    lines = [x.strip() for x in body.splitlines() if x.strip()]
-    for i, line in enumerate(lines):
-        if DATE_RE.search(line):
-            block = "\n".join(lines[max(0, i-3):min(len(lines), i+10)])
-            raw.append(block)
-
+    # Only review-specific DOM candidates; unrelated page dates are not review evidence.
     out, seen = [], set()
     trash = (
         "리뷰 작성", "리뷰 신고", "구매자", "신고", "도움이", "펼쳐보기",
@@ -322,7 +315,7 @@ def review_candidates_from_dom(driver, store, limit=5):
         if len(txt) < 18 or len(txt) > 3000:
             continue
         # 날짜가 있거나, 리뷰 클래스에서 뽑힌 충분한 문장만 허용
-        if not DATE_RE.search(txt) and len(txt) < 45:
+        if not DATE_RE.search(txt):
             continue
 
         lines2 = [x.strip() for x in txt.splitlines() if x.strip()]
