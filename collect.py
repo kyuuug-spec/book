@@ -104,7 +104,7 @@ def compact_history_snapshot(snap):
         ]),
     }
 
-def rewrite_history(new_rows, now, keep_days=90):
+def rewrite_history(new_rows, now):
     """기존 상세 스냅샷을 보존하고 새 지표 행을 추가."""
     cutoff = datetime.min.replace(tzinfo=KST)  # preserve existing historical dates
     kept = {}
@@ -139,9 +139,12 @@ def rewrite_history(new_rows, now, keep_days=90):
             kept[key] = merged
 
     rows = sorted(kept.values(), key=lambda x: (x.get("t") or "", x.get("book") or ""))
-    with HISTORY_PATH.open("w", encoding="utf-8") as f:
+    # Write beside the destination so interrupted collection cannot truncate history.
+    temporary = HISTORY_PATH.with_suffix(".jsonl.tmp")
+    with temporary.open("w", encoding="utf-8") as f:
         for row in rows:
             f.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
+    temporary.replace(HISTORY_PATH)
 
 # ---------- 상품 ID ----------
 def discover_kyobo(isbn):
@@ -774,7 +777,7 @@ def main():
         time.sleep(.18)
 
     LATEST_PATH.write_text(json.dumps(latest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    rewrite_history(history_rows, now, keep_days=90)
+    rewrite_history(history_rows, now)
 
     try:
         if _DRIVER is not None:
