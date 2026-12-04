@@ -751,12 +751,18 @@ def main():
             except Exception as e:
                 snap["kyoboError"] = f"{type(e).__name__}: {e}"
 
+        else:
+            snap["kyoboError"] = "Product ID unavailable; ISBN match not established"
+
         if b.get("yes24"):
             try:
                 gid = str(b["yes24"])
                 snap["yes24"] = collect_yes24(b, yo.get(gid), yc.get(gid))
             except Exception as e:
                 snap["yes24Error"] = f"{type(e).__name__}: {e}"
+
+        else:
+            snap["yes24Error"] = "Product ID unavailable"
 
         try:
             aid = str(b.get("aladinItemId") or "")
