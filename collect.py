@@ -708,8 +708,9 @@ def main():
     books = json.loads(BOOKS_PATH.read_text(encoding="utf-8"))
     latest = {}
     if LATEST_PATH.exists():
-        try: latest = json.loads(LATEST_PATH.read_text(encoding="utf-8"))
-        except: latest = {}
+        latest = json.loads(LATEST_PATH.read_text(encoding="utf-8"))
+        if not isinstance(latest, dict):
+            raise ValueError("Existing latest data must be a JSON object; refusing to overwrite")
 
     changed = False
     for i, b in enumerate(books, 1):
