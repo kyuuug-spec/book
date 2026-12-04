@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-04T12:43:24+09:00",
-  "errors": {},
+  "updated": "2026-12-04T14:28:56+09:00",
+  "errors": {
+    "kyobo": "Review count positive but no review bodies parsed"
+  },
   "kyobo": [
     {
       "author": "크기/중량\t153 * 225 * 13 mm / 484 g",
