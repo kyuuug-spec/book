@@ -645,6 +645,8 @@ def save_reviews(book, snap):
     path = DATA / "reviews" / (book["id"] + ".json")
     path.parent.mkdir(exist_ok=True)
     previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    if not isinstance(previous, dict) or any(not isinstance(previous.get(store, []), list) for store in ("kyobo", "yes24", "aladin")):
+        raise ValueError(f"Invalid existing review data: {path}; refusing to overwrite")
     result = {"updated": snap["t"], "errors": {}}
     for store in ("kyobo", "yes24", "aladin"):
         try:
