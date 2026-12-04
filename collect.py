@@ -602,7 +602,7 @@ def dedicated_reviews(store, book):
             for item in items:
                 body = text_clean(item.get("revwCntt"))
                 if body:
-                    rows.append(dict(id=str(item.get("revwNum")), content=body, date=str(item.get("cretDttm") or "")[:10], author=item.get("mmbrId"), score=item.get("revwRvgr")))
+                    rows.append(dict(id=str(item["revwNum"]) if item.get("revwNum") is not None else None, content=body, date=str(item.get("cretDttm") or "")[:10], author=item.get("mmbrId"), score=item.get("revwRvgr")))
             if len(items) < 50: break
     elif store == "yes24":
         gid = book["yes24"]
