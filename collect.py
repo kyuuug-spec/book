@@ -155,15 +155,13 @@ def discover_kyobo(isbn):
         for d in docs:
             if str(d.get("cmdtcode") or "") == isbn and d.get("sale_CMDTID"):
                 return str(d["sale_CMDTID"])
-        if docs and docs[0].get("sale_CMDTID"):
-            return str(docs[0]["sale_CMDTID"])
+        # Do not assign an unrelated search result to this ISBN.
     except Exception:
         pass
 
     try:
         h = get(f"https://search.kyobobook.co.kr/search?keyword={quote(isbn)}&gbCode=TOT&target=total").text
-        ids = re.findall(r'(S\d{12,})', h)
-        return ids[0] if ids else None
+        return None  # Search HTML alone does not establish ISBN identity.
     except Exception:
         return None
 
