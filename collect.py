@@ -635,6 +635,12 @@ def dedicated_reviews(store, book):
             unique_rows[(row.get("id"), row.get("type"), row.get("date"), row["content"])] = row
     return list(unique_rows.values())
 
+def atomic_json_write(path, value, newline=False):
+    temporary = path.with_name(path.name + ".tmp")
+    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + ("\n" if newline else ""), encoding="utf-8")
+    temporary.replace(path)
+
+
 def save_reviews(book, snap):
     path = DATA / "reviews" / (book["id"] + ".json")
     path.parent.mkdir(exist_ok=True)
@@ -664,7 +670,7 @@ def save_reviews(book, snap):
             snap[store]["reviews"] = result[store][:5]
             if store in result["errors"]:
                 snap[store]["reviewContentError"] = result["errors"][store]
-    path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    atomic_json_write(path, result)
 
 def validate_ranks(store, info):
     candidates = {"overallRank": set(), "childrenRank": set()}
@@ -719,7 +725,7 @@ def main():
             if x: b["aladinItemId"] = x; changed = True
 
     if changed:
-        BOOKS_PATH.write_text(json.dumps(books, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        atomic_json_write(BOOKS_PATH, books, newline=True)
 
     print("[RANK] Kyobo")
     ko, kc = {}, {}  # explicit product API only
@@ -776,7 +782,7 @@ def main():
         history_rows.append(snap)
         time.sleep(.18)
 
-    LATEST_PATH.write_text(json.dumps(latest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    atomic_json_write(LATEST_PATH, latest, newline=True)
     rewrite_history(history_rows, now)
 
     try:
