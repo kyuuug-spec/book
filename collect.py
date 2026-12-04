@@ -697,10 +697,12 @@ def validate_ranks(store, info):
         elif len(values) > 1:
             info[field] = None
             info[field + "Status"] = "conflicting_source"
+            info.pop(field + "Source", None)
             issues.append(field + ": conflicting explicit ranks")
         else:
             info[field] = None
             info[field + "Status"] = "not_verified"
+            info.pop(field + "Source", None)
     if issues:
         info["rankValidationIssues"] = issues
     return issues
