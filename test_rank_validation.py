@@ -38,3 +38,14 @@ class RankTests(unittest.TestCase):
         validate_ranks("kyobo",d)
         self.assertEqual(d["overallRank"],444)
         self.assertEqual(d["childrenRank"],24)
+    def test_invalid_rank_values(self):
+        for value in (0, -1, True, 2.5, "판매지수 123", "12.5", "0위"):
+            with self.subTest(value=value):
+                d={"rank":[{"label":"어린이","rank":value}]}
+                validate_ranks("yes24",d)
+                self.assertIsNone(d["childrenRank"])
+                self.assertEqual(d["childrenRankStatus"],"not_verified")
+    def test_formatted_explicit_rank(self):
+        d={"rank":[{"label":"국내도서","rank":"1,234위"}]}
+        validate_ranks("kyobo",d)
+        self.assertEqual(d["overallRank"],1234)
