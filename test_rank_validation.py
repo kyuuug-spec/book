@@ -49,3 +49,16 @@ class RankTests(unittest.TestCase):
         d={"rank":[{"label":"국내도서","rank":"1,234위"}]}
         validate_ranks("kyobo",d)
         self.assertEqual(d["overallRank"],1234)
+    def test_revalidation_clears_stale_issue_and_source(self):
+        d={"rank":[{"label":"어린이","rank":12},{"label":"어린이","rank":13}]}
+        validate_ranks("yes24",d)
+        self.assertIn("rankValidationIssues",d)
+        d["rank"]=[{"label":"어린이","rank":12}]
+        validate_ranks("yes24",d)
+        validate_ranks("yes24",d)
+        self.assertNotIn("rankValidationIssues",d)
+        self.assertEqual(d["childrenRank"],12)
+        d["rank"]=[]
+        validate_ranks("yes24",d)
+        self.assertNotIn("childrenRankSource",d)
+        self.assertIsNone(d["childrenRank"])
