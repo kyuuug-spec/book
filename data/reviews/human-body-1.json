@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-05T21:22:47+09:00",
-  "errors": {},
+  "updated": "2026-12-06T00:36:55+09:00",
+  "errors": {
+    "kyobo": "Expecting value: line 1 column 1 (char 0)"
+  },
   "kyobo": [
     {
       "id": "17041524",
