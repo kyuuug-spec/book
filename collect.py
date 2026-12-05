@@ -652,8 +652,8 @@ def save_reviews(book, snap):
         try:
             rows = dedicated_reviews(store, book)
             if not rows and ((snap.get(store, {}).get("reviewCount") or 0)>0 or (store == "aladin" and (snap.get(store, {}).get("commentCount") or 0)>0)):
-                if store == "kyobo":
-                    # Try the public rendered review section if the dedicated endpoint is empty.
+                if store in ("kyobo", "yes24", "aladin") and snap.get(store, {}).get("url"):
+                    # Fall back to the public rendered review section for every bookstore.
                     rows = selenium_reviews(store, snap[store]["url"], limit=5)
                 if not rows:
                     raise ValueError("Review count positive but no review bodies parsed")
