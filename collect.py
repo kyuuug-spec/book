@@ -706,6 +706,8 @@ def validate_ranks(store, info):
             info.pop(field + "Source", None)
     if issues:
         info["rankValidationIssues"] = issues
+    else:
+        info.pop("rankValidationIssues", None)
     return issues
 
 def main():
