@@ -677,7 +677,10 @@ def save_reviews(book, snap):
 def validate_ranks(store, info):
     candidates = {"overallRank": set(), "childrenRank": set()}
     for item in info.get("rank") or []:
-        if store == "aladin" and item.get("period") != "주간":
+        if not isinstance(item, dict):
+            continue
+        period = str(item.get("period") or "").strip()
+        if (store == "aladin" and period != "주간") or (period and period != "주간"):
             continue
         label = re.sub(r"^베스트\s+", "", str(item.get("label") or "").strip())
         label = re.sub(r"\s+", " ", label).strip()
