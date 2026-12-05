@@ -676,7 +676,9 @@ def save_reviews(book, snap):
 
 def validate_ranks(store, info):
     candidates = {"overallRank": set(), "childrenRank": set()}
-    for item in info.get("rank") or []:
+    evidence = info.get("rank")
+    # Reject malformed containers rather than aborting the entire collection.
+    for item in evidence if isinstance(evidence, (list, tuple)) else []:
         if not isinstance(item, dict):
             continue
         period = str(item.get("period") or "").strip()
