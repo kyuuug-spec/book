@@ -693,7 +693,7 @@ def validate_ranks(store, info):
             if info.get(field) != rank:
                 issues.append(field + ": explicit rank restored")
             info[field] = rank
-            info[field + "Status"] = "reported_unverified"
+            info[field + "Status"] = "explicit_source"
             info[field + "Source"] = {"kyobo": "weeklyBest API", "yes24": "BestSellerRank_Book", "aladin": "explicit weekly product rank"}[store]
         elif len(values) > 1:
             info[field] = None
