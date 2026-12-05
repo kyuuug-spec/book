@@ -62,3 +62,10 @@ class RankTests(unittest.TestCase):
         validate_ranks("yes24",d)
         self.assertNotIn("childrenRankSource",d)
         self.assertIsNone(d["childrenRank"])
+
+    def test_nonweekly_and_malformed_evidence(self):
+        for store in ("kyobo", "yes24", "aladin"):
+            with self.subTest(store=store):
+                d={"rank":[None, "invalid", {"label":"어린이","period":"월간","rank":3}, {"label":"어린이","period":"주간","rank":12}]}
+                validate_ranks(store,d)
+                self.assertEqual(d["childrenRank"],12)
