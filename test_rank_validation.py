@@ -23,3 +23,18 @@ class RankTests(unittest.TestCase):
         d={"childrenRank":0,"rank":[]}
         validate_ranks("yes24",d)
         self.assertIsNone(d["childrenRank"])
+    def test_duplicate_same_rank(self):
+        d={"rank":[{"label":"어린이","rank":12},{"label":"베스트 어린이","rank":12}]}
+        validate_ranks("yes24",d)
+        self.assertEqual(d["childrenRank"],12)
+        self.assertEqual(d["childrenRankStatus"],"explicit_source")
+    def test_aladin_monthly_only(self):
+        d={"childrenRank":3,"rank":[{"label":"어린이","period":"월간","rank":3}]}
+        validate_ranks("aladin",d)
+        self.assertIsNone(d["childrenRank"])
+        self.assertEqual(d["childrenRankStatus"],"not_verified")
+    def test_separate_categories(self):
+        d={"rank":[{"label":"국내도서","rank":444},{"label":"어린이","rank":24}]}
+        validate_ranks("kyobo",d)
+        self.assertEqual(d["overallRank"],444)
+        self.assertEqual(d["childrenRank"],24)
