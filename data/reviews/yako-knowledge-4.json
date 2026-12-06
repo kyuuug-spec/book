@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T08:28:08+09:00",
+  "updated": "2026-12-06T11:42:47+09:00",
   "errors": {
-    "kyobo": "Expecting value: line 1 column 1 (char 0)"
+    "kyobo": "Review count positive but no review bodies parsed"
   },
   "kyobo": [
     {

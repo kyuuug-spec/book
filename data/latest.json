@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -10,11 +10,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 91,
+      "reviewScore": 9.8,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 1,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 5,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 0,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 0,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 0,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 1,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 1,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 0,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 0,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 0,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 0,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 4,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 35,
+      "onlineStock": 11,
+      "likeCount": 398,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": true,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "초등 첫 문해력 신문 2",
+          "author": "이다희. 서희진",
+          "id": "S000215056017"
+        },
+        {
+          "title": "똑똑 초등신문 지식 스터디",
+          "author": "나나샘(김노엘)",
+          "id": "S000217575435"
+        },
+        {
+          "title": "Go Go 카카오프렌즈 초등 수해력 신문 1: 수의 개념",
+          "author": "김남준. 장선영",
+          "id": "S000219785693"
+        },
+        {
+          "title": "교과서가 쉬워지는 초등 신문",
+          "author": "서미화",
+          "id": "S000218751178"
+        },
+        {
+          "title": "100일 신문 100점 독해 국내편",
+          "author": "뉴스쿨. 불키드",
+          "id": "S000218039503"
+        },
+        {
+          "title": "초등 첫 문해력 신문 3",
+          "author": "이다희. 서희진",
+          "id": "S000217058335"
+        },
+        {
+          "title": "오늘이 내일을 데려올 거야",
+          "author": "에린 엔트라다 켈리. 고정아",
+          "id": "S000217596948"
+        },
+        {
+          "title": "기적의 초등 신문 2026",
+          "author": "강버들. 민경원. 이유정. 채윤경. 임소연",
+          "id": "S000218323081"
+        },
+        {
+          "title": "추론 비판 독해의 힘 1",
+          "author": "기적학습연구소",
+          "id": "S000219408199"
+        },
+        {
+          "title": "초등 필독 신문",
+          "author": "이혜정",
+          "id": "S000216668733"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 91,
+        "buyRevwNumc": 45,
+        "revwRvgrAvg": 9.8,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 1,
+        "revwRvgrNumc3": 3,
+        "revwRvgrNumc4": 74
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -53,8 +315,7 @@
           "author": "sk****",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "128939189",
@@ -144,7 +405,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -154,11 +415,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 20,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 1,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 0,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 3,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 1,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 0,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 0,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 0,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 0,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 0,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 0,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 0,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 0,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 0,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 0,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 0,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 0,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 0,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 0,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 0,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 0,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 20,
+      "onlineStock": 6,
+      "likeCount": 38,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "초등 첫 문해력 신문",
+          "author": "이다희. 서희진",
+          "id": "S000213805875"
+        },
+        {
+          "title": "열려라! 초등 문해력 논술의 힘",
+          "author": "엄인정. 신영서. 김슬옹",
+          "id": "S000218740553"
+        },
+        {
+          "title": "똑똑 초등신문 지식 스터디",
+          "author": "나나샘(김노엘)",
+          "id": "S000217575435"
+        },
+        {
+          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술",
+          "author": "오현선. 피넛",
+          "id": "S000215529050"
+        },
+        {
+          "title": "100일 신문 100점 독해 국내편",
+          "author": "뉴스쿨. 불키드",
+          "id": "S000218039503"
+        },
+        {
+          "title": "초등 첫 문해력 신문 3",
+          "author": "이다희. 서희진",
+          "id": "S000217058335"
+        },
+        {
+          "title": "기적의 초등 신문 2026",
+          "author": "강버들. 민경원. 이유정. 채윤경. 임소연",
+          "id": "S000218323081"
+        },
+        {
+          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술 2",
+          "author": "오현선. 피넛",
+          "id": "S000217378295"
+        },
+        {
+          "title": "신문 읽고 써보는 똑똑한 초등 글쓰기",
+          "author": "신효원",
+          "id": "S000211496387"
+        },
+        {
+          "title": "어린이 반대말 사전",
+          "author": "박세랑",
+          "id": "S000217177197"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 20,
+        "buyRevwNumc": 4,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 18
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -197,8 +720,7 @@
           "author": "ru******",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "140396456",
@@ -282,7 +804,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -292,11 +814,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 7,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 1,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 0,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 3,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 0,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 1,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 0,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 0,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 0,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 0,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 0,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 0,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 0,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 0,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 0,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 0,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 0,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 0,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 23,
+      "onlineStock": 9,
+      "likeCount": 22,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "초등 첫 문해력 신문 2",
+          "author": "이다희. 서희진",
+          "id": "S000215056017"
+        },
+        {
+          "title": "초등 첫 문해력 신문",
+          "author": "이다희. 서희진",
+          "id": "S000213805875"
+        },
+        {
+          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술",
+          "author": "오현선. 피넛",
+          "id": "S000215529050"
+        },
+        {
+          "title": "교과서가 쉬워지는 초등 신문",
+          "author": "서미화",
+          "id": "S000218751178"
+        },
+        {
+          "title": "100일 신문 100점 독해 국내편",
+          "author": "뉴스쿨. 불키드",
+          "id": "S000218039503"
+        },
+        {
+          "title": "생각대로 써지는 초등 글쓰기: 과학 편",
+          "author": "오현선",
+          "id": "S000219812706"
+        },
+        {
+          "title": "기적의 초등 신문 2026",
+          "author": "강버들. 민경원. 이유정. 채윤경. 임소연",
+          "id": "S000218323081"
+        },
+        {
+          "title": "책과 신문 읽고 쓰는 초등 탄탄 논술 2",
+          "author": "오현선. 피넛",
+          "id": "S000217378295"
+        },
+        {
+          "title": "똑똑하게 소리 내어 읽는 문해력 1: 생활문",
+          "author": "이다희. 조성호",
+          "id": "S000219147086"
+        },
+        {
+          "title": "완주 50일 바꿔쓰기",
+          "author": "권귀헌. 이현지",
+          "id": "S000202759647"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 7,
+        "buyRevwNumc": 4,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 7
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -321,8 +1105,7 @@
           "author": "js******",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "149130037",
@@ -398,7 +1181,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -408,11 +1191,278 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [
+        {
+          "label": "어린이(초등)",
+          "rank": 987
+        }
+      ],
+      "reviewCount": 30,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 1,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 1,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 0,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 7,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 1,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 0,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 0,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 3,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 0,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 0,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 38,
+      "onlineStock": 23,
+      "likeCount": 13,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "하루 한 장 초등 국어 365",
+          "author": "이서윤. 네모펜스튜디오",
+          "id": "S000220363118"
+        },
+        {
+          "title": "키 얘기 좀 그만해",
+          "author": "김영주. 음민서. 정명섭. 김상욱",
+          "id": "S000221143294"
+        },
+        {
+          "title": "문구빵꾸 장난감 과학 빅 매치",
+          "author": "김현경. 선",
+          "id": "S000221143167"
+        },
+        {
+          "title": "처음 읽는 오디세이아",
+          "author": "호메로스",
+          "id": "S000220807919"
+        },
+        {
+          "title": "초등 첫 문해력 신문",
+          "author": "이다희. 서희진",
+          "id": "S000213805875"
+        },
+        {
+          "title": "돈이 돌고 돈다고요?",
+          "author": "김선. 김수빈",
+          "id": "S000221565209"
+        },
+        {
+          "title": "AI가 다 해 주는데 공부를 해야 하나요?",
+          "author": "김도현. 정진희",
+          "id": "S000220937772"
+        },
+        {
+          "title": "만수가 버리고 만수가 먹는 플라스틱의 이상한 여정",
+          "author": "이진규. 김현영. 홍수열",
+          "id": "S000219523745"
+        },
+        {
+          "title": "교과서 한자어 이 정도는 알아야지!",
+          "author": "더 자람. 리노",
+          "id": "S000221328127"
+        },
+        {
+          "title": "초등 첫 문해력 신문 3",
+          "author": "이다희. 서희진",
+          "id": "S000217058335"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 30,
+        "buyRevwNumc": 4,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 30
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -451,8 +1501,7 @@
           "author": "ha******",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "195804491",
@@ -542,7 +1591,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -552,11 +1601,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 27,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 1,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 1,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 0,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 0,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 1,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 1,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 0,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 0,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 0,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 30,
+      "onlineStock": 14,
+      "likeCount": 42,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트1: 소화 기관 몸의 첫 번째 비밀",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000219523042"
+        },
+        {
+          "title": "장동선의 미래 과학 프로젝트 3: 스마트 글라스 보이는 것 너머를 보다",
+          "author": "노지영. 김지인. 송석리. 장동선. 전진수",
+          "id": "S000220693813"
+        },
+        {
+          "title": "정재승의 로봇 탐구 보고서 1: 소셜 로봇 라보코 학교에 가다",
+          "author": "정재은. 정재승. 김현민",
+          "id": "S000219751695"
+        },
+        {
+          "title": "장동선의 미래 과학 프로젝트 2: 로봇 인간의 한계를 확장하다",
+          "author": "노지영. 김지인. 장동선",
+          "id": "S000219786404"
+        },
+        {
+          "title": "내 친구는 왜 그럴까?",
+          "author": "최현주. 이화경",
+          "id": "S000218678049"
+        },
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트 2: 순환 기관 쿵쾅쿵쾅 멈추지 않는 심장!",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000220616258"
+        },
+        {
+          "title": "쉽게 따라 하는 초간단 과학 실험",
+          "author": "가와무라 야스후미. 송소정. 김영현",
+          "id": "S000218698820"
+        },
+        {
+          "title": "물리박사 김상욱의 수상한 연구실 1: 빛 루그의 습격",
+          "author": "김하연. 김하연. 정순규. 강신철. 김상욱",
+          "id": "S000209744544"
+        },
+        {
+          "title": "백앤아×고고프렌즈 국어별동대 1",
+          "author": "한바리. 정수영. 김선. 백앤아. 고고프렌즈",
+          "id": "S000220451467"
+        },
+        {
+          "title": "정재승의 인간 탐구 보고서 19: 지구인의 뇌는 알쏭달쏭 타임머신",
+          "author": "정재은. 김현민. 정재승. 이고은",
+          "id": "S000219001128"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 27,
+        "buyRevwNumc": 11,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 24
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -595,8 +1906,7 @@
           "author": "ya********",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "167537883",
@@ -677,7 +1987,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -687,11 +1997,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 26,
+      "reviewScore": 9.9,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 1,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 1,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 2,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 2,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 1,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 0,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 0,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 0,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 0,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 33,
+      "onlineStock": 6,
+      "likeCount": 29,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "장동선의 미래 과학 프로젝트 1: 인공 지능 새로운 세상을 열다",
+          "author": "노지영. 송석리. 김지인. 장동선",
+          "id": "S000218703871"
+        },
+        {
+          "title": "정재승의 인간 탐구 보고서 특별편",
+          "author": "정재은. 김기수. 정재승",
+          "id": "S000220339343"
+        },
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트1: 소화 기관 몸의 첫 번째 비밀",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000219523042"
+        },
+        {
+          "title": "장동선의 미래 과학 프로젝트 3: 스마트 글라스 보이는 것 너머를 보다",
+          "author": "노지영. 김지인. 송석리. 장동선. 전진수",
+          "id": "S000220693813"
+        },
+        {
+          "title": "캐치! 티니핑 호기심 팡팡 2: 몸의 비밀",
+          "author": "안도감. 김기수. 코우. 캐치! 티니핑",
+          "id": "S000220209382"
+        },
+        {
+          "title": "Go Go 카카오프렌즈 수학이 궁금해! 1: 수와 연산",
+          "author": "조영선. 최우빈",
+          "id": "S000219000614"
+        },
+        {
+          "title": "정재승의 로봇 탐구 보고서 1: 소셜 로봇 라보코 학교에 가다",
+          "author": "정재은. 정재승. 김현민",
+          "id": "S000219751695"
+        },
+        {
+          "title": "수의사 어벤저스 1: 반려견 심장을 지켜라!",
+          "author": "고희정. 이창우. 신윤주",
+          "id": "S000220994661"
+        },
+        {
+          "title": "김대식 교수의 어린이를 위한 AI수업",
+          "author": "김대식",
+          "id": "S000219917133"
+        },
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트 2: 순환 기관 쿵쾅쿵쾅 멈추지 않는 심장!",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000220616258"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 26,
+        "buyRevwNumc": 8,
+        "revwRvgrAvg": 9.9,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 1,
+        "revwRvgrNumc4": 24
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -730,8 +2302,7 @@
           "author": "ta*****",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "187666716",
@@ -812,7 +2383,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -822,11 +2393,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 30,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 1,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 1,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 2,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 1,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 2,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 0,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 0,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 0,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 34,
+      "onlineStock": 18,
+      "likeCount": 13,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "장동선의 미래 과학 프로젝트 1: 인공 지능 새로운 세상을 열다",
+          "author": "노지영. 송석리. 김지인. 장동선",
+          "id": "S000218703871"
+        },
+        {
+          "title": "정재승의 인간 탐구 보고서 특별편",
+          "author": "정재은. 김기수. 정재승",
+          "id": "S000220339343"
+        },
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트1: 소화 기관 몸의 첫 번째 비밀",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000219523042"
+        },
+        {
+          "title": "장동선의 미래 과학 프로젝트 2: 로봇 인간의 한계를 확장하다",
+          "author": "노지영. 김지인. 장동선",
+          "id": "S000219786404"
+        },
+        {
+          "title": "정재승의 로봇 탐구 보고서 1: 소셜 로봇 라보코 학교에 가다",
+          "author": "정재은. 정재승. 김현민",
+          "id": "S000219751695"
+        },
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트 2: 순환 기관 쿵쾅쿵쾅 멈추지 않는 심장!",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000220616258"
+        },
+        {
+          "title": "암석과 광물",
+          "author": "존 판던. 윤영. 시호 페이트. 김환철",
+          "id": "S000220845910"
+        },
+        {
+          "title": "미래 과학 신문 몰입 읽기 “나라면?”",
+          "author": "박정란. 서재인. 신병근. 이정모",
+          "id": "S000220728738"
+        },
+        {
+          "title": "김경일의 마음 수업 1 불안 편: 행운 자판기와 걱정 괴물",
+          "author": "이향안. 김이조. 김경일",
+          "id": "S000220624157"
+        },
+        {
+          "title": "지금 세계사 1",
+          "author": "최태성. 류경은",
+          "id": "S000220665821"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 30,
+        "buyRevwNumc": 4,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 30
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -865,8 +2698,7 @@
           "author": "zm********",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "194502221",
@@ -950,7 +2782,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -960,11 +2792,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 70,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 9,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 3,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 4,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 2,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 2,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 1,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 2,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 0,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 50,
+      "onlineStock": 6,
+      "likeCount": 90,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트 3: 호흡 기관 훅훅 숨 쉬는 허파!",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000221804123"
+        },
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트 2: 순환 기관 쿵쾅쿵쾅 멈추지 않는 심장!",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000220616258"
+        },
+        {
+          "title": "장동선의 미래 과학 프로젝트 1: 인공 지능 새로운 세상을 열다",
+          "author": "노지영. 송석리. 김지인. 장동선",
+          "id": "S000218703871"
+        },
+        {
+          "title": "수의사 어벤저스 1: 반려견 심장을 지켜라!",
+          "author": "고희정. 이창우. 신윤주",
+          "id": "S000220994661"
+        },
+        {
+          "title": "고구마머리TV 음식 탐험대 1: 이탈리아 피자 괴물의 습격!",
+          "author": "서후. 김기수. 고구마머리TV",
+          "id": "S000219646644"
+        },
+        {
+          "title": "오디세이",
+          "author": "제럴딘 매코크런. 김재용. 장시은. 호메로스",
+          "id": "S000220735352"
+        },
+        {
+          "title": "물리박사 김상욱의 수상한 연구실 0: 물리 이데아의 탄생",
+          "author": "김하연. 정순규. 김상욱. 강신철",
+          "id": "S000220615495"
+        },
+        {
+          "title": "사이언스 2027",
+          "author": "National Geographic Kids. 이한음. 김아림",
+          "id": "S000221414513"
+        },
+        {
+          "title": "장동선의 미래 과학 프로젝트 2: 로봇 인간의 한계를 확장하다",
+          "author": "노지영. 김지인. 장동선",
+          "id": "S000219786404"
+        },
+        {
+          "title": "물리박사 김상욱의 수상한 연구실 1: 빛 루그의 습격",
+          "author": "김하연. 김하연. 정순규. 강신철. 김상욱",
+          "id": "S000209744544"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 70,
+        "buyRevwNumc": 38,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 67
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1003,8 +3097,7 @@
           "author": "to********",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "183650258",
@@ -1094,7 +3187,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -1104,11 +3197,278 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [
+        {
+          "label": "어린이(초등)",
+          "rank": 815
+        }
+      ],
+      "reviewCount": 47,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 12,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 3,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 4,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 2,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 2,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 5,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 3,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 2,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 0,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 2,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 1,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 2,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 61,
+      "onlineStock": 38,
+      "likeCount": 20,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트1: 소화 기관 몸의 첫 번째 비밀",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000219523042"
+        },
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트 3: 호흡 기관 훅훅 숨 쉬는 허파!",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000221804123"
+        },
+        {
+          "title": "정재승의 인간 탐구 보고서 특별편",
+          "author": "정재은. 김기수. 정재승",
+          "id": "S000220339343"
+        },
+        {
+          "title": "장동선의 미래 과학 프로젝트 1: 인공 지능 새로운 세상을 열다",
+          "author": "노지영. 송석리. 김지인. 장동선",
+          "id": "S000218703871"
+        },
+        {
+          "title": "물리박사 김상욱의 수상한 연구실 10: 시간 그대로 멈춰라!",
+          "author": "김하연. 정순규. 김상욱. 강신철",
+          "id": "S000219712801"
+        },
+        {
+          "title": "김동희 세계관 호기심 환장 RPG",
+          "author": "박종은. 이정태. 김동희 세계관",
+          "id": "S000220574505"
+        },
+        {
+          "title": "어린이 물리학",
+          "author": "고희정. 김진화",
+          "id": "S000219743012"
+        },
+        {
+          "title": "고구마머리TV 음식 탐험대 2: 미국 자이언트 고구마머리",
+          "author": "서후. 김기수. 고구마머리TV",
+          "id": "S000220761628"
+        },
+        {
+          "title": "일하는 배",
+          "author": "톰 크레스터디나. 장석봉",
+          "id": "S000220716281"
+        },
+        {
+          "title": "수의사 어벤저스 1: 반려견 심장을 지켜라!",
+          "author": "고희정. 이창우. 신윤주",
+          "id": "S000220994661"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 47,
+        "buyRevwNumc": 16,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 46
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1147,8 +3507,7 @@
           "author": "sm*****",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "194203560",
@@ -1238,7 +3597,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -1248,11 +3607,278 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [
+        {
+          "label": "어린이(초등)",
+          "rank": 869
+        }
+      ],
+      "reviewCount": 105,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 4,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 3,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 0,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 3,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 1,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 1,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 3,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 0,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 42,
+      "onlineStock": 31,
+      "likeCount": 55,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "흔한남매 안전북 1",
+          "author": "김은경. 김기수. 이정수. 세이프키즈코리아. 흔한컴퍼니. 흔한남매",
+          "id": "S000221514565"
+        },
+        {
+          "title": "흔한남매의 흔한 국어 1",
+          "author": "최재연. 도니패밀리. 흔한컴퍼니. 미래엔 국어 교과서 집필진. 흔한남매",
+          "id": "S000220512394"
+        },
+        {
+          "title": "빨간내복야코 7",
+          "author": "래아. 서후. 빨간내복야코",
+          "id": "S000221696672"
+        },
+        {
+          "title": "내 친구는 왜 그럴까?",
+          "author": "최현주. 이화경",
+          "id": "S000218678049"
+        },
+        {
+          "title": "모두 행복해지는 말(리커버:K)",
+          "author": "이금희. 김성라",
+          "id": "S000218629968"
+        },
+        {
+          "title": "처음 읽는 삼국지 1: 영웅과의 만남",
+          "author": "이문열. 한현동. 윤종문",
+          "id": "S000214866502"
+        },
+        {
+          "title": "슈뻘맨의 숨은 국어 찾기 1",
+          "author": "권나혜. 류수형. 샌드박스네트워크. 윤신원. 슈뻘맨",
+          "id": "S000214762788"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 3: 상식퀴즈",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000217006715"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 2: 사자성어",
+          "author": "전판교. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000216145558"
+        },
+        {
+          "title": "슈뻘맨의 숨은 과학 찾기 1",
+          "author": "서후. 류수형. 샌드박스네트워크. 정재형. 슈뻘맨",
+          "id": "S000201291998"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 105,
+        "buyRevwNumc": 69,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 1,
+        "revwRvgrNumc4": 77
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1291,8 +3917,7 @@
           "author": "tt*****",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "136559043",
@@ -1382,7 +4007,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -1392,11 +4017,278 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [
+        {
+          "label": "어린이(초등)",
+          "rank": 860
+        }
+      ],
+      "reviewCount": 80,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 3,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 2,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 5,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 1,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 3,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 2,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 4,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 3,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 2,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 51,
+      "onlineStock": 6,
+      "likeCount": 39,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1: 속담",
+          "author": "전판교. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000214679586"
+        },
+        {
+          "title": "로트키 1: 합성 생물의 세계로",
+          "author": "쿠옹. 김기수. 사재성. 로트키",
+          "id": "S000221380493"
+        },
+        {
+          "title": "흔한남매의 흔한 국어 1",
+          "author": "최재연. 도니패밀리. 흔한컴퍼니. 미래엔 국어 교과서 집필진. 흔한남매",
+          "id": "S000220512394"
+        },
+        {
+          "title": "빨간내복야코 7",
+          "author": "래아. 서후. 빨간내복야코",
+          "id": "S000221696672"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 3: 상식퀴즈",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000217006715"
+        },
+        {
+          "title": "슈뻘맨의 숨은 과학 찾기 1",
+          "author": "서후. 류수형. 샌드박스네트워크. 정재형. 슈뻘맨",
+          "id": "S000201291998"
+        },
+        {
+          "title": "모두의 수영장",
+          "author": "신현경. 노예지",
+          "id": "S000218300516"
+        },
+        {
+          "title": "슈뻘맨의 숨은 과학 찾기 8",
+          "author": "서후. 류수형. 샌드박스네트워크. 정재형. 슈뻘맨",
+          "id": "S000220588376"
+        },
+        {
+          "title": "국어 쑥쑥 표현 쑥쑥 초등 사자성어",
+          "author": "송재환. 인호빵",
+          "id": "S000201529447"
+        },
+        {
+          "title": "흔한남매의 흔한 호기심 15",
+          "author": "안치현. 유난희. 이정모. 흔한컴퍼니. 흔한남매",
+          "id": "S000220350440"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 80,
+        "buyRevwNumc": 61,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 1,
+        "revwRvgrNumc4": 63
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1421,8 +4313,7 @@
           "author": "yu*********************",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "144076825",
@@ -1492,7 +4383,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -1502,11 +4393,278 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [
+        {
+          "label": "어린이(초등)",
+          "rank": 858
+        }
+      ],
+      "reviewCount": 65,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 4,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 0,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 3,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 1,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 4,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 1,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 3,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 3,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 3,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 2,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 1,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 2,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 2,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 0,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 1,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 7,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 57,
+      "onlineStock": 10,
+      "likeCount": 23,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "처음 읽는 한국사 1: 나라를 세운 왕들",
+          "author": "포도알친구. 강경효. 김현선",
+          "id": "S000220929356"
+        },
+        {
+          "title": "멜로우 TV 수학 퍼즐 매직 팡 1",
+          "author": "김언정. 김덕영. 박종일. 멜로우TV. 정경훈",
+          "id": "S000220342671"
+        },
+        {
+          "title": "흔한남매의 흔한 국어 1",
+          "author": "최재연. 도니패밀리. 흔한컴퍼니. 미래엔 국어 교과서 집필진. 흔한남매",
+          "id": "S000220512394"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1: 속담",
+          "author": "전판교. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000214679586"
+        },
+        {
+          "title": "슈뻘맨의 숨은 국어 찾기 1",
+          "author": "권나혜. 류수형. 샌드박스네트워크. 윤신원. 슈뻘맨",
+          "id": "S000214762788"
+        },
+        {
+          "title": "뉴욕 양말 탐정단",
+          "author": "샤넬 밀러. 심연희",
+          "id": "S000216668054"
+        },
+        {
+          "title": "대충 봐도 머리에 남는 어린이 원소 상식",
+          "author": "이동훈. 김푸른",
+          "id": "S000214846411"
+        },
+        {
+          "title": "흔한남매의 흔한 호기심 15",
+          "author": "안치현. 유난희. 이정모. 흔한컴퍼니. 흔한남매",
+          "id": "S000220350440"
+        },
+        {
+          "title": "흔한남매 과학 탐험대 18: 물질의 특성",
+          "author": "김언정. 송은경. 김덕영. 권경아(KAIST 과학영재교육연구원). 흔한남매",
+          "id": "S000221046298"
+        },
+        {
+          "title": "슈뻘맨의 숨은 과학 찾기 1",
+          "author": "서후. 류수형. 샌드박스네트워크. 정재형. 슈뻘맨",
+          "id": "S000201291998"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 65,
+        "buyRevwNumc": 50,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 1,
+        "revwRvgrNumc4": 52
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1531,8 +4689,7 @@
           "author": "gp******************",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "148709400",
@@ -1617,7 +4774,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -1627,11 +4784,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 60,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 4,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 0,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 6,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 0,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 2,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 5,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 1,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 3,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 3,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 3,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 1,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 2,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 2,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 9,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 6,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 68,
+      "onlineStock": 13,
+      "likeCount": 20,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "몽스터즈 1: 깨어난 전설의 모험",
+          "author": "김언정. 정수영",
+          "id": "S000218299586"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 6: 문화 상식",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000220339967"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 5: 감정 어휘",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000219211516"
+        },
+        {
+          "title": "백앤아×고고프렌즈 국어별동대 1",
+          "author": "한바리. 정수영. 김선. 백앤아. 고고프렌즈",
+          "id": "S000220451467"
+        },
+        {
+          "title": "흔한남매의 흔한 국어 1",
+          "author": "최재연. 도니패밀리. 흔한컴퍼니. 미래엔 국어 교과서 집필진. 흔한남매",
+          "id": "S000220512394"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1: 속담",
+          "author": "전판교. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000214679586"
+        },
+        {
+          "title": "나나 올리브에게",
+          "author": "루리",
+          "id": "S000218604726"
+        },
+        {
+          "title": "내 친구는 왜 그럴까?",
+          "author": "최현주. 이화경",
+          "id": "S000218678049"
+        },
+        {
+          "title": "오늘이 내일을 데려올 거야",
+          "author": "에린 엔트라다 켈리. 고정아",
+          "id": "S000217596948"
+        },
+        {
+          "title": "Go Go 카카오프렌즈 38: 노르웨이",
+          "author": "김미영. 김정한",
+          "id": "S000218436795"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 60,
+        "buyRevwNumc": 55,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 1,
+        "revwRvgrNumc4": 54
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1666,7 +5085,7 @@
           "content": "oo****** 차단 아이가 정말 좋아해요 0 댓글 0 종이책 mi****** 2026.08.23"
         }
       ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      "reviewContentError": "Review count positive but no review bodies parsed"
     },
     "yes24": {
       "id": "163002362",
@@ -1730,7 +5149,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -1740,11 +5159,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 45,
+      "reviewScore": 9.9,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 5,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 3,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 5,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 3,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 4,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 1,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 1,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 3,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 7,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 2,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 0,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 1,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 2,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 2,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 3,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 10,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 72,
+      "onlineStock": 8,
+      "likeCount": 24,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 6: 문화 상식",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000220339967"
+        },
+        {
+          "title": "모두 행복해지는 말(리커버:K)",
+          "author": "이금희. 김성라",
+          "id": "S000218629968"
+        },
+        {
+          "title": "흔한남매의 흔한 국어 1",
+          "author": "최재연. 도니패밀리. 흔한컴퍼니. 미래엔 국어 교과서 집필진. 흔한남매",
+          "id": "S000220512394"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 1: 속담",
+          "author": "전판교. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000214679586"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 4: 세계상식",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000218331545"
+        },
+        {
+          "title": "빨간내복야코 7",
+          "author": "래아. 서후. 빨간내복야코",
+          "id": "S000221696672"
+        },
+        {
+          "title": "나민애의 국어 대모험 1",
+          "author": "김혜련. 이정태. 나민애",
+          "id": "S000220588853"
+        },
+        {
+          "title": "오해하면 큰일 나는 한자어 천재라면",
+          "author": "박정란. 서재인. 김기수. 서가윤",
+          "id": "S000219392119"
+        },
+        {
+          "title": "Go Go 카카오프렌즈 40: 몽골",
+          "author": "김미영. 김정한",
+          "id": "S000219971948"
+        },
+        {
+          "title": "타키 포오 언어 탐구 생활 1: 관용구 편",
+          "author": "최재훈. 정수영. 캐릭온TV",
+          "id": "S000219311286"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 45,
+        "buyRevwNumc": 38,
+        "revwRvgrAvg": 9.9,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 1,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 43
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1783,8 +5464,7 @@
           "author": "mi********",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "177507219",
@@ -1874,7 +5554,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -1884,11 +5564,273 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [],
+      "reviewCount": 66,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 15,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 3,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 1,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 2,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 3,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 5,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 1,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 8,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 1,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 2,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 3,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 2,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 1,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 4,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 3,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 3,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 3,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 3,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 5,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 2,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 2,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 2,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 10,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 7,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 2,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 1,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 104,
+      "onlineStock": 23,
+      "likeCount": 15,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "김동희 세계관 호기심 환장 RPG",
+          "author": "박종은. 이정태. 김동희 세계관",
+          "id": "S000220574505"
+        },
+        {
+          "title": "캐치! 티니핑 호기심 팡팡 2: 몸의 비밀",
+          "author": "안도감. 김기수. 코우. 캐치! 티니핑",
+          "id": "S000220209382"
+        },
+        {
+          "title": "소맥거핀 찰칵! 세계여행 7 : 대한민국",
+          "author": "샌드박스네트워크 x 소맥거핀. 소맥거핀. 샌드박스네트워크 애니메이션 프로덕션",
+          "id": "S000220617589"
+        },
+        {
+          "title": "처음 읽는 한국사 1: 나라를 세운 왕들",
+          "author": "포도알친구. 강경효. 김현선",
+          "id": "S000220929356"
+        },
+        {
+          "title": "멜로우 TV 수학 퍼즐 매직 팡 1",
+          "author": "김언정. 김덕영. 박종일. 멜로우TV. 정경훈",
+          "id": "S000220342671"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 5: 감정 어휘",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000219211516"
+        },
+        {
+          "title": "백앤아×고고프렌즈 국어별동대 1",
+          "author": "한바리. 정수영. 김선. 백앤아. 고고프렌즈",
+          "id": "S000220451467"
+        },
+        {
+          "title": "흔한남매의 흔한 국어 1",
+          "author": "최재연. 도니패밀리. 흔한컴퍼니. 미래엔 국어 교과서 집필진. 흔한남매",
+          "id": "S000220512394"
+        },
+        {
+          "title": "빨간내복야코 어린이 상식 이거 모르면 지구인 아님 4: 세계상식",
+          "author": "박동명. 도니패밀리. 샌드박스네트워크. 빨간내복야코",
+          "id": "S000218331545"
+        },
+        {
+          "title": "빨간내복야코 7",
+          "author": "래아. 서후. 빨간내복야코",
+          "id": "S000221696672"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 66,
+        "buyRevwNumc": 34,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 64
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -1927,8 +5869,7 @@
           "author": "bo******************",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "192491768",
@@ -2018,22 +5959,294 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
     "kyobo": {
       "id": "S000221936389",
       "url": "https://product.kyobobook.co.kr/detail/S000221936389",
-      "overallRank": null,
+      "overallRank": 826,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
-      "overallRankStatus": "not_verified",
+      "rank": [
+        {
+          "label": "국내도서",
+          "rank": 826
+        },
+        {
+          "label": "어린이(초등)",
+          "rank": 48
+        }
+      ],
+      "overallRankSource": "weeklyBest API",
+      "reviewCount": 19,
+      "reviewScore": 9.5,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 13,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 4,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 22,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 6,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 8,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 8,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 1,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 1,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 39,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 10,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 7,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 1,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 22,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 5,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 3,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 9,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 17,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 19,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 21,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 5,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 18,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 18,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 21,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 6,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 4,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 7,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 17,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 15,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 4,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 7,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 8,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 7,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 10,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 11,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 9,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 6,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 4,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 393,
+      "onlineStock": 198,
+      "likeCount": 19,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "언어 천재 윌슨 쌤의 어원 탐험대",
+          "author": "톰 리드 윌슨. 허진. 이언 모리스",
+          "id": "S000221936272"
+        },
+        {
+          "title": "정재승의 인간 탐구 보고서 특별편",
+          "author": "정재은. 김기수. 정재승",
+          "id": "S000220339343"
+        },
+        {
+          "title": "파도 수영 교실",
+          "author": "신현경. 노예지",
+          "id": "S000221816673"
+        },
+        {
+          "title": "스타 문방구로 빠져 빠져 과학",
+          "author": "이광렬. 백윤정. 페리테일",
+          "id": "S000221881911"
+        },
+        {
+          "title": "물리박사 김상욱의 수상한 연구실 11: 전자기파 : 삐빅! 방해 신호 발생",
+          "author": "김하연. 정순규. 강신철. 김상욱",
+          "id": "S000222043548"
+        },
+        {
+          "title": "에그박사의 희귀 멸종 생물2",
+          "author": "팝콘스토리. 홍종현. 이정모. 에그박사",
+          "id": "S000221894070"
+        },
+        {
+          "title": "정재승의 인간 탐구 보고서 19: 지구인의 뇌는 알쏭달쏭 타임머신",
+          "author": "정재은. 김현민. 정재승. 이고은",
+          "id": "S000219001128"
+        },
+        {
+          "title": "변신 슬랑이",
+          "author": "강효미. 이덕화",
+          "id": "S000222016280"
+        },
+        {
+          "title": "비밀이 대출되었습니다",
+          "author": "박현숙. 예란",
+          "id": "S000221880920"
+        },
+        {
+          "title": "김동희 세계관 호기심 환장 RPG",
+          "author": "박종은. 이정태. 김동희 세계관",
+          "id": "S000220574505"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 19,
+        "buyRevwNumc": 12,
+        "revwRvgrAvg": 9.5,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 1,
+        "revwRvgrNumc3": 1,
+        "revwRvgrNumc4": 16
+      },
+      "overallRankStatus": "explicit_source",
       "childrenRankStatus": "not_verified",
       "reviews": [
         {
@@ -2071,8 +6284,7 @@
           "author": "pk*****",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "200097678",
@@ -2168,7 +6380,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -2178,15 +6390,281 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [
+        {
+          "label": "어린이(초등)",
+          "rank": 559
+        }
+      ],
+      "reviewCount": 0,
+      "reviewScore": 0.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 7,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 1,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 4,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 2,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 0,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 2,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 7,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 8,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 2,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 1,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 15,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 1,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 1,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 0,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 1,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 3,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 1,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 1,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 1,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 2,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 1,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 0,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 0,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 73,
+      "onlineStock": 34,
+      "likeCount": 3,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "급식실 대탈출",
+          "author": "서예나. 차야다",
+          "id": "S000222021728"
+        },
+        {
+          "title": "돈의 대모험 2",
+          "author": "료@리버대 학장. 정혜원",
+          "id": "S000221751936"
+        },
+        {
+          "title": "물리박사 김상욱의 수상한 연구실 11: 전자기파 : 삐빅! 방해 신호 발생",
+          "author": "김하연. 정순규. 강신철. 김상욱",
+          "id": "S000222043548"
+        },
+        {
+          "title": "설민석의 한국사 대모험 39",
+          "author": "설민석. 남이담. 정현희. 강석화",
+          "id": "S000222033213"
+        },
+        {
+          "title": "망했어요? 망고 맛 드림!",
+          "author": "서지원. 김기수. 모죠",
+          "id": "S000221816704"
+        },
+        {
+          "title": "유현준의 세계 건축 대모험 6: 만리장성의 불청객",
+          "author": "유현준. 강지혜. 불곰",
+          "id": "S000221935316"
+        },
+        {
+          "title": "너구리 라면 가게 3",
+          "author": "최설희. 김덕영",
+          "id": "S000222045203"
+        },
+        {
+          "title": "암행어사 박아지 5",
+          "author": "천효정. 호산",
+          "id": "S000222070471"
+        },
+        {
+          "title": "지금 세계사 2",
+          "author": "최태성. 류경은",
+          "id": "S000221940890"
+        },
+        {
+          "title": "꽥 만약에 9",
+          "author": "김강현. 홍거북. 김필영. 꽥",
+          "id": "S000221831860"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 0,
+        "buyRevwNumc": 0,
+        "revwRvgrAvg": 0,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 0
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
-      "reviews": [],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      "reviews": []
     },
     "yes24": {
       "id": "202441695",
@@ -2220,7 +6698,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-06T08:28:08+09:00",
+    "t": "2026-12-06T11:42:47+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -2230,11 +6708,278 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "detailError": "Expecting value: line 1 column 1 (char 0)",
-      "inventoryError": "Expecting value: line 1 column 1 (char 0)",
-      "productError": "Expecting value: line 1 column 1 (char 0)",
-      "relatedError": "Expecting value: line 1 column 1 (char 0)",
-      "reviewStatsError": "Expecting value: line 1 column 1 (char 0)",
+      "rank": [
+        {
+          "label": "어린이(초등)",
+          "rank": 567
+        }
+      ],
+      "reviewCount": 24,
+      "reviewScore": 10.0,
+      "stores": [
+        {
+          "name": "광화문",
+          "stock": 15,
+          "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "가든파이브",
+          "stock": 2,
+          "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
+        },
+        {
+          "name": "강남",
+          "stock": 5,
+          "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
+        },
+        {
+          "name": "건대",
+          "stock": 1,
+          "address": "서울시 광진구 능동로 92 롯데백화점 스타시티점 지하1층"
+        },
+        {
+          "name": "동대문",
+          "stock": 1,
+          "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
+        },
+        {
+          "name": "목동",
+          "stock": 3,
+          "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
+        },
+        {
+          "name": "서울대",
+          "stock": 0,
+          "address": "서울특별시 관악구 관악로 1, 서울대학교 학생회관 구내서점"
+        },
+        {
+          "name": "수유",
+          "stock": 3,
+          "address": "서울특별시 강북구 도봉로 348, 교보생명빌딩 지하 1층"
+        },
+        {
+          "name": "영등포",
+          "stock": 2,
+          "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
+        },
+        {
+          "name": "원그로브",
+          "stock": 4,
+          "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
+        },
+        {
+          "name": "은평",
+          "stock": 1,
+          "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
+        },
+        {
+          "name": "이화여대",
+          "stock": 0,
+          "address": "서울특별시 서대문구 이화여대길 52, 이화여자대학교 ECC센터 지하 4층"
+        },
+        {
+          "name": "잠실",
+          "stock": 3,
+          "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
+        },
+        {
+          "name": "천호",
+          "stock": 1,
+          "address": "서울특별시 강동구 올림픽로 664, 대우한강베네시티 지하 1층"
+        },
+        {
+          "name": "청량리",
+          "stock": 1,
+          "address": "서울특별시 동대문구 왕산로 214, 롯데백화점 청량리점 지하 1층"
+        },
+        {
+          "name": "합정",
+          "stock": 1,
+          "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
+        },
+        {
+          "name": "가천대",
+          "stock": 0,
+          "address": "서울 종로구 새문안로3길 23 경희궁의아침 4단지 지하 1층"
+        },
+        {
+          "name": "광교",
+          "stock": 3,
+          "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
+        },
+        {
+          "name": "분당",
+          "stock": 1,
+          "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
+        },
+        {
+          "name": "송도",
+          "stock": 10,
+          "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
+        },
+        {
+          "name": "인천",
+          "stock": 1,
+          "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
+        },
+        {
+          "name": "일산",
+          "stock": 2,
+          "address": "경기도 고양시 일산동구 중앙로 1036, 고양종합터미널 지하 1층"
+        },
+        {
+          "name": "판교",
+          "stock": 3,
+          "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
+        },
+        {
+          "name": "평촌",
+          "stock": 1,
+          "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
+        },
+        {
+          "name": "수원",
+          "stock": 3,
+          "address": "16622 경기도 수원시 팔달구 덕영대로 924 AK플라자 수원점 5F 교보문고"
+        },
+        {
+          "name": "경성대ㆍ부경대",
+          "stock": 1,
+          "address": "부산광역시 남구 수영로 324, 지하 2층"
+        },
+        {
+          "name": "광주상무",
+          "stock": 3,
+          "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
+        },
+        {
+          "name": "대구",
+          "stock": 0,
+          "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
+        },
+        {
+          "name": "대전",
+          "stock": 2,
+          "address": "대전광역시 서구 대덕대로 226, 명동프라자 3층"
+        },
+        {
+          "name": "부산",
+          "stock": 4,
+          "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
+        },
+        {
+          "name": "세종",
+          "stock": 1,
+          "address": "세종특별자치시 한누리대로 411, AK& 3층"
+        },
+        {
+          "name": "센텀시티",
+          "stock": 3,
+          "address": "부산광역시 해운대구 센텀남대로 59, 롯데백화점 센텀시티점 7층"
+        },
+        {
+          "name": "울산",
+          "stock": 3,
+          "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
+        },
+        {
+          "name": "전주",
+          "stock": 1,
+          "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
+        },
+        {
+          "name": "창원",
+          "stock": 4,
+          "address": "경상남도 창원시 성산구 중앙대로 104, 마이우스빌딩 지하 1층"
+        },
+        {
+          "name": "천안",
+          "stock": 1,
+          "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
+        },
+        {
+          "name": "칠곡",
+          "stock": 3,
+          "address": "대구광역시 북구 동암로 104, 3층"
+        },
+        {
+          "name": "해운대 팝업스토어",
+          "stock": 1,
+          "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
+        }
+      ],
+      "storeStockTotal": 94,
+      "onlineStock": 59,
+      "likeCount": 12,
+      "flags": {
+        "mdChoice": true,
+        "soldout": false,
+        "reStock": false,
+        "todayBook": false,
+        "limitSale": false,
+        "coupon": false
+      },
+      "boughtTogether": [
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트1: 소화 기관 몸의 첫 번째 비밀",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000219523042"
+        },
+        {
+          "title": "스타 문방구로 빠져 빠져 과학",
+          "author": "이광렬. 백윤정. 페리테일",
+          "id": "S000221881911"
+        },
+        {
+          "title": "파도 수영 교실",
+          "author": "신현경. 노예지",
+          "id": "S000221816673"
+        },
+        {
+          "title": "물리박사 김상욱의 수상한 연구실 11: 전자기파 : 삐빅! 방해 신호 발생",
+          "author": "김하연. 정순규. 강신철. 김상욱",
+          "id": "S000222043548"
+        },
+        {
+          "title": "법의학자 유성호의 인체 탐구 프로젝트 2: 순환 기관 쿵쾅쿵쾅 멈추지 않는 심장!",
+          "author": "류미정. 김래현. 유성호",
+          "id": "S000220616258"
+        },
+        {
+          "title": "상상초월 인간 진화 대소동",
+          "author": "야나기타 리카오. 정인영. 우노키",
+          "id": "S000221228235"
+        },
+        {
+          "title": "Go Go 카카오프렌즈 과학탐구 1: 갈릴레이와 지동설",
+          "author": "박동현. 우기연",
+          "id": "S000221728014"
+        },
+        {
+          "title": "정재승의 인간 탐구 보고서 20: 우정은 반짝이는 삶의 보물",
+          "author": "정재은. 김현민. 정재승. 이고은",
+          "id": "S000221936389"
+        },
+        {
+          "title": "멜로우TV 팀나빠 2: 나사 빠진 친구들",
+          "author": "안경순. 김기수. 멜로우TV",
+          "id": "S000221947906"
+        },
+        {
+          "title": "수의사 어벤저스 1: 반려견 심장을 지켜라!",
+          "author": "고희정. 이창우. 신윤주",
+          "id": "S000220994661"
+        }
+      ],
+      "reviewStats": {
+        "whlRevwCont": 24,
+        "buyRevwNumc": 7,
+        "revwRvgrAvg": 10,
+        "revwRvgrNumc1": 0,
+        "revwRvgrNumc2": 0,
+        "revwRvgrNumc3": 0,
+        "revwRvgrNumc4": 23
+      },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
       "reviews": [
@@ -2273,8 +7018,7 @@
           "author": "gh****",
           "score": 4
         }
-      ],
-      "reviewContentError": "Expecting value: line 1 column 1 (char 0)"
+      ]
     },
     "yes24": {
       "id": "199459782",
