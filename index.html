@@ -174,7 +174,7 @@ function metricCard(label,val,sub='',d=''){
 function rankStatus(s,field){
   if(s[field+'Status']==='conflicting_source')return '원문 순위 충돌';
   if(num(s[field])>0)return '';
-  if(s.rankError||s.detailError)return '순위 수집 오류';
+  if(s.rankError||s.detailError||(s.rankValidationIssues||[]).length||s.overallRankStatus==='conflicting_source'||s.childrenRankStatus==='conflicting_source')return '순위 수집 오류';
   return '순위 미확인';
 }
 function storeCard(cls,name,s,p,kind){
