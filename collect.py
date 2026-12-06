@@ -790,7 +790,12 @@ def main():
             if info is not None:
                 for issue in validate_ranks(store, info):
                     print("[RANK VALIDATION]", b["id"], store, issue)
-        save_reviews(b, snap)
+        try:
+            save_reviews(b, snap)
+        except Exception as e:
+            # Preserve invalid or inaccessible review files and continue collecting other books.
+            snap["reviewStorageError"] = f"{type(e).__name__}: {e}"
+            print("[REVIEW STORAGE ERROR]", b["id"], snap["reviewStorageError"])
         latest[b["id"]] = snap
         history_rows.append(snap)
         time.sleep(.18)
