@@ -434,7 +434,13 @@ def collect_kyobo(book, overall, children):
         out["rank"] = []
         if "weeklyBest" not in info:
             out["rankError"] = "Kyobo weeklyBest field missing from product API"
-        for item in info.get("weeklyBest") or []:
+        weekly_best = info.get("weeklyBest")
+        if weekly_best is not None and not isinstance(weekly_best, list):
+            out["rankError"] = "Kyobo weeklyBest has invalid format"
+        for item in weekly_best if isinstance(weekly_best, list) else []:
+            if not isinstance(item, dict):
+                out["rankError"] = "Kyobo weeklyBest contains invalid entries"
+                continue
             label = str(item.get("label") or "").strip()
             rank = positive_rank(item.get("rank"))
             if not rank:
