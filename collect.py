@@ -589,6 +589,8 @@ def collect_aladin(book, overall, children):
             if period == "주간":
                 if name.strip() in ("어린이", "어린이 종합"): out["childrenRank"] = rank
                 elif name.strip() in ("종합", "국내도서", "국내도서 종합"): out["overallRank"] = rank
+    if not out["rank"]:
+        out["rankError"] = "No explicit product-page rank found"
     m = re.search(r"100자평\s*\(\s*([\d,]+)\s*\)\s*리뷰\s*\(\s*([\d,]+)\s*\)", t)
     if m:
         out["commentCount"] = as_int(m.group(1))
