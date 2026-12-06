@@ -521,6 +521,7 @@ def collect_yes24(book, overall, children):
     categories = unique(re.findall(r"BestSellerRank_Book/\d+/\?categoryNumber=(\d+)", h, re.I))
     if not categories:
         out["rankError"] = "YES24 rank module reference not found"
+    module_errors = []
     for cat in categories:
         try:
             module = get(f"https://www.yes24.com/Product/addModules/BestSellerRank_Book/{gid}/?categoryNumber={cat}&FreePrice=N", referer=url).text
@@ -535,7 +536,11 @@ def collect_yes24(book, overall, children):
                         if name in ("어린이", "어린이 종합"): out["childrenRank"] = rank
                         elif name in ("종합", "국내도서", "국내도서 종합"): out["overallRank"] = rank
         except Exception as e:
-            out["rankError"] = str(e)
+            module_errors.append(f"category {cat}: {type(e).__name__}: {e}")
+    if module_errors:
+        out["rankError"] = "; ".join(module_errors)
+    elif categories and not out["rank"]:
+        out["rankError"] = "YES24 rank modules returned no explicit rank"
     m = re.search(r"판매지수\s*([\d,]+)", t)
     out["salesIndex"] = as_int(m.group(1)) if m else None
 
