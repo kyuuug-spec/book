@@ -150,7 +150,7 @@ function summaryStats(){
   let rising=0,newReviews=0,collected=0;
   const midnight=Math.floor((Date.now()+9*3600000)/86400000)*86400000-9*3600000;
   for(const b of books){
-    const s=snap(b); if(Number.isFinite(Date.parse(s?.t))&&Date.parse(s.t)>=midnight&&Date.parse(s.t)<=Date.now())collected++;
+    const s=snap(b); if(Number.isFinite(Date.parse(s?.t))&&Date.parse(s.t)>=midnight&&Date.parse(s.t)<=Date.now()&&['kyobo','yes24','aladin'].every(k=>s[k]&&Object.keys(s[k]).length>0&&!s[k+'Error']&&!Object.entries(s[k]).some(([f,v])=>f.endsWith('Error')&&v)&&!(s[k].rankValidationIssues||[]).length&&s[k].overallRankStatus!=='conflicting_source'&&s[k].childrenRankStatus!=='conflicting_source'))collected++;
     const p=prevSnap(b.id,s?.t);
     if(p){
       const pairs=[['kyobo','overallRank'],['yes24','overallRank'],['aladin','overallRank']];
@@ -259,7 +259,7 @@ function renderAll(){
       <div class="sum-card"><div class="sum-icon i1">▣</div><div><div class="sum-k">모니터링 도서</div><div class="sum-v">${books.length}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i2">↗</div><div><div class="sum-k">순위 상승</div><div class="sum-v">${sum.rising}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i3">●</div><div><div class="sum-k" title="한국 시간 자정 기준 리뷰 수 순증가분. 자정 이전 기록이 없으면 당일 첫 정상 기록 기준.">오늘 신규 리뷰</div><div class="sum-v">${sum.newReviews}건</div></div></div>
-      <div class="sum-card"><div class="sum-icon i4">✓</div><div><div class="sum-k">오늘 수집 상태</div><div class="sum-v">${books.length>0&&sum.collected===books.length?'정상':sum.collected?`${sum.collected}/${books.length}권`:'대기'}</div></div></div>
+      <div class="sum-card"><div class="sum-icon i4">✓</div><div><div class="sum-k">오늘 수집 상태</div><div class="sum-v">${books.length>0&&sum.collected===books.length?'정상':`${sum.collected}/${books.length}권 정상`}</div></div></div>
     </section>
 
     ${comparison()}
@@ -267,7 +267,7 @@ function renderAll(){
     <section class="hero">
       <img class="hero-cover" src="${cover(b)}" onerror="this.style.visibility='hidden'">
       <div><h2>${esc(b.title)}</h2><div class="meta">ISBN ${esc(b.isbn)} · 아울북</div>
-        <div class="tags"><span class="tag tb">리뷰 수집</span><span class="tag tg">순위 수집</span><span class="tag tp">${s?.t?'정상':'수집 대기'}</span></div>
+        <div class="tags"><span class="tag tb">리뷰 수집</span><span class="tag tg">순위 수집</span><span class="tag tp">${s?.t?'수집 기록 있음':'수집 대기'}</span></div>
       </div>
       <div class="hero-right"><b>교보 · YES24 · 알라딘</b><br>1시간마다 자동 수집<br>최근 공개 리뷰 및 순위 추적</div>
     </section>
