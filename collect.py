@@ -664,7 +664,8 @@ def save_reviews(book, snap):
         for store in ("kyobo", "yes24", "aladin")
     ):
         raise ValueError(f"Invalid existing review data: {path}; refusing to overwrite")
-    result = {"updated": snap["t"], "errors": {}}
+    # Preserve unrelated metadata from older review-file schemas.
+    result = {**previous, "updated": snap["t"], "errors": {}}
     for store in ("kyobo", "yes24", "aladin"):
         try:
             rows = dedicated_reviews(store, book)
