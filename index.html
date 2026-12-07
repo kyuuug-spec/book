@@ -80,7 +80,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&
 const has=n=>(typeof n==='number'||(typeof n==='string'&&n.trim()!==''))&&Number.isFinite(Number(n));
 const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n==='string'&&!n.trim()))return null;const v=Number(n);return Number.isFinite(v)?v:null;};
 const fmt=n=>num(n)!==null?num(n).toLocaleString('ko-KR'):'–';
-const rank=n=>{n=num(n);return n&&n>0?`${n.toLocaleString('ko-KR')}위`:'–'};
+const validRank=n=>{const v=num(n);return Number.isSafeInteger(v)&&v>0?v:null;};
+const rank=n=>{n=validRank(n);return n!==null?`${n.toLocaleString('ko-KR')}위`:'–'};
 const cover=b=>b?.yes24?`https://image.yes24.com/goods/${b.yes24}/XL`:`https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/${b.isbn}.jpg`;
 const snap=b=>latest[b?.id]||{};
 const selected=()=>books.find(b=>b.id===decodeURIComponent(location.hash.slice(1)))||books[0];
@@ -141,7 +142,7 @@ function prevSnap(id,currentT){
   return rows[0]||null;
 }
 function deltaRank(cur,prev){
-  cur=num(cur);prev=num(prev);
+  cur=validRank(cur);prev=validRank(prev);
   if(cur===null||prev===null||cur<=0||prev<=0||cur===prev)return '';
   const d=prev-cur;
   return `<span class="delta ${d>0?'up':'down'}">${d>0?'▲':'▼'} ${Math.abs(d)}</span>`;
@@ -173,7 +174,7 @@ function metricCard(label,val,sub='',d=''){
 }
 function rankStatus(s,field){
   if(s[field+'Status']==='conflicting_source')return '원문 순위 충돌';
-  if(num(s[field])>0)return '';
+  if(validRank(s[field])!==null)return '';
   if(s.rankError||s.detailError||(s.rankValidationIssues||[]).length||s.overallRankStatus==='conflicting_source'||s.childrenRankStatus==='conflicting_source')return '순위 수집 오류';
   return '순위 미확인';
 }
@@ -208,8 +209,8 @@ function chartRows(b){
 }
 function metricValue(row,store){
   const x=row?.[store]||{};
-  if(metric==='overallRank')return num(x.overallRank)>0&&x.overallRankStatus!=='conflicting_source'?num(x.overallRank):null;
-  if(metric==='childrenRank')return num(x.childrenRank)>0&&x.childrenRankStatus!=='conflicting_source'?num(x.childrenRank):null;
+  if(metric==='overallRank')return x.overallRankStatus!=='conflicting_source'?validRank(x.overallRank):null;
+  if(metric==='childrenRank')return x.childrenRankStatus!=='conflicting_source'?validRank(x.childrenRank):null;
   if(metric==='reviews')return num(x.reviewCount);
   if(metric==='sales')return store==='yes24'?num(x.salesIndex):store==='aladin'?num(x.salesPoint):null;
   return null;
