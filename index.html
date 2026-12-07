@@ -155,7 +155,7 @@ function summaryStats(){
     const p=prevSnap(b.id,s?.t);
     if(p){
       const pairs=[['kyobo','overallRank'],['yes24','overallRank'],['aladin','overallRank']];
-      if(pairs.some(([k,f])=>s[k]?.[f+'Status']!=='conflicting_source'&&p[k]?.[f+'Status']!=='conflicting_source'&&num(s[k]?.[f])>0&&num(p[k]?.[f])>0&&num(s[k][f])<num(p[k][f]))) rising++;
+      if(pairs.some(([k,f])=>s[k]?.[f+'Status']!=='conflicting_source'&&p[k]?.[f+'Status']!=='conflicting_source'&&validRank(s[k]?.[f])!==null&&validRank(p[k]?.[f])!==null&&validRank(s[k][f])<validRank(p[k][f]))) rising++;
     }
     if(!s?.t||Date.parse(s.t)<midnight)continue;
     const rows=hist.filter(x=>x?.book===b.id&&x?.t&&Date.parse(x.t)<Date.parse(s.t)).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t));
@@ -243,7 +243,7 @@ function svgChart(b){
 let comparisonOpen=false;
 function comparison(){
  const fields=[['kyobo','overallRank','교보 종합'],['kyobo','childrenRank','교보 어린이'],['yes24','overallRank','YES24 종합'],['yes24','childrenRank','YES24 어린이'],['aladin','overallRank','알라딘 종합'],['aladin','childrenRank','알라딘 어린이'],['yes24','salesIndex','판매지수'],['aladin','salesPoint','Sales Point']];
- const rows=[...filteredBooks()].sort((a,b)=>{if(sortField==='title')return a.title.localeCompare(b.title,'ko');const [k,f]=sortField.split('.');const value=b=>{const v=snap(b)[k]||{};const n=num(v[f]);return f.includes('Rank')&&(n===null||n<=0||v[f+'Status']==='conflicting_source')?null:n;};const av=value(a),bv=value(b);return av===null&&bv===null?a.title.localeCompare(b.title,'ko'):av===null?1:bv===null?-1:f.includes('Rank')?av-bv:bv-av;});
+ const rows=[...filteredBooks()].sort((a,b)=>{if(sortField==='title')return a.title.localeCompare(b.title,'ko');const [k,f]=sortField.split('.');const value=b=>{const v=snap(b)[k]||{};return f.includes('Rank')?(v[f+'Status']==='conflicting_source'?null:validRank(v[f])):num(v[f]);};const av=value(a),bv=value(b);return av===null&&bv===null?a.title.localeCompare(b.title,'ko'):av===null?1:bv===null?-1:f.includes('Rank')?av-bv:bv-av;});
  return `<details class="panel" id="comparisonPanel" ${comparisonOpen?"open":""}><summary style="cursor:pointer;font-weight:700">전체 도서 비교</summary><div class="panel-title" style="margin-top:12px;justify-content:flex-end"><select id="compareSort"><option value="title">도서명</option>${fields.map(([k,f,l])=>`<option value="${k}.${f}" ${sortField===k+'.'+f?'selected':''}>${l}</option>`).join('')}</select></div><div style="overflow:auto"><table class="review-table"><thead><tr><th>도서</th>${fields.map(x=>`<th>${x[2]}</th>`).join('')}</tr></thead><tbody>${rows.map(b=>`<tr><td><a href="#${encodeURIComponent(b.id)}">${esc(b.title)}</a></td>${fields.map(([k,f])=>`<td>${f.includes('Rank')?(snap(b)[k]?.[f+'Status']==='conflicting_source'?'원문 충돌':rank(snap(b)[k]?.[f])):fmt(snap(b)[k]?.[f])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
 }
 function renderAll(){
