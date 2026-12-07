@@ -100,8 +100,8 @@ async function load(){
     try{
       const [b,l,h]=await Promise.all([
         fresh('books.json'),
-        fresh('data/latest.json').catch(()=>({})),
-        fresh('data/history.jsonl','text').catch(()=>'')
+        fresh('data/latest.json'),
+        fresh('data/history.jsonl','text')
       ]);
       books=b;latest=l||{};hist=(h||'').split(/\n+/).filter(Boolean).map(x=>{try{return JSON.parse(x)}catch{return null}}).filter(Boolean);
       if(!location.hash&&books[0]) history.replaceState(null,'','#'+books[0].id);
