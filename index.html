@@ -208,7 +208,8 @@ function reviewArray(s){
   return arr.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,6);
 }
 function chartRows(b){
-  return hist.filter(x=>x?.book===b.id&&x?.t&&Number.isFinite(Date.parse(x.t))).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t)).filter(x=>days===0||Date.parse(x.t)>=Date.now()-days*86400000);
+  const now=Date.now();
+  return hist.filter(x=>x?.book===b.id&&x?.t&&Number.isFinite(Date.parse(x.t))&&Date.parse(x.t)<=now).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t)).filter(x=>days===0||Date.parse(x.t)>=now-days*86400000);
 }
 function metricValue(row,store){
   const x=row?.[store]||{};
