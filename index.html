@@ -86,7 +86,7 @@ const validReviewCount=x=>{const raw=x?.reviewCount;if(typeof raw==='string'&&!/
 const rank=n=>{n=validRank(n);return n!==null?`${n.toLocaleString('ko-KR')}위`:'–'};
 const cover=b=>b?.yes24?`https://image.yes24.com/goods/${b.yes24}/XL`:`https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/${b.isbn}.jpg`;
 const snap=b=>latest[b?.id]||{};
-const selected=()=>books.find(b=>b.id===decodeURIComponent(location.hash.slice(1)))||books[0];
+const selected=()=>{let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{id=''}return books.find(b=>b.id===id)||books[0];};
 
 async function fresh(url,type='json'){
   const sep=url.includes('?')?'&':'?';
