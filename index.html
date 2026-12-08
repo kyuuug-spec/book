@@ -158,7 +158,7 @@ function summaryStats(){
       const pairs=[['kyobo','overallRank'],['yes24','overallRank'],['aladin','overallRank']];
       if(pairs.some(([k,f])=>s[k]?.[f+'Status']!=='conflicting_source'&&p[k]?.[f+'Status']!=='conflicting_source'&&validRank(s[k]?.[f])!==null&&validRank(p[k]?.[f])!==null&&validRank(s[k][f])<validRank(p[k][f]))) rising++;
     }
-    if(!s?.t||Date.parse(s.t)<midnight)continue;
+    if(!Number.isFinite(Date.parse(s?.t))||Date.parse(s.t)<midnight||Date.parse(s.t)>Date.now())continue;
     const rows=hist.filter(x=>x?.book===b.id&&x?.t&&Date.parse(x.t)<Date.parse(s.t)).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t));
     for(const k of ['kyobo','yes24','aladin']){
       const valid=x=>validReviewCount(x?.[k])!==null;
