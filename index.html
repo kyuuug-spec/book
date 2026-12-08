@@ -201,7 +201,9 @@ function storeCard(cls,name,s,p,kind){
 function reviewArray(s){
   const arr=[];
   for(const [k,name,cls] of [['kyobo','교보문고','rk'],['yes24','YES24','ry'],['aladin','알라딘','ra']]){
-    for(const r of (s?.[k]?.reviews||[])) arr.push({...r,store:name,cls});
+    const reviews=s?.[k]?.reviews;
+    if(!Array.isArray(reviews)) continue;
+    for(const r of reviews) if(r && typeof r==='object' && !Array.isArray(r)) arr.push({...r,store:name,cls});
   }
   return arr.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,6);
 }
