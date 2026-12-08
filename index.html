@@ -134,12 +134,12 @@ function renderBookList(){
   document.querySelectorAll('.book-row').forEach(x=>x.onclick=()=>{location.hash=encodeURIComponent(x.dataset.id)});
 }
 function latestTime(){
-  const ss=Object.values(latest).filter(x=>Number.isFinite(Date.parse(x?.t))).sort((a,b)=>Date.parse(b.t)-Date.parse(a.t));
+  const ss=Object.values(latest).filter(x=>Number.isFinite(Date.parse(x?.t))&&Date.parse(x.t)<=Date.now()).sort((a,b)=>Date.parse(b.t)-Date.parse(a.t));
   return ss[0]?.t?new Date(ss[0].t):null;
 }
 function prevSnap(id,currentT){
   const cutoff=Date.parse(currentT);
-  if(!Number.isFinite(cutoff))return null;
+  if(!Number.isFinite(cutoff)||cutoff>Date.now())return null;
   const rows=hist.filter(x=>x?.book===id&&Number.isFinite(Date.parse(x.t))&&Date.parse(x.t)<cutoff).sort((a,b)=>Date.parse(b.t)-Date.parse(a.t));
   return rows[0]||null;
 }
@@ -317,8 +317,8 @@ function renderAll(){
           <div class="review-text">“${esc(r.content||'')}”</div>
         </article>`).join(''):`<div class="empty">현재 수집된 리뷰 본문이 없습니다.</div>`}</div>
     </section>
-    <section class="panel" style="margin-top:12px"><h3>교보문고 매장별 재고</h3><div style="max-height:220px;overflow:auto"><table class="review-table"><tbody>${(s.kyobo?.stores||[]).map(x=>`<tr><td>${esc(x.name)}</td><td>${fmt(x.stock)}</td></tr>`).join('')}</tbody></table></div><div class="small-note">${esc(s.kyobo?.inventoryError||'')}</div></section>
-    <section class="panel" style="margin-top:12px"><h3>교보문고 함께 구매한 도서</h3><div>${(s.kyobo?.boughtTogether||[]).map(x=>`<div>${esc(x.title)} · ${esc(x.author||"")}</div>`).join("")||"수집된 연관 도서 없음"}</div></section>`;
+    <section class="panel" style="margin-top:12px"><h3>교보문고 매장별 재고</h3><div style="max-height:220px;overflow:auto"><table class="review-table"><tbody>${(Array.isArray(s.kyobo?.stores)?s.kyobo.stores:[]).filter(x=>x&&typeof x==='object').map(x=>`<tr><td>${esc(x.name)}</td><td>${fmt(x.stock)}</td></tr>`).join('')}</tbody></table></div><div class="small-note">${esc(s.kyobo?.inventoryError||'')}</div></section>
+    <section class="panel" style="margin-top:12px"><h3>교보문고 함께 구매한 도서</h3><div>${(Array.isArray(s.kyobo?.boughtTogether)?s.kyobo.boughtTogether:[]).filter(x=>x&&typeof x==='object').map(x=>`<div>${esc(x.title)} · ${esc(x.author||"")}</div>`).join("")||"수집된 연관 도서 없음"}</div></section>`;
   document.querySelectorAll('[data-m]').forEach(x=>x.onclick=()=>{metric=x.dataset.m;renderAll()});
   document.querySelectorAll('[data-days]').forEach(x=>x.onclick=()=>{days=Number(x.dataset.days);renderAll()});
   $('#comparisonPanel').ontoggle=e=>{if(e.target.isConnected)comparisonOpen=e.target.open};
