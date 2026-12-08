@@ -251,7 +251,8 @@ function renderAll(){
   const b=selected();if(!b)return;
   const s=snap(b),p=prevSnap(b.id,s?.t),sum=summaryStats(),dt=latestTime();
   const rev=reviewArray(s);
-  const reviewTotal=['kyobo','yes24','aladin'].reduce((a,k)=>a+(num(s?.[k]?.reviewCount)||0),0);
+  const reviewCounts=['kyobo','yes24','aladin'].map(k=>{const v=s?.[k];const n=num(v?.reviewCount);return v?.reviewCountError||v?.reviewStatsError||v?.reviewCount==null||v.reviewCount===''||!Number.isInteger(n)||n<0?null:n;});
+  const reviewTotal=reviewCounts.every(n=>n!==null)?reviewCounts.reduce((a,n)=>a+n,0):null;
 
   $('#appBody').className='';
   $('#appBody').innerHTML=`
@@ -292,7 +293,7 @@ function renderAll(){
         <div class="small-note">초록 교보문고 · 파랑 YES24 · 보라 알라딘</div>
       </div>
       <div class="panel">
-        <div class="panel-title"><h3>리뷰 현황</h3><b style="font-size:11px;color:#74839a">총 ${fmt(reviewTotal)}건</b></div>
+        <div class="panel-title"><h3>리뷰 현황</h3><b style="font-size:11px;color:#74839a">${reviewTotal===null?'전체 합계 확인 불가':`총 ${fmt(reviewTotal)}건`}</b></div>
         <table class="review-table"><thead><tr><th>서점명</th><th>리뷰 수</th></tr></thead><tbody>
           <tr><td>교보문고</td><td>${fmt(s.kyobo?.reviewCount)}</td></tr>
           <tr><td>YES24</td><td>${fmt(s.yes24?.reviewCount)}</td></tr>
