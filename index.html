@@ -81,6 +81,7 @@ const has=n=>(typeof n==='number'||(typeof n==='string'&&n.trim()!==''))&&Number
 const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n==='string'&&!n.trim()))return null;const v=Number(n);return Number.isFinite(v)?v:null;};
 const fmt=n=>num(n)!==null?num(n).toLocaleString('ko-KR'):'–';
 const validRank=n=>{const v=num(n);return Number.isSafeInteger(v)&&v>0?v:null;};
+const validReviewCount=x=>{const n=num(x?.reviewCount);return x?.reviewCountError||x?.reviewStatsError||!Number.isSafeInteger(n)||n<0?null:n;};
 const rank=n=>{n=validRank(n);return n!==null?`${n.toLocaleString('ko-KR')}위`:'–'};
 const cover=b=>b?.yes24?`https://image.yes24.com/goods/${b.yes24}/XL`:`https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/${b.isbn}.jpg`;
 const snap=b=>latest[b?.id]||{};
@@ -160,11 +161,11 @@ function summaryStats(){
     if(!s?.t||Date.parse(s.t)<midnight)continue;
     const rows=hist.filter(x=>x?.book===b.id&&x?.t&&Date.parse(x.t)<Date.parse(s.t)).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t));
     for(const k of ['kyobo','yes24','aladin']){
-      const valid=x=>x?.[k]?.reviewCount!=null&&x[k].reviewCount!==''&&num(x[k].reviewCount)!==null&&!x[k].reviewCountError;
+      const valid=x=>validReviewCount(x?.[k])!==null;
       if(!valid(s))continue;
       const prior=rows.filter(x=>valid(x)&&Date.parse(x.t)<=midnight);
       const base=prior[prior.length-1]||rows.find(x=>valid(x)&&Date.parse(x.t)>=midnight);
-      if(base)newReviews+=Math.max(0,num(s[k].reviewCount)-num(base[k].reviewCount));
+      if(base)newReviews+=Math.max(0,validReviewCount(s[k])-validReviewCount(base[k]));
     }
   }
   return {rising,newReviews,collected};
@@ -191,7 +192,7 @@ function storeCard(cls,name,s,p,kind){
     <div class="metrics">
       ${metricCard('종합 베스트',s.overallRankStatus==='conflicting_source'?'–':rank(s.overallRank),rankStatus(s,'overallRank'),s.overallRankStatus==='conflicting_source'||pp.overallRankStatus==='conflicting_source'?'':deltaRank(s.overallRank,pp.overallRank))}
       ${metricCard('어린이 베스트',s.childrenRankStatus==='conflicting_source'?'–':rank(s.childrenRank),rankStatus(s,'childrenRank'),s.childrenRankStatus==='conflicting_source'||pp.childrenRankStatus==='conflicting_source'?'':deltaRank(s.childrenRank,pp.childrenRank))}
-      ${metricCard('리뷰 수',fmt(s.reviewCount))}
+      ${metricCard('리뷰 수',fmt(validReviewCount(s)))}
       ${metricCard('평점',has(s.reviewScore)?fmt(s.reviewScore):'–')}
       ${extra}
     </div>
@@ -211,7 +212,7 @@ function metricValue(row,store){
   const x=row?.[store]||{};
   if(metric==='overallRank')return x.overallRankStatus!=='conflicting_source'?validRank(x.overallRank):null;
   if(metric==='childrenRank')return x.childrenRankStatus!=='conflicting_source'?validRank(x.childrenRank):null;
-  if(metric==='reviews')return num(x.reviewCount);
+  if(metric==='reviews')return validReviewCount(x);
   if(metric==='sales')return store==='yes24'?num(x.salesIndex):store==='aladin'?num(x.salesPoint):null;
   return null;
 }
@@ -251,7 +252,7 @@ function renderAll(){
   const b=selected();if(!b)return;
   const s=snap(b),p=prevSnap(b.id,s?.t),sum=summaryStats(),dt=latestTime();
   const rev=reviewArray(s);
-  const reviewCounts=['kyobo','yes24','aladin'].map(k=>{const v=s?.[k];const n=num(v?.reviewCount);return v?.reviewCountError||v?.reviewStatsError||v?.reviewCount==null||v.reviewCount===''||!Number.isInteger(n)||n<0?null:n;});
+  const reviewCounts=['kyobo','yes24','aladin'].map(k=>validReviewCount(s?.[k]));
   const reviewTotal=reviewCounts.every(n=>n!==null)?reviewCounts.reduce((a,n)=>a+n,0):null;
 
   $('#appBody').className='';
@@ -295,9 +296,9 @@ function renderAll(){
       <div class="panel">
         <div class="panel-title"><h3>리뷰 현황</h3><b style="font-size:11px;color:#74839a">${reviewTotal===null?'전체 합계 확인 불가':`총 ${fmt(reviewTotal)}건`}</b></div>
         <table class="review-table"><thead><tr><th>서점명</th><th>리뷰 수</th></tr></thead><tbody>
-          <tr><td>교보문고</td><td>${fmt(s.kyobo?.reviewCount)}</td></tr>
-          <tr><td>YES24</td><td>${fmt(s.yes24?.reviewCount)}</td></tr>
-          <tr><td>알라딘</td><td>${fmt(s.aladin?.reviewCount)}</td></tr>
+          <tr><td>교보문고</td><td>${fmt(validReviewCount(s.kyobo))}</td></tr>
+          <tr><td>YES24</td><td>${fmt(validReviewCount(s.yes24))}</td></tr>
+          <tr><td>알라딘</td><td>${fmt(validReviewCount(s.aladin))}</td></tr>
         </tbody></table>
       </div>
     </section>
