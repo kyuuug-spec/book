@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -206,7 +206,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 6,
+      "onlineStock": 5,
       "likeCount": 397,
       "flags": {
         "mdChoice": true,
@@ -406,7 +406,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -612,7 +612,7 @@
         }
       ],
       "storeStockTotal": 20,
-      "onlineStock": 4,
+      "onlineStock": 8,
       "likeCount": 38,
       "flags": {
         "mdChoice": true,
@@ -807,7 +807,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -843,7 +843,7 @@
         },
         {
           "name": "동대문",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
         },
         {
@@ -1012,7 +1012,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 23,
+      "storeStockTotal": 22,
       "onlineStock": 9,
       "likeCount": 22,
       "flags": {
@@ -1186,7 +1186,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1392,7 +1392,7 @@
         }
       ],
       "storeStockTotal": 38,
-      "onlineStock": 22,
+      "onlineStock": 21,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -1592,7 +1592,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1798,7 +1798,7 @@
         }
       ],
       "storeStockTotal": 30,
-      "onlineStock": 11,
+      "onlineStock": 25,
       "likeCount": 42,
       "flags": {
         "mdChoice": true,
@@ -1990,7 +1990,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2196,7 +2196,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 3,
+      "onlineStock": 17,
       "likeCount": 29,
       "flags": {
         "mdChoice": true,
@@ -2388,7 +2388,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2594,7 +2594,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 14,
+      "onlineStock": 13,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -2789,7 +2789,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -2815,7 +2815,7 @@
         },
         {
           "name": "강남",
-          "stock": 4,
+          "stock": 3,
           "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
         },
         {
@@ -2994,8 +2994,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 50,
-      "onlineStock": 2,
+      "storeStockTotal": 49,
+      "onlineStock": 20,
       "likeCount": 90,
       "flags": {
         "mdChoice": true,
@@ -3195,7 +3195,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3226,7 +3226,7 @@
         },
         {
           "name": "강남",
-          "stock": 4,
+          "stock": 3,
           "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
         },
         {
@@ -3405,8 +3405,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 59,
-      "onlineStock": 36,
+      "storeStockTotal": 58,
+      "onlineStock": 35,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -3606,7 +3606,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3622,7 +3622,7 @@
           "rank": 617
         }
       ],
-      "reviewCount": 106,
+      "reviewCount": 107,
       "reviewScore": 10.0,
       "stores": [
         {
@@ -3817,7 +3817,7 @@
         }
       ],
       "storeStockTotal": 43,
-      "onlineStock": 22,
+      "onlineStock": 20,
       "likeCount": 55,
       "flags": {
         "mdChoice": true,
@@ -3880,13 +3880,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 106,
-        "buyRevwNumc": 70,
+        "whlRevwCont": 107,
+        "buyRevwNumc": 71,
         "revwRvgrAvg": 10,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 0,
         "revwRvgrNumc3": 1,
-        "revwRvgrNumc4": 78
+        "revwRvgrNumc4": 79
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -4017,7 +4017,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4093,7 +4093,7 @@
         },
         {
           "name": "잠실",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
         },
         {
@@ -4222,8 +4222,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 53,
-      "onlineStock": 0,
+      "storeStockTotal": 52,
+      "onlineStock": 16,
       "likeCount": 39,
       "flags": {
         "mdChoice": true,
@@ -4389,7 +4389,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4595,7 +4595,7 @@
         }
       ],
       "storeStockTotal": 58,
-      "onlineStock": 5,
+      "onlineStock": 22,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4776,7 +4776,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -4982,7 +4982,7 @@
         }
       ],
       "storeStockTotal": 68,
-      "onlineStock": 9,
+      "onlineStock": 6,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -5152,7 +5152,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5358,8 +5358,8 @@
         }
       ],
       "storeStockTotal": 73,
-      "onlineStock": 4,
-      "likeCount": 24,
+      "onlineStock": 22,
+      "likeCount": 25,
       "flags": {
         "mdChoice": true,
         "soldout": false,
@@ -5558,7 +5558,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5764,7 +5764,7 @@
         }
       ],
       "storeStockTotal": 99,
-      "onlineStock": 20,
+      "onlineStock": 16,
       "likeCount": 15,
       "flags": {
         "mdChoice": true,
@@ -5964,7 +5964,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6075,7 +6075,7 @@
         },
         {
           "name": "광교",
-          "stock": 17,
+          "stock": 16,
           "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
         },
         {
@@ -6179,8 +6179,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 376,
-      "onlineStock": 164,
+      "storeStockTotal": 375,
+      "onlineStock": 154,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -6308,12 +6308,20 @@
         "베스트 어린이 43위 | 어린이 top20 1주"
       ],
       "salesIndex": 19914,
-      "reviewCount": 32,
+      "reviewCount": 34,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "explicit_source",
       "childrenRankSource": "BestSellerRank_Book",
       "reviews": [
+        {
+          "content": "...하는 아이가 좋아하는 시리즈 중 하나에요.신간 나왔다는 알림 뜨면 바로바로 구매합니다.아이도 너무 재밌어하고 유익하고여러번 읽고 또 읽네요~읽을때마다 재밌어 합니다.다음 시리즈 주제는 뭘지 궁금해하네요.읽고 할 이야기도 많고 흥미로운 책이에요!! 더보기",
+          "date": "2026.12.08."
+        },
+        {
+          "content": "초등아들이 무척이나 좋아하는 시리즈라 신간이 나왔다는소식에 계속 사달라 졸라 구매했어요.제가 봐도 신나는 책입니다. 받자마자 읽더니 주인공들의 이야기를 다 스포해버립니다. 다음 시즌도 있을거라며 언제 나올지 잔뜩 기대하고 있습니다. 더보기",
+          "date": "2026.12.08."
+        },
         {
           "content": "뇌과학자 정재승 교수의 기획으로 인간의 뇌와 마음, 행동의 과학적 원리를 어린이들의 눈높이에 맞춰 풀어내는 인기 교양 만화 시리즈의 스무 번째 이야기입니다. 외계인 '아우'와 지구인 친구들이 펼치는 흥미진진한 에피소드 속에서 우리가 매일 겪는 기억의 저장과 망각 과정, 효과적인 학습의 뇌과학적 메커니즘, 그리고 뇌를 건강하게 회복시키는 수면과 꿈의... 더보기",
           "date": "2026.12.06."
@@ -6325,14 +6333,6 @@
         {
           "content": "시리즈 전체 보유중입니다.케릭터들도 좋아하고 혼자 들여다보고 또 보고~하며 좋아하는 작가님이 될정도로 애정하는 인간탐구시리즈! 신간 나오면 무조건 구매해줍니다. 행복해하며 비닐뜯는 아이를 보면 저도 따라서 즐거워집니다! 조만간 둘째도 읽게 접해줘야할텐데, 그전에 저부터 정독해보렵니다^^ 더보기",
           "date": "2026.11.30."
-        },
-        {
-          "content": "＜도서 제공＞정재승의 인간 탐구 보고서 20권- 우정은 반짝이는 삶의 보물은외계인 탐사대의 시선으로 지구인의 ‘우정’을 살펴보는 어린이 뇌과학 학습만화예요.친구끼리 왜 말투나 행동이 닮아 가는지,우정이 마음과 건강에 어떤 영향을 주는지 이야기 속에서 알아갈 수 있어요.초2 아들은 할머니 삼총사 이야기가 가장 기억에 남았대요.읽다가 학기 초에 혼자... 더보기",
-          "date": "2026.11.29."
-        },
-        {
-          "content": "인간이 어떤 존재인지 외계인의 시선에서 바라보고 생각하게 해준 ＜정재승의 인간탐구보고서＞를 만나봤어요.색다른 관점에서 보는 뇌과학 이야기는 읽을수록 호기롭고 재미있어서 계속 찾게 되는거 같아요.이번 편은 \"우정\"을 키워드로 다양한 에피소드들이 등장하고 뇌과학 시점에서 이야기를 펼쳐나갑니다. 우리는 살아가면서 누군가와 소통을 하고 마음을 나누... 더보기",
-          "date": "2026.11.27."
         }
       ]
     },
@@ -6385,7 +6385,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6596,7 +6596,7 @@
         }
       ],
       "storeStockTotal": 71,
-      "onlineStock": 27,
+      "onlineStock": 25,
       "likeCount": 3,
       "flags": {
         "mdChoice": true,
@@ -6705,7 +6705,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-08T14:26:04+09:00",
+    "t": "2026-12-09T02:10:40+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -6731,7 +6731,7 @@
         },
         {
           "name": "가든파이브",
-          "stock": 1,
+          "stock": 2,
           "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
         },
         {
@@ -6751,7 +6751,7 @@
         },
         {
           "name": "목동",
-          "stock": 3,
+          "stock": 1,
           "address": "서울특별시 양천구 목동서로 159-1, CBS 지하 1층"
         },
         {
@@ -6906,7 +6906,7 @@
         },
         {
           "name": "칠곡",
-          "stock": 3,
+          "stock": 2,
           "address": "대구광역시 북구 동암로 104, 3층"
         },
         {
@@ -6915,8 +6915,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 91,
-      "onlineStock": 55,
+      "storeStockTotal": 89,
+      "onlineStock": 52,
       "likeCount": 12,
       "flags": {
         "mdChoice": true,
