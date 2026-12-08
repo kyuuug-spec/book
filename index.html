@@ -81,6 +81,7 @@ const has=n=>(typeof n==='number'||(typeof n==='string'&&n.trim()!==''))&&Number
 const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n==='string'&&!n.trim()))return null;const v=Number(n);return Number.isFinite(v)?v:null;};
 const fmt=n=>num(n)!==null?num(n).toLocaleString('ko-KR'):'–';
 const validRank=n=>{if(typeof n==='string'&&!/^\d+$/.test(n.trim()))return null;const v=num(n);return Number.isSafeInteger(v)&&v>0?v:null;};
+const confirmedRank=(s,f)=>s?.rankError||s?.[f+'Status']==='conflicting_source'?null:validRank(s?.[f]);
 const validReviewCount=x=>{const raw=x?.reviewCount;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return x?.reviewCountError||x?.reviewStatsError||!Number.isSafeInteger(n)||n<0?null:n;};
 const rank=n=>{n=validRank(n);return n!==null?`${n.toLocaleString('ko-KR')}위`:'–'};
 const cover=b=>b?.yes24?`https://image.yes24.com/goods/${b.yes24}/XL`:`https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/${b.isbn}.jpg`;
@@ -156,7 +157,7 @@ function summaryStats(){
     const p=prevSnap(b.id,s?.t);
     if(p){
       const pairs=[['kyobo','overallRank'],['yes24','overallRank'],['aladin','overallRank']];
-      if(pairs.some(([k,f])=>s[k]?.[f+'Status']!=='conflicting_source'&&p[k]?.[f+'Status']!=='conflicting_source'&&validRank(s[k]?.[f])!==null&&validRank(p[k]?.[f])!==null&&validRank(s[k][f])<validRank(p[k][f]))) rising++;
+      if(pairs.some(([k,f])=>confirmedRank(s[k],f)!==null&&confirmedRank(p[k],f)!==null&&confirmedRank(s[k],f)<confirmedRank(p[k],f))) rising++;
     }
     if(!Number.isFinite(Date.parse(s?.t))||Date.parse(s.t)<midnight||Date.parse(s.t)>Date.now())continue;
     const rows=hist.filter(x=>x?.book===b.id&&x?.t&&Date.parse(x.t)<Date.parse(s.t)).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t));
@@ -175,8 +176,9 @@ function metricCard(label,val,sub='',d=''){
 }
 function rankStatus(s,field){
   if(s[field+'Status']==='conflicting_source')return '원문 순위 충돌';
+  if(s.rankError)return '순위 수집 오류';
   if(validRank(s[field])!==null)return '';
-  if(s.rankError||s.detailError||(s.rankValidationIssues||[]).length||s.overallRankStatus==='conflicting_source'||s.childrenRankStatus==='conflicting_source')return '순위 수집 오류';
+  if(s.detailError||(Array.isArray(s.rankValidationIssues)&&s.rankValidationIssues.length)||s.overallRankStatus==='conflicting_source'||s.childrenRankStatus==='conflicting_source')return '순위 수집 오류';
   return '순위 미확인';
 }
 function storeCard(cls,name,s,p,kind){
@@ -190,8 +192,8 @@ function storeCard(cls,name,s,p,kind){
     ${Object.entries(s).filter(([k,v])=>k.endsWith('Error')&&v).map(([k,v])=>`<div class="ms" style="padding:4px 10px" role="status">${esc(({reviewContentError:'리뷰 본문',inventoryError:'재고',productError:'상품 정보',relatedError:'연관 도서',reviewStatsError:'리뷰 통계',rankError:'순위',detailError:'상세 정보'})[k]||k)} 수집 오류: ${esc(String(v))}</div>`).join('')}
     ${(Array.isArray(s.rankValidationIssues)?s.rankValidationIssues:[]).map(v=>`<div class="ms" style="padding:4px 10px">${esc(String(v))}</div>`).join('')}
     <div class="metrics">
-      ${metricCard('종합 베스트',s.overallRankStatus==='conflicting_source'?'–':rank(s.overallRank),rankStatus(s,'overallRank'),s.overallRankStatus==='conflicting_source'||pp.overallRankStatus==='conflicting_source'?'':deltaRank(s.overallRank,pp.overallRank))}
-      ${metricCard('어린이 베스트',s.childrenRankStatus==='conflicting_source'?'–':rank(s.childrenRank),rankStatus(s,'childrenRank'),s.childrenRankStatus==='conflicting_source'||pp.childrenRankStatus==='conflicting_source'?'':deltaRank(s.childrenRank,pp.childrenRank))}
+      ${metricCard('종합 베스트',rank(confirmedRank(s,'overallRank')),rankStatus(s,'overallRank'),deltaRank(confirmedRank(s,'overallRank'),confirmedRank(pp,'overallRank')))}
+      ${metricCard('어린이 베스트',rank(confirmedRank(s,'childrenRank')),rankStatus(s,'childrenRank'),deltaRank(confirmedRank(s,'childrenRank'),confirmedRank(pp,'childrenRank')))}
       ${metricCard('리뷰 수',fmt(validReviewCount(s)))}
       ${metricCard('평점',has(s.reviewScore)?fmt(s.reviewScore):'–')}
       ${extra}
@@ -213,8 +215,8 @@ function chartRows(b){
 }
 function metricValue(row,store){
   const x=row?.[store]||{};
-  if(metric==='overallRank')return x.overallRankStatus!=='conflicting_source'?validRank(x.overallRank):null;
-  if(metric==='childrenRank')return x.childrenRankStatus!=='conflicting_source'?validRank(x.childrenRank):null;
+  if(metric==='overallRank')return confirmedRank(x,'overallRank');
+  if(metric==='childrenRank')return confirmedRank(x,'childrenRank');
   if(metric==='reviews')return validReviewCount(x);
   if(metric==='sales')return store==='yes24'?num(x.salesIndex):store==='aladin'?num(x.salesPoint):null;
   return null;
@@ -247,8 +249,8 @@ function svgChart(b){
 let comparisonOpen=false;
 function comparison(){
  const fields=[['kyobo','overallRank','교보 종합'],['kyobo','childrenRank','교보 어린이'],['yes24','overallRank','YES24 종합'],['yes24','childrenRank','YES24 어린이'],['aladin','overallRank','알라딘 종합'],['aladin','childrenRank','알라딘 어린이'],['kyobo','reviewCount','교보 리뷰'],['yes24','reviewCount','YES24 리뷰'],['aladin','reviewCount','알라딘 리뷰'],['yes24','salesIndex','판매지수'],['aladin','salesPoint','Sales Point']];
- const rows=[...filteredBooks()].sort((a,b)=>{if(sortField==='title')return a.title.localeCompare(b.title,'ko');const [k,f]=sortField.split('.');const value=b=>{const v=snap(b)[k]||{};return f.includes('Rank')?(v[f+'Status']==='conflicting_source'?null:validRank(v[f])):(f==='reviewCount'?validReviewCount(v):num(v[f]));};const av=value(a),bv=value(b);return av===null&&bv===null?a.title.localeCompare(b.title,'ko'):av===null?1:bv===null?-1:f.includes('Rank')?av-bv:bv-av;});
- return `<details class="panel" id="comparisonPanel" ${comparisonOpen?"open":""}><summary style="cursor:pointer;font-weight:700">전체 도서 비교</summary><div class="panel-title" style="margin-top:12px;justify-content:flex-end"><select id="compareSort"><option value="title">도서명</option>${fields.map(([k,f,l])=>`<option value="${k}.${f}" ${sortField===k+'.'+f?'selected':''}>${l}</option>`).join('')}</select></div><div style="overflow:auto"><table class="review-table"><thead><tr><th>도서</th>${fields.map(x=>`<th>${x[2]}</th>`).join('')}</tr></thead><tbody>${rows.map(b=>`<tr><td><a href="#${encodeURIComponent(b.id)}">${esc(b.title)}</a></td>${fields.map(([k,f])=>`<td>${f.includes('Rank')?(snap(b)[k]?.[f+'Status']==='conflicting_source'?'원문 충돌':rank(snap(b)[k]?.[f])):fmt(f==='reviewCount'?validReviewCount(snap(b)[k]):snap(b)[k]?.[f])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
+ const rows=[...filteredBooks()].sort((a,b)=>{if(sortField==='title')return a.title.localeCompare(b.title,'ko');const [k,f]=sortField.split('.');const value=b=>{const v=snap(b)[k]||{};return f.includes('Rank')?(confirmedRank(v,f)):(f==='reviewCount'?validReviewCount(v):num(v[f]));};const av=value(a),bv=value(b);return av===null&&bv===null?a.title.localeCompare(b.title,'ko'):av===null?1:bv===null?-1:f.includes('Rank')?av-bv:bv-av;});
+ return `<details class="panel" id="comparisonPanel" ${comparisonOpen?"open":""}><summary style="cursor:pointer;font-weight:700">전체 도서 비교</summary><div class="panel-title" style="margin-top:12px;justify-content:flex-end"><select id="compareSort"><option value="title">도서명</option>${fields.map(([k,f,l])=>`<option value="${k}.${f}" ${sortField===k+'.'+f?'selected':''}>${l}</option>`).join('')}</select></div><div style="overflow:auto"><table class="review-table"><thead><tr><th>도서</th>${fields.map(x=>`<th>${x[2]}</th>`).join('')}</tr></thead><tbody>${rows.map(b=>`<tr><td><a href="#${encodeURIComponent(b.id)}">${esc(b.title)}</a></td>${fields.map(([k,f])=>`<td>${f.includes('Rank')?(snap(b)[k]?.[f+'Status']==='conflicting_source'?'원문 충돌':rank(confirmedRank(snap(b)[k],f))):fmt(f==='reviewCount'?validReviewCount(snap(b)[k]):snap(b)[k]?.[f])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
 }
 function renderAll(){
   renderBookList();
