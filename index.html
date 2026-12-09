@@ -248,7 +248,7 @@ function metricValue(row,store){
 }
 function svgChart(b){
   const rows=chartRows(b), stores=[['kyobo','#18a875'],['yes24','#397df7'],['aladin','#8b5cf6']];
-  const W=780,H=190,pad={l:36,r:12,t:14,b:28};
+  const W=780,H=190,pad={l:64,r:12,t:14,b:28};
   let vals=[];
   for(const r of rows)for(const [k] of stores){const v=metricValue(r,k);if(v!==null)vals.push(v)}
   if(rows.length<2||!vals.length)return `<div class="empty">누적 데이터가 더 쌓이면 그래프가 표시됩니다.</div>`;
@@ -260,7 +260,7 @@ function svgChart(b){
   const x=i=>pad.l+(Number.isFinite(first)&&Number.isFinite(last)&&last>first&&Number.isFinite(times[i])?(times[i]-first)/(last-first):i/Math.max(1,rows.length-1))*(W-pad.l-pad.r);
   const y=v=>pad.t+(isRank?(v-mn):(mx-v))*(H-pad.t-pad.b)/(mx-mn);
   let s=`<svg viewBox="0 0 ${W} ${H}" class="chart">`;
-  for(let i=0;i<4;i++){const yy=pad.t+i*(H-pad.t-pad.b)/3;s+=`<line class="gridline" x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}"/>`}
+  for(let i=0;i<4;i++){const yy=pad.t+i*(H-pad.t-pad.b)/3;const value=Math.round(isRank?mn+(mx-mn)*i/3:mx-(mx-mn)*i/3);s+=`<line class="gridline" x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}"/><text class="axis" x="${pad.l-4}" y="${yy+3}" text-anchor="end">${value.toLocaleString("ko-KR")}</text>`}
   stores.forEach(([k,c])=>{
     const pts=rows.map((r,i)=>[x(i),metricValue(r,k)]).filter(p=>p[1]!==null);
     let segment=[];
