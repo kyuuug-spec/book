@@ -113,6 +113,17 @@ async function load(){
       initControls();renderAll();return;
     }catch(e){last=e;await wait((i+1)*700)}
   }
+  if(books.length && latest && Object.keys(latest).length){
+    const body=$('#appBody');
+    body.querySelector('[data-load-error]')?.remove();
+    const notice=document.createElement('div');
+    notice.dataset.loadError='true';
+    notice.className='small-note';
+    notice.setAttribute('role','alert');
+    notice.textContent='최신 데이터 갱신 실패: 이전에 불러온 기록을 표시합니다. '+(last?.message||'');
+    body.prepend(notice);
+    return;
+  }
   $('#appBody').className='loading';
   $('#appBody').innerHTML=`데이터를 불러오지 못했습니다.<br><small>${esc(last?.message||'')}</small>`;
 }
