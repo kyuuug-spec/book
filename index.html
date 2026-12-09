@@ -327,8 +327,8 @@ function renderAll(){
   $('#comparisonPanel').ontoggle=e=>{if(e.target.isConnected)comparisonOpen=e.target.open};
   $('#compareSort').onchange=e=>{sortField=e.target.value;renderAll()};
 }
-$('#search').addEventListener('input',renderBookList);
-$('#series').addEventListener('change',renderBookList);
+$('#search').addEventListener('input',renderAll);
+$('#series').addEventListener('change',renderAll);
 window.addEventListener('hashchange',renderAll);
 document.addEventListener('DOMContentLoaded',load);
 
