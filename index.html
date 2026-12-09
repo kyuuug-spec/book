@@ -352,7 +352,7 @@ function renderAll(){
         </article>`).join(''):`<div class="empty">현재 수집된 리뷰 본문이 없습니다.</div>`}</div>
     </section>
     <section class="panel" style="margin-top:12px"><h3>교보문고 매장별 재고</h3><div style="max-height:220px;overflow:auto"><table class="review-table"><tbody>${(Array.isArray(s.kyobo?.stores)?s.kyobo.stores:[]).filter(x=>x&&typeof x==='object').map(x=>`<tr><td>${esc(x.name)}</td><td>${fmt(s.kyobo?.inventoryError?null:inventoryValue(x,'stock'))}</td></tr>`).join('')}</tbody></table></div><div class="small-note">${esc(s.kyobo?.inventoryError||'')}</div></section>
-    <section class="panel" style="margin-top:12px"><h3>교보문고 함께 구매한 도서</h3><div>${(Array.isArray(s.kyobo?.boughtTogether)?s.kyobo.boughtTogether:[]).filter(x=>x&&typeof x==='object').map(x=>`<div>${esc(x.title)} · ${esc(x.author||"")}</div>`).join("")||"수집된 연관 도서 없음"}</div></section>`;
+    <section class="panel" style="margin-top:12px"><h3>교보문고 함께 구매한 도서</h3><div>${(Array.isArray(s.kyobo?.boughtTogether)?s.kyobo.boughtTogether:[]).filter(x=>x&&typeof x==='object'&&typeof x.title==='string'&&x.title.trim()).filter((x,i,a)=>a.findIndex(y=>y.title.trim()===x.title.trim()&&String(y.author||'').trim()===String(x.author||'').trim())===i).map(x=>`<div>${esc(x.title.trim())} · ${esc(typeof x.author==='string'?x.author:"")}</div>`).join("")||(s.kyobo?.relatedError||s.relatedError?"연관 도서 수집 실패":"수집된 연관 도서 없음")}</div></section>`;
   document.querySelectorAll('[data-m]').forEach(x=>x.onclick=()=>{metric=x.dataset.m;renderAll()});
   document.querySelectorAll('[data-days]').forEach(x=>x.onclick=()=>{days=Number(x.dataset.days);renderAll()});
   $('#favoriteToggle').onclick=()=>toggleFavorite(b.id);
