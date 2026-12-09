@@ -106,7 +106,9 @@ async function load(){
         fresh('data/latest.json'),
         fresh('data/history.jsonl','text')
       ]);
-      books=b;latest=l||{};hist=(h||'').split(/\n+/).filter(Boolean).map(x=>{try{return JSON.parse(x)}catch{return null}}).filter(Boolean);
+      if(!Array.isArray(b)||!b.length||b.some(x=>!x||typeof x!=='object'||!x.id))throw new Error('books.json: invalid book list');
+      if(!l||typeof l!=='object'||Array.isArray(l))throw new Error('data/latest.json: invalid snapshot map');
+      books=b;latest=l;hist=(h||'').split(/\n+/).filter(Boolean).map(x=>{try{return JSON.parse(x)}catch{return null}}).filter(x=>x&&typeof x==='object'&&!Array.isArray(x));
       if(!location.hash&&books[0]) history.replaceState(null,'','#'+books[0].id);
       initControls();renderAll();return;
     }catch(e){last=e;await wait((i+1)*700)}
