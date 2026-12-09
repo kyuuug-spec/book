@@ -82,7 +82,7 @@ const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n=
 const fmt=n=>num(n)!==null?num(n).toLocaleString('ko-KR'):'–';
 const validRank=n=>{if(typeof n!=='number'&&typeof n!=='string')return null;if(typeof n==='string'&&!/^\d+$/.test(n.trim()))return null;const v=Number(n);return Number.isSafeInteger(v)&&v>0?v:null;};
 const confirmedRank=(s,f)=>s?.rankError||s?.[f+'Error']||s?.[f+'Status']==='conflicting_source'?null:validRank(s?.[f]);
-const validReviewCount=x=>{const raw=x?.reviewCount;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return x?.reviewCountError||x?.reviewStatsError||!Number.isSafeInteger(n)||n<0?null:n;};
+const validReviewCount=x=>{const raw=x?.reviewCount;if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return x?.reviewCountError||x?.reviewStatsError||!Number.isSafeInteger(n)||n<0?null:n;};
 const salesValue=(x,store)=>{const field=store==='yes24'?'salesIndex':store==='aladin'?'salesPoint':null;if(!field||x?.detailError||x?.productError||x?.[field+'Error'])return null;const raw=x?.[field];if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
 const rank=n=>{n=validRank(n);return n!==null?`${n.toLocaleString('ko-KR')}위`:'–'};
 const cover=b=>b?.yes24?`https://image.yes24.com/goods/${b.yes24}/XL`:`https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/${b.isbn}.jpg`;
