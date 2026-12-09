@@ -53,7 +53,7 @@ button,input,select{font:inherit}
 .empty{color:#9aa6b7;font-size:11px;padding:18px 4px}.loading{display:grid;place-items:center;min-height:420px;color:#7d8aa0}
 .small-note{font-size:9px;color:#9aa6b7;margin-top:8px}
 @media(max-width:1150px){.app{grid-template-columns:240px 1fr}.summary{grid-template-columns:repeat(2,1fr)}.stores{grid-template-columns:1fr}.middle{grid-template-columns:1fr}.hero{grid-template-columns:72px 1fr}.hero-right{display:none}.hero-cover{width:72px;height:95px}}
-@media(max-width:760px){.app{display:block}.sidebar{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}.book-list{display:none}.main{padding:14px}.summary{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:60px 1fr}.hero-cover{width:60px;height:80px}.review-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.app{display:block}.sidebar{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}.book-list{display:flex;max-height:260px;overflow:auto}.main{padding:14px}.summary{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:60px 1fr}.hero-cover{width:60px;height:80px}.review-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -346,7 +346,7 @@ function renderAll(){
         <article class="review-card">
           <div class="review-top"><span class="review-store ${r.cls}">${r.store}</span><span class="review-date">${esc(r.date||'')}</span></div>
           ${has(r.score)?`<div class="stars">★★★★★ &nbsp;<span style="color:#45536a">${esc(r.score)}</span></div>`:''}
-          <div class="review-text">“${esc(r.content||'')}”</div>
+          <details><summary style="cursor:pointer;font-size:11px">리뷰 본문 보기</summary><div class="review-text" style="display:block;overflow:visible;white-space:pre-wrap">“${esc(r.content||'')}”</div></details>
         </article>`).join(''):`<div class="empty">현재 수집된 리뷰 본문이 없습니다.</div>`}</div>
     </section>
     <section class="panel" style="margin-top:12px"><h3>교보문고 매장별 재고</h3><div style="max-height:220px;overflow:auto"><table class="review-table"><tbody>${(Array.isArray(s.kyobo?.stores)?s.kyobo.stores:[]).filter(x=>x&&typeof x==='object').map(x=>`<tr><td>${esc(x.name)}</td><td>${fmt(x.stock)}</td></tr>`).join('')}</tbody></table></div><div class="small-note">${esc(s.kyobo?.inventoryError||'')}</div></section>
