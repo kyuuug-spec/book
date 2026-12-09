@@ -65,7 +65,7 @@ button,input,select{font:inherit}
     <input id="search" class="search" placeholder="🔎  도서 검색">
     <div class="filter-label">시리즈</div>
     <select id="series" class="series"><option value="all">전체 시리즈</option></select>
-    <div id="bookList" class="book-list"></div>
+    <label style="display:block;margin:10px 0"><input type="checkbox" id="favoritesOnly"> 찜한 도서만 보기</label><div id="bookList" class="book-list"></div>
   </aside>
 
   <main class="main">
@@ -134,16 +134,27 @@ function initControls(){
   if([...s.options].some(o=>o.value===cur))s.value=cur;
   renderBookList();
 }
+const favoriteKey='book-dashboard-favorites-v1';
+function readFavorites(){
+  try{const v=JSON.parse(localStorage.getItem(favoriteKey)||'[]');return new Set(Array.isArray(v)?v.filter(x=>typeof x==='string'):[])}catch{return new Set()}
+}
+const favorites=readFavorites();
+function toggleFavorite(id){
+  id=String(id);
+  if(favorites.has(id))favorites.delete(id);else favorites.add(id);
+  try{localStorage.setItem(favoriteKey,JSON.stringify([...favorites]))}catch{alert('브라우저 저장소를 사용할 수 없어 찜 목록은 현재 화면에서만 유지됩니다.')}
+  renderAll();
+}
 function filteredBooks(){
   const q=$('#search').value.trim().toLowerCase(),ser=$('#series').value;
-  return books.filter(b=>(ser==='all'||b.series===ser)&&(!q||`${b.title} ${b.isbn}`.toLowerCase().includes(q)));
+  return books.filter(b=>(!$('#favoritesOnly').checked||favorites.has(String(b.id)))&&(ser==='all'||b.series===ser)&&(!q||`${b.title} ${b.isbn}`.toLowerCase().includes(q)));
 }
 function renderBookList(){
   const sel=selected();
   $('#bookList').innerHTML=filteredBooks().map(b=>`
     <button class="book-row ${sel?.id===b.id?'active':''}" data-id="${esc(b.id)}">
       <img class="book-cover" src="${cover(b)}" onerror="this.style.visibility='hidden'">
-      <div><div class="book-title">${esc(b.title)}</div><div class="book-pub">아울북</div></div><div class="chev">›</div>
+      <div><div class="book-title">${favorites.has(String(b.id))?"★ ":""}${esc(b.title)}</div><div class="book-pub">아울북</div></div><div class="chev">›</div>
     </button>`).join('');
   document.querySelectorAll('.book-row').forEach(x=>x.onclick=()=>{location.hash=encodeURIComponent(x.dataset.id)});
 }
@@ -288,7 +299,7 @@ function renderAll(){
     <div class="small-note">${['kyobo','yes24','aladin'].flatMap(k=>[s[k+'Error'],...Object.entries(s[k]||{}).filter(([f])=>f.endsWith('Error')).map(([f,v])=>k+' '+f+': '+v)]).filter(Boolean).map(esc).join(' · ')}</div>
     <section class="hero">
       <img class="hero-cover" src="${cover(b)}" onerror="this.style.visibility='hidden'">
-      <div><h2>${esc(b.title)}</h2><div class="meta">ISBN ${esc(b.isbn)} · 아울북</div>
+      <div><h2>${esc(b.title)} <button id="favoriteToggle" type="button" aria-pressed="${favorites.has(String(b.id))}">${favorites.has(String(b.id))?"★ 찜 해제":"☆ 찜하기"}</button></h2><div class="meta">ISBN ${esc(b.isbn)} · 아울북</div>
         <div class="tags"><span class="tag tb">리뷰 수집</span><span class="tag tg">순위 수집</span><span class="tag tp">${s?.t?'수집 기록 있음':'수집 대기'}</span></div>
       </div>
       <div class="hero-right"><b>교보 · YES24 · 알라딘</b><br>1시간마다 자동 수집<br>최근 공개 리뷰 및 순위 추적</div>
@@ -335,11 +346,13 @@ function renderAll(){
     <section class="panel" style="margin-top:12px"><h3>교보문고 함께 구매한 도서</h3><div>${(Array.isArray(s.kyobo?.boughtTogether)?s.kyobo.boughtTogether:[]).filter(x=>x&&typeof x==='object').map(x=>`<div>${esc(x.title)} · ${esc(x.author||"")}</div>`).join("")||"수집된 연관 도서 없음"}</div></section>`;
   document.querySelectorAll('[data-m]').forEach(x=>x.onclick=()=>{metric=x.dataset.m;renderAll()});
   document.querySelectorAll('[data-days]').forEach(x=>x.onclick=()=>{days=Number(x.dataset.days);renderAll()});
+  $('#favoriteToggle').onclick=()=>toggleFavorite(b.id);
   $('#comparisonPanel').ontoggle=e=>{if(e.target.isConnected)comparisonOpen=e.target.open};
   $('#compareSort').onchange=e=>{sortField=e.target.value;renderAll()};
 }
 $('#search').addEventListener('input',renderAll);
 $('#series').addEventListener('change',renderAll);
+$('#favoritesOnly').addEventListener('change',renderAll);
 window.addEventListener('hashchange',renderAll);
 document.addEventListener('DOMContentLoaded',load);
 
