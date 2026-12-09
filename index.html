@@ -233,7 +233,12 @@ function reviewArray(s){
     if(!Array.isArray(reviews)) continue;
     for(const r of reviews) if(r && typeof r==='object' && !Array.isArray(r) && typeof r.content==='string' && r.content.trim()) arr.push({...r,store:name,cls});
   }
-  return arr.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).slice(0,6);
+  const seen=new Set();
+  return arr.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).filter(r=>{
+    const key=JSON.stringify([r.store,r.date||'',r.author||r.user||'',r.content.trim()]);
+    if(seen.has(key)) return false;
+    seen.add(key); return true;
+  }).slice(0,6);
 }
 function chartRows(b){
   const now=Date.now();
