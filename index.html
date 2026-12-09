@@ -82,6 +82,7 @@ const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n=
 const fmt=n=>num(n)!==null?num(n).toLocaleString('ko-KR'):'–';
 const validRank=n=>{if(typeof n!=='number'&&typeof n!=='string')return null;if(typeof n==='string'&&!/^\d+$/.test(n.trim()))return null;const v=Number(n);return Number.isSafeInteger(v)&&v>0?v:null;};
 const confirmedRank=(s,f)=>s?.rankError||s?.[f+'Error']||s?.[f+'Status']==='conflicting_source'?null:validRank(s?.[f]);
+const productCount=(s,f)=>{if(s?.productError||s?.detailError||s?.[f+'Error'])return null;const raw=s?.[f];if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=Number(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
 const inventoryValue=(s,f)=>{if(s?.inventoryError||s?.[f+'Error'])return null;const raw=s?.[f];if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
 const validReviewCount=x=>{const raw=x?.reviewCount;if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return x?.reviewCountError||x?.reviewStatsError||!Number.isSafeInteger(n)||n<0?null:n;};
 const salesValue=(x,store)=>{const field=store==='yes24'?'salesIndex':store==='aladin'?'salesPoint':null;if(!field||x?.detailError||x?.productError||x?.[field+'Error'])return null;const raw=x?.[field];if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
@@ -212,7 +213,7 @@ function rankStatus(s,field){
 function storeCard(cls,name,s,p,kind){
   const pp=p?.[kind]||{};
   let extra='';
-  if(kind==='kyobo') extra=metricCard('온라인 재고',fmt(inventoryValue(s,'onlineStock')))+metricCard('매장 재고',fmt(inventoryValue(s,'storeStockTotal')))+metricCard('찜',fmt(s.likeCount))+metricCard('MD 추천',s.flags?.mdChoice===true?'추천':s.flags?.mdChoice===false?'없음':'–');
+  if(kind==='kyobo') extra=metricCard('온라인 재고',fmt(inventoryValue(s,'onlineStock')))+metricCard('매장 재고',fmt(inventoryValue(s,'storeStockTotal')))+metricCard('찜',fmt(productCount(s,'likeCount')))+metricCard('MD 추천',s.productError||s.detailError||s.flagsError||s.mdChoiceError?'–':s.flags?.mdChoice===true?'추천':s.flags?.mdChoice===false?'없음':'–');
   if(kind==='yes24') extra=`<div class="metric wide"><div class="mk">판매지수</div><div class="mv">${fmt(salesValue(s,'yes24'))}</div></div>`;
   if(kind==='aladin') extra=`<div class="metric wide"><div class="mk">Sales Point</div><div class="mv">${fmt(salesValue(s,'aladin'))}</div></div>`;
   return `<section class="store">
