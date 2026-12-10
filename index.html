@@ -81,7 +81,7 @@ const has=n=>(typeof n==='number'||(typeof n==='string'&&n.trim()!==''))&&Number
 const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n==='string'&&!n.trim()))return null;const v=Number(n);return Number.isFinite(v)?v:null;};
 const fmt=n=>num(n)!==null?num(n).toLocaleString('ko-KR'):'–';
 const validRank=n=>{if(typeof n!=='number'&&typeof n!=='string')return null;if(typeof n==='string'&&!/^\d+$/.test(n.trim()))return null;const v=Number(n);return Number.isSafeInteger(v)&&v>0?v:null;};
-const confirmedRank=(s,f)=>s?.rankError||s?.[f+'Error']||s?.[f+'Status']==='conflicting_source'?null:validRank(s?.[f]);
+const confirmedRank=(s,f)=>s?.rankError||s?.detailError||s?.[f+'Error']||s?.[f+'Status']==='conflicting_source'||(Array.isArray(s?.rankValidationIssues)&&s.rankValidationIssues.length>0)?null:validRank(s?.[f]);
 const productCount=(s,f)=>{if(s?.productError||s?.detailError||s?.[f+'Error'])return null;const raw=s?.[f];if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=Number(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
 const inventoryValue=(s,f)=>{if(s?.inventoryError||s?.[f+'Error'])return null;const raw=s?.[f];if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
 const validReviewCount=x=>{const raw=x?.reviewCount;if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return x?.reviewCountError||x?.reviewStatsError||!Number.isSafeInteger(n)||n<0?null:n;};
