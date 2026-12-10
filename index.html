@@ -282,7 +282,7 @@ function svgChart(b){
     rows.forEach((r,i)=>{const v=metricValue(r,k);if(v===null)flush();else segment.push([x(i),v]);});flush();
     for(const p of pts)s+=`<circle cx="${p[0]}" cy="${y(p[1])}" r="2.8" fill="${c}" stroke="#fff" stroke-width="1"/>`;
   });
-  [...new Set([0,Math.floor(rows.length/2),rows.length-1])].forEach(i=>{const d=new Date(rows[i].t);s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}</text>`});
+  [...new Set([0,Math.floor(rows.length/2),rows.length-1])].forEach(i=>{const d=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',month:'2-digit',day:'2-digit'}).formatToParts(new Date(rows[i].t));s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${d.find(p=>p.type==='month').value}.${d.find(p=>p.type==='day').value}</text>`});
   s+=`</svg>`;return s;
 }
 let comparisonOpen=false;
@@ -301,7 +301,7 @@ function renderAll(){
 
   $('#appBody').className='';
   $('#appBody').innerHTML=`
-    <div class="topline"><a href="https://github.com/kyuuug-spec/book/actions" target="_blank" rel="noopener">자동 수집 실행 기록</a> · <a href="https://github.com/kyuuug-spec/book/actions/workflows/collect.yml" target="_blank" rel="noopener">수동 수집 (GitHub 권한 필요)</a> · <button onclick="load()">데이터 새로고침</button> · ◷ 마지막 업데이트&nbsp; <b>${dt?dt.toLocaleString('ko-KR'):'아직 수집 전'}</b></div>
+    <div class="topline"><a href="https://github.com/kyuuug-spec/book/actions" target="_blank" rel="noopener">자동 수집 실행 기록</a> · <a href="https://github.com/kyuuug-spec/book/actions/workflows/collect.yml" target="_blank" rel="noopener">수동 수집 (GitHub 권한 필요)</a> · <button onclick="load()">데이터 새로고침</button> · ◷ 마지막 업데이트&nbsp; <b>${dt?dt.toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' (KST)':'아직 수집 전'}</b></div>
     <section class="summary">
       <div class="sum-card"><div class="sum-icon i1">▣</div><div><div class="sum-k">모니터링 도서</div><div class="sum-v">${books.length}권</div></div></div>
       <div class="sum-card"><div class="sum-icon i2">↗</div><div><div class="sum-k">순위 상승</div><div class="sum-v">${sum.rising}권</div></div></div>
