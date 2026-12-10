@@ -109,6 +109,7 @@ async function load(){
         fresh('data/history.jsonl','text')
       ]);
       if(!Array.isArray(b)||!b.length||b.some(x=>!x||typeof x!=='object'||!x.id))throw new Error('books.json: invalid book list');
+      if(new Set(b.map(x=>String(x.id))).size!==b.length)throw new Error('books.json: duplicate book IDs');
       if(!l||typeof l!=='object'||Array.isArray(l))throw new Error('data/latest.json: invalid snapshot map');
       if(!b.some(x=>Object.prototype.hasOwnProperty.call(l,x.id)&&l[x.id]&&typeof l[x.id]==='object'&&!Array.isArray(l[x.id])))throw new Error('data/latest.json: no matching book snapshots');
       if(b.some(x=>!Object.prototype.hasOwnProperty.call(l,x.id)||!l[x.id]||typeof l[x.id]!=='object'||Array.isArray(l[x.id])))throw new Error('data/latest.json: incomplete snapshot map');
