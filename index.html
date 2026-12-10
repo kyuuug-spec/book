@@ -113,7 +113,8 @@ async function load(){
       if(!l||typeof l!=='object'||Array.isArray(l))throw new Error('data/latest.json: invalid snapshot map');
       if(!b.some(x=>Object.prototype.hasOwnProperty.call(l,x.id)&&l[x.id]&&typeof l[x.id]==='object'&&!Array.isArray(l[x.id])))throw new Error('data/latest.json: no matching book snapshots');
       if(b.some(x=>!Object.prototype.hasOwnProperty.call(l,x.id)||!l[x.id]||typeof l[x.id]!=='object'||Array.isArray(l[x.id])))throw new Error('data/latest.json: incomplete snapshot map');
-      books=b;latest=l;hist=(h||'').split(/\n+/).filter(Boolean).map(x=>{try{return JSON.parse(x)}catch{return null}}).filter(x=>x&&typeof x==='object'&&!Array.isArray(x));
+      const nextHistory=(h||'').split(/\n+/).filter(x=>x.trim()).map((x,i)=>{let row;try{row=JSON.parse(x)}catch{throw new Error('data/history.jsonl: invalid JSON record '+(i+1))}if(!row||typeof row!=='object'||Array.isArray(row))throw new Error('data/history.jsonl: invalid record '+(i+1));return row;});
+      books=b;latest=l;hist=nextHistory;
       if(!location.hash&&books[0]) history.replaceState(null,'','#'+books[0].id);
       initControls();renderAll();return;
     }catch(e){last=e;await wait((i+1)*700)}
