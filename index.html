@@ -263,7 +263,7 @@ function svgChart(b){
   if(rows.length<2||!vals.length)return `<div class="empty">누적 데이터가 더 쌓이면 그래프가 표시됩니다.</div>`;
   let mn=vals.reduce((a,v)=>Math.min(a,v),Infinity),mx=vals.reduce((a,v)=>Math.max(a,v),-Infinity);if(mn===mx){mn=Math.max(0,mn-1);mx+=1}
   const isRank=metric.includes('Rank');
-  if(isRank){mn=Math.max(0,mn-5);mx+=5}else{mn=Math.max(0,mn-(mx-mn)*.08);mx+=(mx-mn)*.08}
+  if(isRank){mn=Math.max(1,mn-5);mx+=5}else{mn=Math.max(0,mn-(mx-mn)*.08);mx+=(mx-mn)*.08}
   const times=rows.map(r=>Date.parse(r.t));
   const first=times[0],last=times[times.length-1];
   const x=i=>pad.l+(Number.isFinite(first)&&Number.isFinite(last)&&last>first&&Number.isFinite(times[i])?(times[i]-first)/(last-first):i/Math.max(1,rows.length-1))*(W-pad.l-pad.r);
