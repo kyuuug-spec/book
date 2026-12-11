@@ -229,7 +229,7 @@ function storeCard(cls,name,s,p,kind){
       ${metricCard('종합 베스트',rank(confirmedRank(s,'overallRank')),rankStatus(s,'overallRank'),deltaRank(confirmedRank(s,'overallRank'),confirmedRank(pp,'overallRank')))}
       ${metricCard('어린이 베스트',rank(confirmedRank(s,'childrenRank')),rankStatus(s,'childrenRank'),deltaRank(confirmedRank(s,'childrenRank'),confirmedRank(pp,'childrenRank')))}
       ${metricCard('리뷰 수',fmt(validReviewCount(s)))}
-      ${metricCard('평점',has(s.reviewScore)?fmt(s.reviewScore):'–')}
+      ${metricCard('평점',s.reviewScoreError||s.reviewStatsError||s.detailError?'–':has(s.reviewScore)&&Number.isFinite(Number(s.reviewScore))&&Number(s.reviewScore)>=0?fmt(s.reviewScore):'–')}
       ${extra}
     </div>
   </section>`;
