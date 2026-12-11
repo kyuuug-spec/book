@@ -362,7 +362,7 @@ function renderAll(){
       <div class="review-grid">${rev.length?rev.map(r=>`
         <article class="review-card">
           <div class="review-top"><span class="review-store ${r.cls}">${r.store}</span><span class="review-date">${esc(r.date||'')}</span></div>
-          ${has(r.score)?`<div class="stars">★★★★★ &nbsp;<span style="color:#45536a">${esc(r.score)}</span></div>`:''}
+          ${has(r.score)&&/^\d+(?:\.\d+)?$/.test(String(r.score).trim())&&Number(r.score)>=0&&Number(r.score)<=10?`<div class="stars">평점 &nbsp;<span style="color:#45536a">${esc(r.score)}</span></div>`:''}
           <details><summary style="cursor:pointer;font-size:11px">리뷰 본문 보기</summary><div class="review-text" style="display:block;overflow:visible;white-space:pre-wrap">“${esc(r.content||'')}”</div></details>
         </article>`).join(''):`<div class="empty">현재 수집된 리뷰 본문이 없습니다.</div>`}</div>
     </section>
