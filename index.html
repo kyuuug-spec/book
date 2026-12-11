@@ -208,9 +208,8 @@ function metricCard(label,val,sub='',d=''){
 function rankStatus(s,field){
   if(s[field+'Status']==='conflicting_source')return '원문 순위 충돌';
   if(['estimated','inferred','unverified'].includes(s[field+'Status']))return '미검증 순위 제외';
+  if(s[field+'Status']==='error'||s.rankError||s.detailError||s[field+'Error']||(Array.isArray(s.rankValidationIssues)&&s.rankValidationIssues.length))return '순위 수집 오류';
   if(s[field+'Status']==='not_ranked')return '순위권 밖';
-  if(s[field+'Status']==='error')return '순위 수집 오류';
-  if(s.rankError||s[field+'Error'])return '순위 수집 오류';
   if(confirmedRank(s,field)!==null)return '';
   if(s.detailError||(Array.isArray(s.rankValidationIssues)&&s.rankValidationIssues.length)||s.overallRankStatus==='conflicting_source'||s.childrenRankStatus==='conflicting_source')return '순위 수집 오류';
   return '순위 미확인';
