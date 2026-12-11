@@ -88,7 +88,16 @@ const validReviewCount=x=>{const raw=x?.reviewCount;if(typeof raw!=='number'&&ty
 const salesValue=(x,store)=>{const field=store==='yes24'?'salesIndex':store==='aladin'?'salesPoint':null;if(!field||x?.detailError||x?.productError||x?.[field+'Error'])return null;const raw=x?.[field];if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
 const rank=n=>{n=validRank(n);return n!==null?`${n.toLocaleString('ko-KR')}위`:'–'};
 const cover=b=>b?.yes24?`https://image.yes24.com/goods/${b.yes24}/XL`:`https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/${b.isbn}.jpg`;
-const snap=b=>latest[b?.id]||{};
+// Never present retained metrics as current when a whole-store collection failed.
+const maskFailedStores=row=>{
+  if(!row)return row;
+  const clean={...row};
+  for(const k of ['kyobo','yes24','aladin']){
+    if(row[k+'Error'])clean[k]={detailError:String(row[k+'Error'])};
+  }
+  return clean;
+};
+const snap=b=>maskFailedStores(latest[b?.id]||{});
 const selected=()=>{let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{id=''}return books.find(b=>b.id===id)||books[0];};
 
 async function fresh(url,type='json'){
@@ -172,7 +181,7 @@ function prevSnap(id,currentT){
   const cutoff=Date.parse(currentT);
   if(!Number.isFinite(cutoff)||cutoff>Date.now())return null;
   const rows=hist.filter(x=>x?.book===id&&Number.isFinite(Date.parse(x.t))&&Date.parse(x.t)<cutoff).sort((a,b)=>Date.parse(b.t)-Date.parse(a.t));
-  return rows[0]||null;
+  return maskFailedStores(rows[0]||null);
 }
 function deltaRank(cur,prev){
   cur=validRank(cur);prev=validRank(prev);
@@ -193,7 +202,7 @@ function summaryStats(){
     if(!Number.isFinite(Date.parse(s?.t))||Date.parse(s.t)<midnight||Date.parse(s.t)>Date.now())continue;
     const rows=hist.filter(x=>x?.book===b.id&&x?.t&&Date.parse(x.t)<Date.parse(s.t)).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t));
     for(const k of ['kyobo','yes24','aladin']){
-      const valid=x=>validReviewCount(x?.[k])!==null;
+      const valid=x=>validReviewCount(maskFailedStores(x)?.[k])!==null;
       if(!valid(s))continue;
       const prior=rows.filter(x=>valid(x)&&Date.parse(x.t)<=midnight);
       const base=prior[prior.length-1]||rows.find(x=>valid(x)&&Date.parse(x.t)>=midnight);
@@ -254,7 +263,7 @@ function chartRows(b){
   return hist.filter(x=>x?.book===b.id&&x?.t&&Number.isFinite(Date.parse(x.t))&&Date.parse(x.t)<=now).sort((a,b)=>Date.parse(a.t)-Date.parse(b.t)).filter(x=>days===0||Date.parse(x.t)>=now-days*86400000);
 }
 function metricValue(row,store){
-  const x=row?.[store]||{};
+  const x=maskFailedStores(row)?.[store]||{};
   if(metric==='overallRank')return confirmedRank(x,'overallRank');
   if(metric==='childrenRank')return confirmedRank(x,'childrenRank');
   if(metric==='reviews')return validReviewCount(x);
