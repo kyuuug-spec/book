@@ -304,6 +304,7 @@ function renderAll(){
   renderBookList();
   const b=selected();if(!b)return;
   const s=snap(b),p=prevSnap(b.id,s?.t),sum=summaryStats(),dt=latestTime();
+  const selectedTime=Number.isFinite(Date.parse(s?.t))&&Date.parse(s.t)<=Date.now()?new Date(s.t):null;
   const rev=reviewArray(s);
   const reviewCounts=['kyobo','yes24','aladin'].map(k=>validReviewCount(s?.[k]));
   const reviewTotal=reviewCounts.every(n=>n!==null)?reviewCounts.reduce((a,n)=>a+n,0):null;
@@ -322,7 +323,7 @@ function renderAll(){
     <div class="small-note">${['kyobo','yes24','aladin'].flatMap(k=>[s[k+'Error'],...Object.entries(s[k]||{}).filter(([f])=>f.endsWith('Error')).map(([f,v])=>k+' '+f+': '+v)]).filter(Boolean).map(esc).join(' · ')}</div>
     <section class="hero">
       <img class="hero-cover" src="${cover(b)}" onerror="this.style.visibility='hidden'">
-      <div><h2>${esc(b.title)} <button id="favoriteToggle" type="button" aria-pressed="${favorites.has(String(b.id))}">${favorites.has(String(b.id))?"★ 찜 해제":"☆ 찜하기"}</button></h2><div class="meta">ISBN ${esc(b.isbn)} · 아울북</div>
+      <div><h2>${esc(b.title)} <button id="favoriteToggle" type="button" aria-pressed="${favorites.has(String(b.id))}">${favorites.has(String(b.id))?"★ 찜 해제":"☆ 찜하기"}</button></h2><div class="meta">ISBN ${esc(b.isbn)} · 아울북 · 도서별 수집: ${selectedTime?esc(selectedTime.toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}))+' (KST)':'확인 불가'}</div>
         <div class="tags"><span class="tag tb">리뷰 수집</span><span class="tag tg">순위 수집</span><span class="tag tp">${s?.t?'수집 기록 있음':'수집 대기'}</span></div>
       </div>
       <div class="hero-right"><b>교보 · YES24 · 알라딘</b><br>1시간마다 자동 수집<br>최근 공개 리뷰 및 순위 추적</div>
