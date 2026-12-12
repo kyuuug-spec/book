@@ -220,7 +220,6 @@ function rankStatus(s,field){
   if(['error','conflicting_source'].includes(s[field+'Status'])||s.rankError||s.detailError||s[field+'Error']||(Array.isArray(s.rankValidationIssues)&&s.rankValidationIssues.length))return '순위 수집 오류';
   if(s[field+'Status']==='not_ranked')return '순위권 밖';
   if(confirmedRank(s,field)!==null)return '';
-  if(['estimated','inferred','unverified'].includes(s[field+'Status']))return '검증되지 않은 순위';
   return '순위 미확인';
 }
 function storeCard(cls,name,s,p,kind){
