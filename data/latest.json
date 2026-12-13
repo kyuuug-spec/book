@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -406,7 +406,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -807,7 +807,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1186,7 +1186,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1587,7 +1587,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1985,7 +1985,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2383,7 +2383,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2394,7 +2394,7 @@
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
-      "reviewCount": 30,
+      "reviewCount": 31,
       "reviewScore": 10.0,
       "stores": [
         {
@@ -2652,13 +2652,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 30,
-        "buyRevwNumc": 4,
+        "whlRevwCont": 31,
+        "buyRevwNumc": 5,
         "revwRvgrAvg": 10,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 0,
         "revwRvgrNumc3": 0,
-        "revwRvgrNumc4": 30
+        "revwRvgrNumc4": 31
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -2784,7 +2784,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3195,7 +3195,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3606,7 +3606,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3627,7 +3627,7 @@
       "stores": [
         {
           "name": "광화문",
-          "stock": 2,
+          "stock": 1,
           "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
         },
         {
@@ -3816,7 +3816,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 39,
+      "storeStockTotal": 38,
       "onlineStock": 28,
       "likeCount": 56,
       "flags": {
@@ -4017,7 +4017,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4033,7 +4033,7 @@
       "stores": [
         {
           "name": "광화문",
-          "stock": 5,
+          "stock": 4,
           "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
         },
         {
@@ -4222,7 +4222,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 51,
+      "storeStockTotal": 50,
       "onlineStock": 12,
       "likeCount": 40,
       "flags": {
@@ -4389,7 +4389,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4405,7 +4405,7 @@
       "stores": [
         {
           "name": "광화문",
-          "stock": 3,
+          "stock": 2,
           "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
         },
         {
@@ -4594,7 +4594,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 53,
+      "storeStockTotal": 52,
       "onlineStock": 19,
       "likeCount": 23,
       "flags": {
@@ -4771,7 +4771,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5147,7 +5147,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5168,7 +5168,7 @@
         },
         {
           "name": "가든파이브",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
         },
         {
@@ -5352,7 +5352,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 65,
+      "storeStockTotal": 64,
       "onlineStock": 18,
       "likeCount": 25,
       "flags": {
@@ -5553,7 +5553,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5714,7 +5714,7 @@
         },
         {
           "name": "부산",
-          "stock": 2,
+          "stock": 1,
           "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
         },
         {
@@ -5758,7 +5758,7 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 97,
+      "storeStockTotal": 96,
       "onlineStock": 38,
       "likeCount": 15,
       "flags": {
@@ -5959,7 +5959,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6175,7 +6175,7 @@
         }
       ],
       "storeStockTotal": 311,
-      "onlineStock": 117,
+      "onlineStock": 116,
       "likeCount": 21,
       "flags": {
         "mdChoice": true,
@@ -6380,7 +6380,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6701,7 +6701,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-13T15:15:26+09:00",
+    "t": "2026-12-13T16:15:22+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -6717,7 +6717,7 @@
           "rank": 570
         }
       ],
-      "reviewCount": 24,
+      "reviewCount": 25,
       "reviewScore": 10.0,
       "stores": [
         {
@@ -6975,13 +6975,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 24,
-        "buyRevwNumc": 7,
+        "whlRevwCont": 25,
+        "buyRevwNumc": 8,
         "revwRvgrAvg": 10,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 0,
         "revwRvgrNumc3": 0,
-        "revwRvgrNumc4": 23
+        "revwRvgrNumc4": 24
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
