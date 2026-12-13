@@ -115,7 +115,13 @@ async function fresh(url,type='json'){
 }
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 
-async function load(){
+let activeLoad=null;
+function load(){
+  if(activeLoad)return activeLoad;
+  activeLoad=loadSnapshot().finally(()=>{activeLoad=null});
+  return activeLoad;
+}
+async function loadSnapshot(){
   let last;
   for(let i=0;i<4;i++){
     try{
