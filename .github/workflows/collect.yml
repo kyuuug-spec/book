@@ -53,6 +53,11 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python collect.py
 
+      - name: Validate collected JSON before publishing
+        run: |
+          python -m json.tool books.json > /dev/null
+          python -c 'import json, pathlib; [json.loads(p.read_text(encoding="utf-8")) for p in pathlib.Path("data").rglob("*.json")]'
+
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
@@ -74,6 +79,8 @@ jobs:
             python -m unittest discover -s tests -p "test_*.py"
             python -m json.tool books.json > /dev/null
             python collect.py
+            python -m json.tool books.json > /dev/null
+            python -c 'import json, pathlib; [json.loads(p.read_text(encoding="utf-8")) for p in pathlib.Path("data").rglob("*.json")]'
             git add books.json data/
             if ! git diff --cached --quiet; then
               git commit -m "data: scheduled hourly update (fresh collection)"
