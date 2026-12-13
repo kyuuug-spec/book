@@ -86,6 +86,8 @@ jobs:
               git commit -m "data: scheduled hourly update (fresh collection)"
             fi
           fi
+          # Do not push an empty retry or overwrite concurrent changes.
+          git diff --check origin/main...HEAD
           git push origin main
           # Verify that the published commit is reachable from main.
           git fetch origin main
