@@ -69,6 +69,10 @@ jobs:
             git rebase --abort
             git fetch origin main
             git reset --hard origin/main
+            python -m py_compile collect.py
+            python -m unittest test_rank_validation
+            python -m unittest discover -s tests -p "test_*.py"
+            python -m json.tool books.json > /dev/null
             python collect.py
             git add books.json data/
             if ! git diff --cached --quiet; then
