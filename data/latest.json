@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -26,7 +26,7 @@
         },
         {
           "name": "강남",
-          "stock": 3,
+          "stock": 2,
           "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
         },
         {
@@ -205,8 +205,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 31,
-      "onlineStock": 3,
+      "storeStockTotal": 30,
+      "onlineStock": 0,
       "likeCount": 397,
       "flags": {
         "mdChoice": true,
@@ -406,7 +406,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -807,7 +807,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1186,7 +1186,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1197,7 +1197,7 @@
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
-      "reviewCount": 30,
+      "reviewCount": 31,
       "reviewScore": 10.0,
       "stores": [
         {
@@ -1392,7 +1392,7 @@
         }
       ],
       "storeStockTotal": 38,
-      "onlineStock": 18,
+      "onlineStock": 17,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -1455,13 +1455,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 30,
-        "buyRevwNumc": 4,
+        "whlRevwCont": 31,
+        "buyRevwNumc": 5,
         "revwRvgrAvg": 10,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 0,
         "revwRvgrNumc3": 0,
-        "revwRvgrNumc4": 30
+        "revwRvgrNumc4": 31
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -1587,7 +1587,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1793,7 +1793,7 @@
         }
       ],
       "storeStockTotal": 29,
-      "onlineStock": 18,
+      "onlineStock": 16,
       "likeCount": 42,
       "flags": {
         "mdChoice": true,
@@ -1985,7 +1985,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2191,7 +2191,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 11,
+      "onlineStock": 9,
       "likeCount": 29,
       "flags": {
         "mdChoice": true,
@@ -2383,7 +2383,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2589,7 +2589,7 @@
         }
       ],
       "storeStockTotal": 32,
-      "onlineStock": 20,
+      "onlineStock": 18,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -2784,7 +2784,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -2995,7 +2995,7 @@
         }
       ],
       "storeStockTotal": 48,
-      "onlineStock": 15,
+      "onlineStock": 12,
       "likeCount": 90,
       "flags": {
         "mdChoice": true,
@@ -3195,7 +3195,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3406,7 +3406,7 @@
         }
       ],
       "storeStockTotal": 54,
-      "onlineStock": 29,
+      "onlineStock": 26,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -3606,7 +3606,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3817,7 +3817,7 @@
         }
       ],
       "storeStockTotal": 37,
-      "onlineStock": 27,
+      "onlineStock": 24,
       "likeCount": 56,
       "flags": {
         "mdChoice": true,
@@ -4017,7 +4017,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4389,7 +4389,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4595,7 +4595,7 @@
         }
       ],
       "storeStockTotal": 52,
-      "onlineStock": 18,
+      "onlineStock": 13,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4771,7 +4771,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5147,7 +5147,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5158,7 +5158,7 @@
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
       "rank": [],
-      "reviewCount": 45,
+      "reviewCount": 46,
       "reviewScore": 9.9,
       "stores": [
         {
@@ -5353,7 +5353,7 @@
         }
       ],
       "storeStockTotal": 64,
-      "onlineStock": 17,
+      "onlineStock": 16,
       "likeCount": 25,
       "flags": {
         "mdChoice": true,
@@ -5416,13 +5416,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 45,
-        "buyRevwNumc": 38,
+        "whlRevwCont": 46,
+        "buyRevwNumc": 39,
         "revwRvgrAvg": 9.9,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 1,
         "revwRvgrNumc3": 0,
-        "revwRvgrNumc4": 43
+        "revwRvgrNumc4": 44
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -5553,7 +5553,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5759,7 +5759,7 @@
         }
       ],
       "storeStockTotal": 95,
-      "onlineStock": 35,
+      "onlineStock": 32,
       "likeCount": 15,
       "flags": {
         "mdChoice": true,
@@ -5959,7 +5959,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -5990,7 +5990,7 @@
         },
         {
           "name": "가든파이브",
-          "stock": 2,
+          "stock": 1,
           "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
         },
         {
@@ -6030,7 +6030,7 @@
         },
         {
           "name": "원그로브",
-          "stock": 5,
+          "stock": 4,
           "address": "서울특별시 강서구 공항대로 165 원그로브몰 B동 지하1층"
         },
         {
@@ -6174,8 +6174,8 @@
           "address": "부산 해운대구 해운대로 813 NC백화점해운대점 4층"
         }
       ],
-      "storeStockTotal": 309,
-      "onlineStock": 116,
+      "storeStockTotal": 307,
+      "onlineStock": 105,
       "likeCount": 21,
       "flags": {
         "mdChoice": true,
@@ -6303,12 +6303,16 @@
         "베스트 어린이 88위 | 어린이 top20 1주"
       ],
       "salesIndex": 16425,
-      "reviewCount": 35,
+      "reviewCount": 36,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "explicit_source",
       "childrenRankSource": "BestSellerRank_Book",
       "reviews": [
+        {
+          "content": "[출판사로부터 제공 받아 직접 읽어본 후 작성하였습니다.]정재승의 인간탐구보고서 / 아울북20. 우정은 반짝이는 삶의 보물이로써＜정재승의 인간탐구보고서＞ 20권이네요.이 책을 알고나서 몇년 전부터 꾸준히 아이와 함께 읽어보고 있어요.정재승 교수는 여러 매체를 통해 어려운 이과적 지식을대중적으로 잘 풀어내는 분이죠.뇌과학이라는 낯선 분야를 쉬운 언어... 더보기",
+          "date": "2026.12.13."
+        },
         {
           "content": "지구를 떠나려는 아우레 탐사대가 지구인 친구들의 도움으로 위기를 극복하는 과정을 담은 뇌과학 학습동화이다. 외계인의 시선을 통해 인간이 친구를 사귀는 이유와 우정이 형성되는 과정, 우정이 건강과 행복에 미치는 영향을 뇌과학과 심리학으로 풀어낸다. 흥미진진한 모험을 통해 서로의 차이를 인정하고 이해하며, 나이와 종족을 뛰어넘는 진정한 우정과 신뢰... 더보기",
           "date": "2026.12.13."
@@ -6324,10 +6328,6 @@
         {
           "content": "뇌과학자 정재승 교수의 기획으로 인간의 뇌와 마음, 행동의 과학적 원리를 어린이들의 눈높이에 맞춰 풀어내는 인기 교양 만화 시리즈의 스무 번째 이야기입니다. 외계인 '아우'와 지구인 친구들이 펼치는 흥미진진한 에피소드 속에서 우리가 매일 겪는 기억의 저장과 망각 과정, 효과적인 학습의 뇌과학적 메커니즘, 그리고 뇌를 건강하게 회복시키는 수면과 꿈의... 더보기",
           "date": "2026.12.06."
-        },
-        {
-          "content": "외계인의 시선으로 인간을 바라보고 탐구하는 모습을흥미진진한 이야기로 풀어지는 내용이라읽다보면 요 매력에 쏙 빠져들게되고안읽을수가 없어요 ㅎ20권의 주제는 바로 우정🩷학습만화와 글줄이 혼합된 읽기물형식이라신간나올때마다엄마도 기다리는 책인데요ㅎ혼자보다는 친구들과 어울려놀기를 좋아하고자신과 비슷한 친구에게 끌리며함께 보내는 시간에 따라... 더보기",
-          "date": "2026.11.30."
         }
       ]
     },
@@ -6380,7 +6380,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6591,7 +6591,7 @@
         }
       ],
       "storeStockTotal": 66,
-      "onlineStock": 13,
+      "onlineStock": 8,
       "likeCount": 4,
       "flags": {
         "mdChoice": true,
@@ -6701,7 +6701,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-13T18:15:15+09:00",
+    "t": "2026-12-14T00:01:21+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -6912,7 +6912,7 @@
         }
       ],
       "storeStockTotal": 83,
-      "onlineStock": 45,
+      "onlineStock": 40,
       "likeCount": 12,
       "flags": {
         "mdChoice": true,
