@@ -219,7 +219,7 @@ function summaryStats(){
       if(!valid(s))continue;
       const prior=rows.filter(x=>valid(x)&&Date.parse(x.t)<=midnight);
       const base=prior[prior.length-1]||rows.find(x=>valid(x)&&Date.parse(x.t)>=midnight);
-      if(base)newReviews+=Math.max(0,validReviewCount(s[k])-validReviewCount(base[k]));
+      if(base)newReviews+=Math.max(0,validReviewCount(maskFailedStores(s)?.[k])-validReviewCount(maskFailedStores(base)?.[k]));
     }
   }
   return {rising,newReviews,collected};
