@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-14T00:01:21+09:00",
-  "errors": {},
+  "updated": "2026-12-14T14:54:20+09:00",
+  "errors": {
+    "aladin": "403 Client Error: Forbidden for url: https://www.aladin.co.kr/ucl/shop/product/ajax/GetCommunityListAjax.aspx?ProductItemId=396456287&itemId=396456287&communitytype=MyReview&nStart=1&nEnd=100&IsOrderTime=true&pageCount=100"
+  },
   "kyobo": [
     {
       "id": "17379754",
