@@ -237,6 +237,7 @@ function rankStatus(s,field){
   return '순위 미확인';
 }
 function storeCard(cls,name,s,p,kind){
+  s=s&&typeof s==='object'&&!Array.isArray(s)?s:{};
   const pp=p?.[kind]||{};
   let extra='';
   if(kind==='kyobo') extra=metricCard('온라인 재고',fmt(inventoryValue(s,'onlineStock')))+metricCard('매장 재고',fmt(inventoryValue(s,'storeStockTotal')))+metricCard('찜',fmt(productCount(s,'likeCount')))+metricCard('MD 추천',s.productError||s.detailError||s.flagsError||s.mdChoiceError?'–':s.flags?.mdChoice===true?'추천':s.flags?.mdChoice===false?'없음':'–');
