@@ -1,8 +1,6 @@
 {
-  "updated": "2026-12-14T14:54:20+09:00",
-  "errors": {
-    "aladin": "403 Client Error: Forbidden for url: https://www.aladin.co.kr/ucl/shop/product/ajax/GetCommunityListAjax.aspx?ProductItemId=379190660&itemId=379190660&communitytype=MyReview&nStart=1&nEnd=100&IsOrderTime=true&pageCount=100"
-  },
+  "updated": "2026-12-15T11:39:40+09:00",
+  "errors": {},
   "kyobo": [
     {
       "id": "16700430",
@@ -97,6 +95,10 @@
     }
   ],
   "yes24": [
+    {
+      "content": "인공 지능과 AI로봇. AI 시대에 살아가야 할 아이들이 이해하기 쉽게 그림과 함께 잘 설명하고 있어 와 닿네요. 아이도 몇 번이고 되풀이 읽고 있는 모습도 보기 좋아요. 미래를 준비하는 지식과 생각, 태도. 시야가 넓어져서 미래를 당황하지 않고 적응을 잘 하였으면 합니다. 더보기",
+      "date": "2026.12.14."
+    },
     {
       "content": "AI를 다루는 어린이 책은 설명이 어렵거나 반대로 지나치게 단순한 경우가 많은데, 이 시리즈는 이야기로 먼저 끌어들이고 개념은 그 안에서 자연스럽게 풀어낸다. 장동선 박사가 감수한 만큼 용어의 수준이 정확하고, 그림과 편집이 초등 고학년 눈높이에 잘 맞는다. AI가 사람을 대신할까라는 질문을 두려움이 아니라 호기심의 문제로 바꿔 놓는 태도가 특히 마음... 더보기",
       "date": "2026.11.14."
