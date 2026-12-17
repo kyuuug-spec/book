@@ -84,7 +84,8 @@ def compact_history_snapshot(snap):
     """그래프에 필요한 숫자만 남긴 작은 히스토리 행."""
     def pick(store, names):
         src = snap.get(store) or {}
-        return {k: src.get(k) for k in names if k in src}
+        fields = list(names) + ["overallRankStatus", "childrenRankStatus", "overallRankSource", "childrenRankSource", "rankValidationIssues"]
+        return {k: src.get(k) for k in fields if k in src}
 
     return {
         "t": snap.get("t"),
