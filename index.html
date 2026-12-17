@@ -231,7 +231,7 @@ function rankStatus(s,field){
   s=s||{};
   if(s[field+'Status']==='conflicting_source')return '원문 순위 충돌';
   if(['estimated','inferred','unverified'].some(v=>[s[field+'Status'],s[field+'Source'],s.rankSource].includes(v)))return '미검증 순위 제외';
-  if(s[field+'Status']==='error'||s.rankError||s.detailError||s[field+'Error']||(Array.isArray(s.rankValidationIssues)&&s.rankValidationIssues.length))return '순위 수집 오류';
+  if(['error','not_found'].includes(s[field+'Status'])||s.rankError||s.detailError||s[field+'Error']||(Array.isArray(s.rankValidationIssues)&&s.rankValidationIssues.length))return '순위 수집 오류';
   if(s[field+'Status']==='not_ranked')return '순위권 밖';
   if(confirmedRank(s,field)!==null)return '';
   return '순위 미확인';
