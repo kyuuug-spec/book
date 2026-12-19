@@ -303,7 +303,7 @@ function svgChart(b){
     const pts=rows.map((r,i)=>[x(i),metricValue(r,k)]).filter(p=>p[1]!==null);
     let segment=[];
     const flush=()=>{if(segment.length>1)s+=`<polyline points="${segment.map(p=>`${p[0]},${y(p[1])}`).join(' ')}" fill="none" stroke="${c}" stroke-width="2.2"/>`;segment=[];};
-    rows.forEach((r,i)=>{const v=metricValue(r,k);if(v===null)flush();else segment.push([x(i),v]);});flush();
+    rows.forEach((r,i)=>{const v=metricValue(r,k);if(i>0&&times[i]-times[i-1]>90*60000)flush();if(v===null)flush();else segment.push([x(i),v]);});flush();
     for(const p of pts)s+=`<circle cx="${p[0]}" cy="${y(p[1])}" r="2.8" fill="${c}" stroke="#fff" stroke-width="1"/>`;
   });
   [...new Set([0,Math.floor(rows.length/2),rows.length-1])].forEach(i=>{const d=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',month:'2-digit',day:'2-digit'}).formatToParts(new Date(rows[i].t));s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${d.find(p=>p.type==='month').value}.${d.find(p=>p.type==='day').value}</text>`});
@@ -361,7 +361,7 @@ function renderAll(){
         </div></div>
         <div class="tabs">${[7,30,90,0].map(d=>`<button class="tab ${days===d?'active':''}" data-days="${d}">${d?d+'일':'전체'}</button>`).join('')}</div>
         ${svgChart(b)}
-        <div class="small-note">초록 교보문고 · 파랑 YES24 · 보라 알라딘 · 미확인 값은 그래프에서 제외하며 수집 실패 구간은 연결하지 않습니다.</div>
+        <div class="small-note">초록 교보문고 · 파랑 YES24 · 보라 알라딘 · 미확인 값은 그래프에서 제외하며 수집 실패 또는 90분 초과 수집 공백은 연결하지 않습니다.</div>
       </div>
       <div class="panel">
         <div class="panel-title"><h3>리뷰 현황</h3><b style="font-size:11px;color:#74839a">${reviewTotal===null?'전체 합계 확인 불가':`총 ${fmt(reviewTotal)}건`}</b></div>
