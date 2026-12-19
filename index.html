@@ -208,7 +208,7 @@ function summaryStats(){
   for(const b of books){
     const s=snap(b); if(Number.isFinite(Date.parse(s?.t))&&Date.parse(s.t)>=midnight&&Date.parse(s.t)<=Date.now()&&['kyobo','yes24','aladin'].every(k=>s[k]&&Object.keys(s[k]).length>0&&!s[k+'Error']&&!Object.entries(s[k]).some(([f,v])=>f.endsWith('Error')&&v)&&!(s[k].rankValidationIssues||[]).length&&s[k].overallRankStatus!=='conflicting_source'&&s[k].childrenRankStatus!=='conflicting_source'))collected++;
     const p=prevSnap(b.id,s?.t);
-    if(p){
+    if(p&&Number.isFinite(Date.parse(s?.t))&&Date.parse(s.t)>=midnight&&Date.parse(s.t)<=Date.now()){
       const pairs=[['kyobo','overallRank'],['yes24','overallRank'],['aladin','overallRank']];
       if(pairs.some(([k,f])=>confirmedRank(s[k],f)!==null&&confirmedRank(p[k],f)!==null&&confirmedRank(s[k],f)<confirmedRank(p[k],f))) rising++;
     }
