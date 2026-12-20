@@ -1,8 +1,6 @@
 {
-  "updated": "2026-12-20T22:46:36+09:00",
-  "errors": {
-    "aladin": "503 Server Error: Service Unavailable for url: https://www.aladin.co.kr/ucl/shop/product/ajax/GetCommunityListAjax.aspx?ProductItemId=399320263&itemId=399320263&communitytype=CommentReview&nStart=1&nEnd=100&IsOrderTime=true&pageCount=100"
-  },
+  "updated": "2026-12-21T03:49:27+09:00",
+  "errors": {},
   "kyobo": [
     {
       "id": "17564825",
