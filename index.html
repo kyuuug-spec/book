@@ -81,7 +81,7 @@ const has=n=>(typeof n==='number'||(typeof n==='string'&&n.trim()!==''))&&Number
 const num=n=>{if(!has(n)||(typeof n!=='number'&&typeof n!=='string')||(typeof n==='string'&&!n.trim()))return null;const v=Number(n);return Number.isFinite(v)?v:null;};
 const fmt=n=>num(n)!==null?num(n).toLocaleString('ko-KR'):'–';
 const validRank=n=>{if(typeof n!=='number'&&typeof n!=='string')return null;if(typeof n==='string'&&!/^\d+$/.test(n.trim()))return null;const v=Number(n);return Number.isSafeInteger(v)&&v>0?v:null;};
-const confirmedRank=(s,f)=>s?.rankError||['estimated','inferred','unverified','conflicting_source','error','not_found','not_ranked'].includes(s?.rankSource)||['estimated','inferred','unverified','conflicting_source','error','not_found','not_ranked'].includes(s?.[f+'Source'])||s?.detailError||s?.[f+'Error']||['conflicting_source','estimated','inferred','unverified','error','not_found','not_ranked'].includes(s?.[f+'Status'])||(Array.isArray(s?.rankValidationIssues)&&s.rankValidationIssues.length>0)?null:validRank(s?.[f]);
+const confirmedRank=(s,f)=>s?.rankError||['estimated','inferred','unverified','conflicting_source','error','not_found','not_ranked'].includes(s?.rankStatus)||['estimated','inferred','unverified','conflicting_source','error','not_found','not_ranked'].includes(s?.rankSource)||['estimated','inferred','unverified','conflicting_source','error','not_found','not_ranked'].includes(s?.[f+'Source'])||s?.detailError||s?.[f+'Error']||['conflicting_source','estimated','inferred','unverified','error','not_found','not_ranked'].includes(s?.[f+'Status'])||(Array.isArray(s?.rankValidationIssues)&&s.rankValidationIssues.length>0)?null:validRank(s?.[f]);
 const productCount=(s,f)=>{if(s?.productError||s?.detailError||s?.[f+'Error'])return null;const raw=s?.[f];if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=Number(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
 const inventoryValue=(s,f)=>{if(s?.inventoryError||s?.detailError||s?.[f+'Error'])return null;const raw=s?.[f];if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return Number.isSafeInteger(n)&&n>=0?n:null;};
 const validReviewCount=x=>{const raw=x?.reviewCount;if(typeof raw!=='number'&&typeof raw!=='string')return null;if(typeof raw==='string'&&!/^\d+$/.test(raw.trim()))return null;const n=num(raw);return x?.reviewCountError||x?.reviewStatsError||x?.detailError||!Number.isSafeInteger(n)||n<0?null:n;};
@@ -229,10 +229,10 @@ function metricCard(label,val,sub='',d=''){
 }
 function rankStatus(s,field){
   s=s||{};
-  if([s[field+'Status'],s[field+'Source'],s.rankSource].includes('conflicting_source'))return '원문 순위 충돌';
-  if(['estimated','inferred','unverified'].some(v=>[s[field+'Status'],s[field+'Source'],s.rankSource].includes(v)))return '미검증 순위 제외';
-  if(['error','not_found'].some(v=>[s[field+'Status'],s[field+'Source'],s.rankSource].includes(v))||s.rankError||s.detailError||s[field+'Error']||(Array.isArray(s.rankValidationIssues)&&s.rankValidationIssues.length))return '순위 수집 오류';
-  if([s[field+'Status'],s[field+'Source'],s.rankSource].includes('not_ranked'))return '순위권 밖';
+  if([s[field+'Status'],s[field+'Source'],s.rankSource,s.rankStatus].includes('conflicting_source'))return '원문 순위 충돌';
+  if(['estimated','inferred','unverified'].some(v=>[s[field+'Status'],s[field+'Source'],s.rankSource,s.rankStatus].includes(v)))return '미검증 순위 제외';
+  if(['error','not_found'].some(v=>[s[field+'Status'],s[field+'Source'],s.rankSource,s.rankStatus].includes(v))||s.rankError||s.detailError||s[field+'Error']||(Array.isArray(s.rankValidationIssues)&&s.rankValidationIssues.length))return '순위 수집 오류';
+  if([s[field+'Status'],s[field+'Source'],s.rankSource,s.rankStatus].includes('not_ranked'))return '순위권 밖';
   if(confirmedRank(s,field)!==null)return '';
   return '순위 미확인';
 }
