@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -206,7 +206,7 @@
         }
       ],
       "storeStockTotal": 30,
-      "onlineStock": 11,
+      "onlineStock": 9,
       "likeCount": 397,
       "flags": {
         "mdChoice": true,
@@ -406,7 +406,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -812,7 +812,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1191,7 +1191,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1592,7 +1592,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1990,7 +1990,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2196,7 +2196,7 @@
         }
       ],
       "storeStockTotal": 33,
-      "onlineStock": 18,
+      "onlineStock": 17,
       "likeCount": 29,
       "flags": {
         "mdChoice": true,
@@ -2388,7 +2388,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2785,11 +2785,12 @@
           "date": "2026-08-30",
           "type": "MyReview"
         }
-      ]
+      ],
+      "reviewContentError": "503 Server Error: Service Unavailable for url: https://www.aladin.co.kr/ucl/shop/product/ajax/GetCommunityListAjax.aspx?ProductItemId=399320263&itemId=399320263&communitytype=CommentReview&nStart=1&nEnd=100&IsOrderTime=true&pageCount=100"
     }
   },
   "human-body-1": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3000,7 +3001,7 @@
         }
       ],
       "storeStockTotal": 46,
-      "onlineStock": 25,
+      "onlineStock": 23,
       "likeCount": 91,
       "flags": {
         "mdChoice": true,
@@ -3200,7 +3201,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3411,7 +3412,7 @@
         }
       ],
       "storeStockTotal": 49,
-      "onlineStock": 19,
+      "onlineStock": 16,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -3611,7 +3612,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3817,7 +3818,7 @@
         }
       ],
       "storeStockTotal": 46,
-      "onlineStock": 13,
+      "onlineStock": 7,
       "likeCount": 55,
       "flags": {
         "mdChoice": true,
@@ -4017,7 +4018,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4223,7 +4224,7 @@
         }
       ],
       "storeStockTotal": 43,
-      "onlineStock": 16,
+      "onlineStock": 13,
       "likeCount": 40,
       "flags": {
         "mdChoice": true,
@@ -4389,7 +4390,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4595,7 +4596,7 @@
         }
       ],
       "storeStockTotal": 50,
-      "onlineStock": 26,
+      "onlineStock": 23,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4776,7 +4777,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5152,7 +5153,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5558,7 +5559,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5764,7 +5765,7 @@
         }
       ],
       "storeStockTotal": 97,
-      "onlineStock": 67,
+      "onlineStock": 64,
       "likeCount": 15,
       "flags": {
         "mdChoice": true,
@@ -5964,7 +5965,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -5980,7 +5981,7 @@
           "rank": 81
         }
       ],
-      "reviewCount": 26,
+      "reviewCount": 27,
       "reviewScore": 9.7,
       "stores": [
         {
@@ -6175,7 +6176,7 @@
         }
       ],
       "storeStockTotal": 290,
-      "onlineStock": 216,
+      "onlineStock": 212,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -6238,13 +6239,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 26,
-        "buyRevwNumc": 19,
+        "whlRevwCont": 27,
+        "buyRevwNumc": 20,
         "revwRvgrAvg": 9.7,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 1,
         "revwRvgrNumc3": 1,
-        "revwRvgrNumc4": 23
+        "revwRvgrNumc4": 24
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -6380,7 +6381,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6696,7 +6697,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-20T21:15:31+09:00",
+    "t": "2026-12-20T22:46:36+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
