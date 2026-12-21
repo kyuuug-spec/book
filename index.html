@@ -300,11 +300,10 @@ function svgChart(b){
   let s=`<svg viewBox="0 0 ${W} ${H}" class="chart">`;
   for(let i=0;i<4;i++){const yy=pad.t+i*(H-pad.t-pad.b)/3;const value=Math.round(isRank?mn+(mx-mn)*i/3:mx-(mx-mn)*i/3);s+=`<line class="gridline" x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}"/><text class="axis" x="${pad.l-4}" y="${yy+3}" text-anchor="end">${value.toLocaleString("ko-KR")}</text>`}
   stores.forEach(([k,c])=>{
-    const pts=rows.map((r,i)=>[x(i),metricValue(r,k)]).filter(p=>p[1]!==null);
     let segment=[];
     const flush=()=>{if(segment.length>1)s+=`<polyline points="${segment.map(p=>`${p[0]},${y(p[1])}`).join(' ')}" fill="none" stroke="${c}" stroke-width="2.2"/>`;segment=[];};
     rows.forEach((r,i)=>{const v=metricValue(r,k);if(i>0&&times[i]-times[i-1]>90*60000)flush();if(v===null)flush();else segment.push([x(i),v]);});flush();
-    for(const p of pts)s+=`<circle cx="${p[0]}" cy="${y(p[1])}" r="2.8" fill="${c}" stroke="#fff" stroke-width="1"/>`;
+    rows.forEach((r,i)=>{const v=metricValue(r,k);if(v===null)return;const stamp=new Date(r.t).toLocaleString("ko-KR",{timeZone:"Asia/Seoul"});s+=`<circle cx="${x(i)}" cy="${y(v)}" r="2.8" fill="${c}" stroke="#fff" stroke-width="1"><title>${esc(k+" · "+stamp+" · "+v.toLocaleString("ko-KR"))}</title></circle>`;});
   });
   [...new Set([0,Math.floor(rows.length/2),rows.length-1])].forEach(i=>{const d=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',month:'2-digit',day:'2-digit'}).formatToParts(new Date(rows[i].t));s+=`<text class="axis" x="${x(i)}" y="${H-7}" text-anchor="middle">${d.find(p=>p.type==='month').value}.${d.find(p=>p.type==='day').value}</text>`});
   s+=`</svg>`;return s;
