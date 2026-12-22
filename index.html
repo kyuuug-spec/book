@@ -116,6 +116,7 @@ async function fresh(url,type='json'){
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 
 let activeLoad=null;
+let loadWarning='';
 function load(){
   if(activeLoad)return activeLoad;
   activeLoad=loadSnapshot().finally(()=>{activeLoad=null});
@@ -136,19 +137,20 @@ async function loadSnapshot(){
       if(!b.some(x=>Object.prototype.hasOwnProperty.call(l,x.id)&&l[x.id]&&typeof l[x.id]==='object'&&!Array.isArray(l[x.id])))throw new Error('data/latest.json: no matching book snapshots');
       if(b.some(x=>!Object.prototype.hasOwnProperty.call(l,x.id)||!l[x.id]||typeof l[x.id]!=='object'||Array.isArray(l[x.id])))throw new Error('data/latest.json: incomplete snapshot map');
       const nextHistory=(h||'').split(/\n+/).filter(x=>x.trim()).map((x,i)=>{let row;try{row=JSON.parse(x)}catch{throw new Error('data/history.jsonl: invalid JSON record '+(i+1))}if(!row||typeof row!=='object'||Array.isArray(row))throw new Error('data/history.jsonl: invalid record '+(i+1));return row;});
-      books=b;latest=l;hist=nextHistory;
+      books=b;latest=l;hist=nextHistory;loadWarning='';
       if(!location.hash&&books[0]) history.replaceState(null,'','#'+books[0].id);
       initControls();renderAll();return;
     }catch(e){last=e;await wait((i+1)*700)}
   }
   if(books.length && latest && Object.keys(latest).length){
+    loadWarning='최신 데이터 갱신 실패: 이전에 불러온 기록을 표시합니다. '+(last?.message||'');
     const body=$('#appBody');
     body.querySelector('[data-load-error]')?.remove();
     const notice=document.createElement('div');
     notice.dataset.loadError='true';
     notice.className='small-note';
     notice.setAttribute('role','alert');
-    notice.textContent='최신 데이터 갱신 실패: 이전에 불러온 기록을 표시합니다. '+(last?.message||'');
+    notice.textContent=loadWarning;
     body.prepend(notice);
     return;
   }
@@ -325,6 +327,7 @@ function renderAll(){
 
   $('#appBody').className='';
   $('#appBody').innerHTML=`
+    ${loadWarning?`<div data-load-error="true" class="small-note" role="alert">${esc(loadWarning)}</div>`:""}
     <div class="topline"><a href="https://github.com/kyuuug-spec/book/actions" target="_blank" rel="noopener">자동 수집 실행 기록</a> · <a href="https://github.com/kyuuug-spec/book/actions/workflows/collect.yml" target="_blank" rel="noopener">수동 수집 (GitHub 권한 필요)</a> · <button onclick="load()">데이터 새로고침</button> · ◷ 마지막 업데이트&nbsp; <b>${dt?dt.toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' (KST)':'아직 수집 전'}</b></div>
     <section class="summary">
       <div class="sum-card"><div class="sum-icon i1">▣</div><div><div class="sum-k">모니터링 도서</div><div class="sum-v">${books.length}권</div></div></div>
