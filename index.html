@@ -155,7 +155,8 @@ async function loadSnapshot(){
     return;
   }
   $('#appBody').className='loading';
-  $('#appBody').innerHTML=`데이터를 불러오지 못했습니다.<br><small>${esc(last?.message||'')}</small>`;
+  $('#appBody').innerHTML=`<div role="alert">데이터를 불러오지 못했습니다.<br><small>${esc(last?.message||'')}</small></div><button type="button" id="retryInitialLoad">다시 불러오기</button>`;
+  $('#retryInitialLoad').onclick=()=>load();
 }
 function initControls(){
   const s=$('#series'),cur=s.value;
