@@ -291,7 +291,7 @@ function svgChart(b){
   const W=780,H=190,pad={l:64,r:12,t:14,b:28};
   let vals=[];
   for(const r of rows)for(const [k] of stores){const v=metricValue(r,k);if(v!==null)vals.push(v)}
-  if(rows.length<2||!vals.length)return `<div class="empty">누적 데이터가 더 쌓이면 그래프가 표시됩니다.</div>`;
+  if(!rows.length||!vals.length)return `<div class="empty">누적 데이터가 더 쌓이면 그래프가 표시됩니다.</div>`;
   let mn=vals.reduce((a,v)=>Math.min(a,v),Infinity),mx=vals.reduce((a,v)=>Math.max(a,v),-Infinity);if(mn===mx){mn=Math.max(0,mn-1);mx+=1}
   const isRank=metric.includes('Rank');
   if(isRank){mn=Math.max(1,mn-5);mx+=5}else{mn=Math.max(0,mn-(mx-mn)*.08);mx+=(mx-mn)*.08}
