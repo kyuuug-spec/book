@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -344,7 +344,7 @@
         "베스트 국내도서 top20 2주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 8094,
+      "salesIndex": 7902,
       "reviewCount": 125,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -421,7 +421,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -765,7 +765,7 @@
         "베스트 국내도서 top20 1주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 3324,
+      "salesIndex": 3258,
       "reviewCount": 47,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -837,7 +837,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1164,7 +1164,7 @@
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 2256,
+      "salesIndex": 2238,
       "reviewCount": 7,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -1231,7 +1231,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1575,7 +1575,7 @@
         "베스트 어린이 top100 3주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 5415,
+      "salesIndex": 5475,
       "reviewCount": 70,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -1652,7 +1652,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1873,7 +1873,7 @@
         }
       ],
       "storeStockTotal": 29,
-      "onlineStock": 18,
+      "onlineStock": 17,
       "likeCount": 43,
       "flags": {
         "mdChoice": true,
@@ -1993,7 +1993,7 @@
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 3411,
+      "salesIndex": 3507,
       "reviewCount": 27,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -2065,7 +2065,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2286,7 +2286,7 @@
         }
       ],
       "storeStockTotal": 36,
-      "onlineStock": 11,
+      "onlineStock": 10,
       "likeCount": 29,
       "flags": {
         "mdChoice": true,
@@ -2406,7 +2406,7 @@
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 2391,
+      "salesIndex": 2511,
       "reviewCount": 50,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -2478,7 +2478,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2699,7 +2699,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 10,
+      "onlineStock": 9,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -2822,7 +2822,7 @@
         "베스트 3-4학년 top100 1주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 1707,
+      "salesIndex": 1827,
       "reviewCount": 52,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -2894,7 +2894,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -2904,12 +2904,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "종합 주간 베스트 / 어린이 전체 주간 베스트",
-      "rank": [
-        {
-          "label": "어린이(초등)",
-          "rank": 921
-        }
-      ],
+      "rank": [],
       "reviewCount": 70,
       "reviewScore": 10.0,
       "stores": [
@@ -3120,7 +3115,7 @@
         }
       ],
       "storeStockTotal": 49,
-      "onlineStock": 19,
+      "onlineStock": 16,
       "likeCount": 91,
       "flags": {
         "mdChoice": true,
@@ -3243,7 +3238,7 @@
         "베스트 어린이 top100 6주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 12480,
+      "salesIndex": 12492,
       "reviewCount": 44,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -3320,7 +3315,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3669,7 +3664,7 @@
         "베스트 어린이 top20 1주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 6030,
+      "salesIndex": 6024,
       "reviewCount": 66,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -3746,7 +3741,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3972,7 +3967,7 @@
         }
       ],
       "storeStockTotal": 53,
-      "onlineStock": 46,
+      "onlineStock": 45,
       "likeCount": 55,
       "flags": {
         "mdChoice": true,
@@ -4095,7 +4090,7 @@
         "베스트 어린이 top20 2주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 5700,
+      "salesIndex": 5628,
       "reviewCount": 48,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -4172,7 +4167,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4393,7 +4388,7 @@
         }
       ],
       "storeStockTotal": 54,
-      "onlineStock": 32,
+      "onlineStock": 31,
       "likeCount": 40,
       "flags": {
         "mdChoice": true,
@@ -4502,7 +4497,7 @@
         "베스트 어린이 top20 2주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 5742,
+      "salesIndex": 5622,
       "reviewCount": 17,
       "reviewScore": 9.6,
       "overallRankStatus": "not_verified",
@@ -4559,7 +4554,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4780,7 +4775,7 @@
         }
       ],
       "storeStockTotal": 56,
-      "onlineStock": 11,
+      "onlineStock": 10,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4889,7 +4884,7 @@
         "베스트 어린이 top100 5주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 5643,
+      "salesIndex": 5433,
       "reviewCount": 14,
       "reviewScore": 9.8,
       "overallRankStatus": "not_verified",
@@ -4961,7 +4956,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5301,7 +5296,7 @@
         "베스트 어린이 top20 1주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 5946,
+      "salesIndex": 5748,
       "reviewCount": 10,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -5352,7 +5347,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5573,7 +5568,7 @@
         }
       ],
       "storeStockTotal": 69,
-      "onlineStock": 13,
+      "onlineStock": 12,
       "likeCount": 25,
       "flags": {
         "mdChoice": true,
@@ -5773,7 +5768,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5999,7 +5994,7 @@
         }
       ],
       "storeStockTotal": 98,
-      "onlineStock": 47,
+      "onlineStock": 44,
       "likeCount": 16,
       "flags": {
         "mdChoice": true,
@@ -6199,7 +6194,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6245,7 +6240,7 @@
         },
         {
           "name": "광화문점",
-          "stock": 27,
+          "stock": 26,
           "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
         },
         {
@@ -6429,8 +6424,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 302,
-      "onlineStock": 152,
+      "storeStockTotal": 301,
+      "onlineStock": 149,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -6557,7 +6552,7 @@
       "rankText": [
         "베스트 어린이 80위 | 어린이 top20 1주"
       ],
-      "salesIndex": 16029,
+      "salesIndex": 15801,
       "reviewCount": 37,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
@@ -6635,7 +6630,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6856,7 +6851,7 @@
         }
       ],
       "storeStockTotal": 65,
-      "onlineStock": 25,
+      "onlineStock": 22,
       "likeCount": 5,
       "flags": {
         "mdChoice": true,
@@ -6941,7 +6936,7 @@
       "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
       "rank": [],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 870,
+      "salesIndex": 834,
       "reviewCount": 0,
       "reviewScore": null,
       "overallRankStatus": "not_verified",
@@ -6966,7 +6961,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-23T19:53:01+09:00",
+    "t": "2026-12-24T03:12:43+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -7315,7 +7310,7 @@
         "베스트 3-4학년 top100 1주"
       ],
       "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 3312,
+      "salesIndex": 3378,
       "reviewCount": 29,
       "reviewScore": 10.0,
       "overallRankStatus": "not_verified",
