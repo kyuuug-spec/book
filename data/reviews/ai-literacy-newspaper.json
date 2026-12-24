@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:30:27+09:00",
+  "updated": "2026-12-24T12:42:09+09:00",
   "errors": {
     "aladin": "HTTPSConnectionPool(host='www.aladin.co.kr', port=443): Read timed out. (read timeout=25)"
   },
