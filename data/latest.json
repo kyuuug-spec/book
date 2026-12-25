@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -421,7 +421,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -842,7 +842,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1236,7 +1236,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1657,7 +1657,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -2070,7 +2070,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2483,7 +2483,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2899,7 +2899,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3320,7 +3320,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3746,7 +3746,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3762,7 +3762,7 @@
           "rank": 670
         }
       ],
-      "reviewCount": 107,
+      "reviewCount": 108,
       "reviewScore": 10.0,
       "stores": [
         {
@@ -3922,7 +3922,7 @@
         },
         {
           "name": "대구점",
-          "stock": 5,
+          "stock": 4,
           "address": "대구광역시 중구 국채보상로 586, 교보생명빌딩 지하 1층 ~ 지상 2층"
         },
         {
@@ -3971,7 +3971,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 52,
+      "storeStockTotal": 51,
       "onlineStock": 46,
       "likeCount": 55,
       "flags": {
@@ -4035,13 +4035,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 107,
-        "buyRevwNumc": 71,
+        "whlRevwCont": 108,
+        "buyRevwNumc": 72,
         "revwRvgrAvg": 10,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 0,
         "revwRvgrNumc3": 1,
-        "revwRvgrNumc4": 79
+        "revwRvgrNumc4": 80
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -4172,7 +4172,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4288,7 +4288,7 @@
         },
         {
           "name": "광교점",
-          "stock": 1,
+          "stock": 0,
           "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
         },
         {
@@ -4392,7 +4392,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 51,
+      "storeStockTotal": 50,
       "onlineStock": 31,
       "likeCount": 40,
       "flags": {
@@ -4559,7 +4559,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4575,7 +4575,7 @@
           "rank": 947
         }
       ],
-      "reviewCount": 66,
+      "reviewCount": 67,
       "reviewScore": 10.0,
       "stores": [
         {
@@ -4705,7 +4705,7 @@
         },
         {
           "name": "인천점",
-          "stock": 4,
+          "stock": 3,
           "address": "인천광역시 남동구 예술로 138, 이토타워 지하1층"
         },
         {
@@ -4775,7 +4775,7 @@
         },
         {
           "name": "천안점",
-          "stock": 1,
+          "stock": 0,
           "address": "충청남도 천안시 동남구 만남로 43, 신세계백화점 천안아산점 B관 3층"
         },
         {
@@ -4784,7 +4784,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 58,
+      "storeStockTotal": 56,
       "onlineStock": 40,
       "likeCount": 23,
       "flags": {
@@ -4848,13 +4848,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 66,
-        "buyRevwNumc": 51,
+        "whlRevwCont": 67,
+        "buyRevwNumc": 52,
         "revwRvgrAvg": 10,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 0,
         "revwRvgrNumc3": 1,
-        "revwRvgrNumc4": 53
+        "revwRvgrNumc4": 54
       },
       "overallRankStatus": "not_verified",
       "childrenRankStatus": "not_verified",
@@ -4966,7 +4966,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5097,7 +5097,7 @@
         },
         {
           "name": "송도점",
-          "stock": 1,
+          "stock": 0,
           "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
         },
         {
@@ -5162,7 +5162,7 @@
         },
         {
           "name": "울산점",
-          "stock": 8,
+          "stock": 3,
           "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
         },
         {
@@ -5186,7 +5186,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 61,
+      "storeStockTotal": 55,
       "onlineStock": 33,
       "likeCount": 20,
       "flags": {
@@ -5357,7 +5357,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5488,7 +5488,7 @@
         },
         {
           "name": "송도점",
-          "stock": 1,
+          "stock": 0,
           "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
         },
         {
@@ -5577,7 +5577,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 68,
+      "storeStockTotal": 67,
       "onlineStock": 12,
       "likeCount": 25,
       "flags": {
@@ -5778,7 +5778,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5914,7 +5914,7 @@
         },
         {
           "name": "송도점",
-          "stock": 1,
+          "stock": 0,
           "address": "인천광역시 연수구 송도국제대로 123, 현대프리미엄아울렛 지하 1층"
         },
         {
@@ -5949,7 +5949,7 @@
         },
         {
           "name": "광주상무점",
-          "stock": 5,
+          "stock": 4,
           "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
         },
         {
@@ -5979,7 +5979,7 @@
         },
         {
           "name": "울산점",
-          "stock": 9,
+          "stock": 6,
           "address": "울산광역시 남구 화합로 185, 업스퀘어 지하 1층"
         },
         {
@@ -6003,7 +6003,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 99,
+      "storeStockTotal": 94,
       "onlineStock": 44,
       "likeCount": 16,
       "flags": {
@@ -6204,7 +6204,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6320,7 +6320,7 @@
         },
         {
           "name": "합정점",
-          "stock": 8,
+          "stock": 6,
           "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
         },
         {
@@ -6330,7 +6330,7 @@
         },
         {
           "name": "광교점",
-          "stock": 11,
+          "stock": 10,
           "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
         },
         {
@@ -6340,7 +6340,7 @@
         },
         {
           "name": "분당점",
-          "stock": 9,
+          "stock": 8,
           "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
         },
         {
@@ -6370,7 +6370,7 @@
         },
         {
           "name": "평촌점",
-          "stock": 6,
+          "stock": 4,
           "address": "경기도 안양시 동안구 시민대로 180, 롯데백화점 평촌점 6층"
         },
         {
@@ -6434,7 +6434,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 291,
+      "storeStockTotal": 285,
       "onlineStock": 145,
       "likeCount": 24,
       "flags": {
@@ -6640,7 +6640,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6971,7 +6971,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-25T12:15:23+09:00",
+    "t": "2026-12-25T15:56:23+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
