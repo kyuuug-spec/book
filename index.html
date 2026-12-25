@@ -285,6 +285,8 @@ function metricValue(row,store){
   if(metric==='childrenRank')return confirmedRank(x,'childrenRank');
   if(metric==='reviews')return validReviewCount(x);
   if(metric==='sales')return salesValue(x,store);
+  if(metric==='onlineStock'||metric==='storeStockTotal')return store==='kyobo'?inventoryValue(x,metric):null;
+  if(metric==='likeCount')return store==='kyobo'?productCount(x,metric):null;
   return null;
 }
 function svgChart(b){
@@ -362,6 +364,9 @@ function renderAll(){
           <button class="tab ${metric==='childrenRank'?'active':''}" data-m="childrenRank">어린이 순위</button>
           <button class="tab ${metric==='sales'?'active':''}" data-m="sales">판매지수</button>
           <button class="tab ${metric==='reviews'?'active':''}" data-m="reviews">리뷰 수</button>
+          <button class="tab ${metric==='onlineStock'?'active':''}" data-m="onlineStock">온라인 재고</button>
+          <button class="tab ${metric==='storeStockTotal'?'active':''}" data-m="storeStockTotal">매장 재고</button>
+          <button class="tab ${metric==='likeCount'?'active':''}" data-m="likeCount">찜</button>
         </div></div>
         <div class="tabs">${[7,30,90,0].map(d=>`<button class="tab ${days===d?'active':''}" data-days="${d}">${d?d+'일':'전체'}</button>`).join('')}</div>
         ${svgChart(b)}
