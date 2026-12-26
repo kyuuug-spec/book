@@ -1,8 +1,6 @@
 {
-  "updated": "2026-12-27T00:53:39+09:00",
-  "errors": {
-    "yes24": "HTTPSConnectionPool(host='www.yes24.com', port=443): Read timed out. (read timeout=25)"
-  },
+  "updated": "2026-12-27T05:26:26+09:00",
+  "errors": {},
   "kyobo": [
     {
       "id": "16871894",
