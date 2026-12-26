@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -21,7 +21,7 @@
         },
         {
           "name": "강남점",
-          "stock": 6,
+          "stock": 5,
           "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
         },
         {
@@ -220,7 +220,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 36,
+      "storeStockTotal": 35,
       "onlineStock": 20,
       "likeCount": 395,
       "flags": {
@@ -421,7 +421,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -842,7 +842,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1236,7 +1236,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1657,7 +1657,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1878,7 +1878,7 @@
         }
       ],
       "storeStockTotal": 28,
-      "onlineStock": 17,
+      "onlineStock": 16,
       "likeCount": 43,
       "flags": {
         "mdChoice": true,
@@ -2070,7 +2070,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2291,7 +2291,7 @@
         }
       ],
       "storeStockTotal": 34,
-      "onlineStock": 10,
+      "onlineStock": 9,
       "likeCount": 29,
       "flags": {
         "mdChoice": true,
@@ -2483,7 +2483,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2899,7 +2899,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3120,7 +3120,7 @@
         }
       ],
       "storeStockTotal": 46,
-      "onlineStock": 16,
+      "onlineStock": 14,
       "likeCount": 91,
       "flags": {
         "mdChoice": true,
@@ -3320,7 +3320,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3541,7 +3541,7 @@
         }
       ],
       "storeStockTotal": 50,
-      "onlineStock": 39,
+      "onlineStock": 36,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -3741,7 +3741,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3782,7 +3782,7 @@
         },
         {
           "name": "광화문점",
-          "stock": 11,
+          "stock": 10,
           "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
         },
         {
@@ -3966,8 +3966,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 45,
-      "onlineStock": 45,
+      "storeStockTotal": 44,
+      "onlineStock": 36,
       "likeCount": 55,
       "flags": {
         "mdChoice": true,
@@ -4167,7 +4167,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4203,7 +4203,7 @@
         },
         {
           "name": "광화문점",
-          "stock": 5,
+          "stock": 4,
           "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
         },
         {
@@ -4387,8 +4387,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 47,
-      "onlineStock": 30,
+      "storeStockTotal": 46,
+      "onlineStock": 24,
       "likeCount": 40,
       "flags": {
         "mdChoice": true,
@@ -4554,7 +4554,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4780,7 +4780,7 @@
         }
       ],
       "storeStockTotal": 53,
-      "onlineStock": 39,
+      "onlineStock": 34,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4877,46 +4877,7 @@
         }
       ]
     },
-    "yes24": {
-      "id": "148709400",
-      "url": "https://www.yes24.com/product/goods/148709400",
-      "cover": "https://image.yes24.com/goods/148709400/XL",
-      "overallRank": null,
-      "childrenRank": null,
-      "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
-      "rank": [],
-      "rankText": [
-        "베스트 어린이 top100 5주"
-      ],
-      "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 5340,
-      "reviewCount": 14,
-      "reviewScore": 9.8,
-      "overallRankStatus": "not_verified",
-      "childrenRankStatus": "not_verified",
-      "reviews": [
-        {
-          "content": "평소 야코 노래는 진짜 많이 들었는데 책으로 보니 느낌이 또 다릅니다 아이가 정말좋아해서 시리즈로 사야할것같습니다 상식적인부분을 초등눈높이에 맞게 잘 구성하여 완성도있게 만든 책입니다 한글공부에도 좋고 상식공부에도 추천합니다!! 더보기",
-          "date": "2026.12.03."
-        },
-        {
-          "content": "아이가 너무 좋아해서 나올 때마다 시리즈로 챙겨 사주고 있는 책이에요. 재미있는 상식 퀴즈가 알차게 들어있어서 아이가 시간 가는 줄 모르고 깔깔거리며 읽더라고요. 유익하면서도 즐겁게 읽을 수 있어서 앞으로 나올 시리즈도 계속 사줄 생각입니다. 더보기",
-          "date": "2026.11.01."
-        },
-        {
-          "content": "3권은 야코와 친구들이 바다와 지구 곳곳을 탐험하며 자연과 환경의 신비를 유쾌하게 풀어냅니다. 플라스틱 오염이나 기후 변화 같은 꼭 필요한 생태 지식을 흥미진진한 퀴즈로 엮어내, 아이가 환경의 소중함을 스스로 깨닫고 유익한 배경지식도 함께 차곡차곡 쌓아갑니다. 더보기",
-          "date": "2026.09.08."
-        },
-        {
-          "content": "빨간내복야코 상식퀴즈릉 주변의 추천으로 초등 일학년 선물로 사줬는데 하루종일 이 책만 읽고 있는 모습에 뿌듯합니다.재미있게 독서하면서 많은 정보도 습득할수 있고 크고있는 초등학생 자녀들에게 큰 도음이 될만한 책인거 같습니다. 고민하지 마시고 구매하요. 강추드립니다!! 더보기",
-          "date": "2026.05.28."
-        },
-        {
-          "content": "야코 덕에 재미있게 배우고 기억해요! 빨간내복 야코 책 제미있어요! 상식이 풍부해 지고 있어요. 많은 정보를 재미있는 만화와 글로 읽고 유튜브더 보니까 기억에 쏙쏙 남아서 보고 또 보게 되요! 아주 많이 재미있어요. 앞으로도 계속 책 시리즈 내주세요. 더보기",
-          "date": "2026.04.05."
-        }
-      ]
-    },
+    "yes24Error": "ReadTimeout: HTTPSConnectionPool(host='www.yes24.com', port=443): Read timed out. (read timeout=25)",
     "aladin": {
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=367518731",
       "itemId": "367518731",
@@ -4961,7 +4922,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5182,7 +5143,7 @@
         }
       ],
       "storeStockTotal": 52,
-      "onlineStock": 32,
+      "onlineStock": 23,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -5352,7 +5313,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5368,7 +5329,7 @@
       "stores": [
         {
           "name": "가든파이브점",
-          "stock": 5,
+          "stock": 4,
           "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
         },
         {
@@ -5572,8 +5533,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 65,
-      "onlineStock": 11,
+      "storeStockTotal": 64,
+      "onlineStock": 3,
       "likeCount": 25,
       "flags": {
         "mdChoice": true,
@@ -5684,46 +5645,7 @@
         }
       ]
     },
-    "yes24": {
-      "id": "177507219",
-      "url": "https://www.yes24.com/product/goods/177507219",
-      "cover": "https://image.yes24.com/goods/177507219/XL",
-      "overallRank": null,
-      "childrenRank": null,
-      "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
-      "rank": [],
-      "rankText": [
-        "베스트 어린이 top20 1주"
-      ],
-      "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 6780,
-      "reviewCount": 24,
-      "reviewScore": 10.0,
-      "overallRankStatus": "not_verified",
-      "childrenRankStatus": "not_verified",
-      "reviews": [
-        {
-          "content": "빨간내복야코 어린이 상식 5 감정 어휘입니다. 감정 어휘를 재밌게 알려 줍니다. 자기 마음을 말로 표현하는 데 도움이 됩니다. 화가 나도 그 감정이 무엇인지 말할 수 있으면 훨씬 나아진다는 걸 아이가 배웁니다. 가볍게 읽히면서도 남는 책입니다. 감정 어휘를 하나씩 써 보는 연습을 하고 있습니다. 더보기",
-          "date": "2026.12.18."
-        },
-        {
-          "content": "야코랑 친구들 에피소드를 통해 평소 애매하게 쓰던 감정 표현이나 뉘앙스 차이를 만화로 자연스럽게 짚어줘서 이해하기 편함 5권은 특히 기분이나 마음을 나타내는 어휘 위주라 아이들이 상황별로 알맞은 단어를 골라 쓰는 데 도움이 많이 될 듯싶다 더보기",
-          "date": "2026.12.03."
-        },
-        {
-          "content": "초등학교 5학년 아들이 너무 흥미진진하게 읽으며 다음 시리즈가 나오기만을 손꼽아 기다리는 책입니다. 재미있는 만화 형식 속에 알찬 어린이 상식이 자연스럽게 녹아있어 책과 거리가 멀던 아이도 스스로 찾아 읽을 만큼 몰입도가 상당하네요. 더보기",
-          "date": "2026.10.29."
-        },
-        {
-          "content": "다양하고 복잡한 마음의 결을 야코와 친구들의 유쾌한 일상 소동극으로 쉽고 재미있게 풀어낸 5권입니다. 단순히 단어의 뜻을 외우는 것에 그치지 않고, 상황별 감정 변화를 다채로운 감정 어휘로 표현할 수 있도록 자연스럽게 이끌어주더라고요. 아이들이 자신의 마음을 올바르게 이해하고 표현하는 법을 배우며, 풍부한 어휘력과 감성 표현력을 동시에 키워주는 유... 더보기",
-          "date": "2026.09.29."
-        },
-        {
-          "content": "재미있는 이야기와 함께 다양한 감정 표현과 어휘를 자연스럽게 익힐 수 있어 좋았습니다. 아이들이 자주 사용하는 말부터 조금 어려운 표현까지 쉽게 설명되어 이해하기 좋았어요. 재미있게 읽으면서 어휘력도 키울 수 있어 아이에게 유익한 책이었습니다. 더보기",
-          "date": "2026.08.21."
-        }
-      ]
-    },
+    "yes24Error": "ReadTimeout: HTTPSConnectionPool(host='www.yes24.com', port=443): Read timed out. (read timeout=25)",
     "aladin": {
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=385788090",
       "itemId": "385788090",
@@ -5773,7 +5695,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5859,7 +5781,7 @@
         },
         {
           "name": "은평점",
-          "stock": 6,
+          "stock": 5,
           "address": "서울특별시 은평구 통일로 1050 (진관동) 롯데몰 은평점 3층"
         },
         {
@@ -5959,7 +5881,7 @@
         },
         {
           "name": "부산점",
-          "stock": 1,
+          "stock": 0,
           "address": "부산광역시 부산진구 중앙대로 658, 교보생명빌딩 1층, 지하 1층"
         },
         {
@@ -5998,8 +5920,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 91,
-      "onlineStock": 43,
+      "storeStockTotal": 89,
+      "onlineStock": 39,
       "likeCount": 16,
       "flags": {
         "mdChoice": true,
@@ -6110,46 +6032,7 @@
         }
       ]
     },
-    "yes24": {
-      "id": "192491768",
-      "url": "https://www.yes24.com/product/goods/192491768",
-      "cover": "https://image.yes24.com/goods/192491768/XL",
-      "overallRank": null,
-      "childrenRank": null,
-      "rankBasis": "국내도서 종합 베스트 / 어린이 종합 베스트",
-      "rank": [],
-      "rankText": [
-        "베스트 어린이 top100 2주"
-      ],
-      "rankError": "YES24 rank modules returned no explicit rank",
-      "salesIndex": 3900,
-      "reviewCount": 57,
-      "reviewScore": 10.0,
-      "overallRankStatus": "not_verified",
-      "childrenRankStatus": "not_verified",
-      "reviews": [
-        {
-          "content": "유튜브 인기 캐릭터 야코와 친구들이 펼치는 코믹한 일상을 통해 세계와 한국의 다채로운문화를 자연스럽게 배워가는 어린이 교양 만화 6권입니다. 자칫 어렵거나 지루하게 느낄 수 있는 전통, 풍습, 예술 등 다양한 문화 상식을 야코 특유의 중독성 있는 유머와 B급 감성 스토리 속에 녹여내어 책에서 눈을 떼지 못하게 만들더라고요. 재미있는 만화를 즐기다 보면... 더보기",
-          "date": "2026.09.29."
-        },
-        {
-          "content": "빨간내복야코 캐릭터와 함께 음식, 스포츠, 음악, 문학, 환경 등 다양한 문화 상식을 재미있는 만화로 배울 수 있어 좋았습니다. 어렵게 느껴질 수 있는 내용도 쉽고 재미있게 설명되어 아이가 부담 없이 읽으면서 자연스럽게 지식을 쌓을 수 있는 유익한 책입니다. 더보기",
-          "date": "2026.08.21."
-        },
-        {
-          "content": "아이들이 재미있게 읽으면서 자연스럽게 상식을 배울 수 있는 책을 만나봤어요《빨간내복야코 어린이 상식》은 아이들이 좋아하는 캐릭터와 재미있는 이야기, 노래 형식의 내용이 함께 구성되어 있어서 어렵게 느껴질 수 있는 상식을 쉽고 재미있게 접할 수 있는 책이에요.특히 「이게 모르면 지구인 아님! ⑥ 문화 상식」 편이라 음식, 음악, 스포츠 등 다양한 문화... 더보기",
-          "date": "2026.08.12."
-        },
-        {
-          "content": "﻿[출판사로부터 도서 협찬을 받았고 본인의 주관적인 견해에 의하여 작성함]﻿중독성 있는 빠른 비트의 노래로아이들 사이에서 큰 인기를 얻고 있는 빨간내복야코.『빨간내복야코 맞춤법 절대 안 틀리는 책』시리즈를 좋아하는우리집 아이들이 재미있게 읽을 것 같아『빨간내복야코 어린이 상식 6. 문화 상식』출간 소식을 듣자마자망설임 없이 관심을 갖게 되었다.... 더보기",
-          "date": "2026.07.19."
-        },
-        {
-          "content": "＜출판사로부터 도서를 제공받아 작성한 리뷰입니다＞빨간 내복 야코와 친구들이알려주는 어린이 상식6번째 이야기로 돌아왔어요이번편은 문화 상식!음식/스포츠/음악/문학/환경다양한 분야의 문화 상식들이 수록되어 있는데요,일상 생활 속에서스쳐지나가듯 만나게 되는호기심 가득한 이야기들로구성이 되어 있어서읽는 내내 재미있었다고합니다.야코와 친구들의재... 더보기",
-          "date": "2026.07.17."
-        }
-      ]
-    },
+    "yes24Error": "ReadTimeout: HTTPSConnectionPool(host='www.yes24.com', port=443): Read timed out. (read timeout=25)",
     "aladin": {
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=396456287",
       "itemId": "396456287",
@@ -6199,7 +6082,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6335,7 +6218,7 @@
         },
         {
           "name": "분당점",
-          "stock": 8,
+          "stock": 7,
           "address": "경기도 성남시 분당구 황새울로312번길 26, KT&G 분당타워 지하 1층"
         },
         {
@@ -6429,8 +6312,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 260,
-      "onlineStock": 141,
+      "storeStockTotal": 259,
+      "onlineStock": 128,
       "likeCount": 24,
       "flags": {
         "mdChoice": true,
@@ -6634,7 +6517,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6965,7 +6848,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-26T18:02:41+09:00",
+    "t": "2026-12-27T00:53:39+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -7001,7 +6884,7 @@
         },
         {
           "name": "광화문점",
-          "stock": 11,
+          "stock": 10,
           "address": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층"
         },
         {
@@ -7185,8 +7068,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 77,
-      "onlineStock": 60,
+      "storeStockTotal": 76,
+      "onlineStock": 54,
       "likeCount": 14,
       "flags": {
         "mdChoice": true,
