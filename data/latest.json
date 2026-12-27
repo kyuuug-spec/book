@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -378,12 +378,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 3338,
+      "salesPoint": 3326,
       "rank": [
         {
           "label": "검색 책읽기",
           "period": "주간",
-          "rank": 27
+          "rank": 31
         }
       ],
       "commentCount": 8,
@@ -421,7 +421,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -804,7 +804,7 @@
         {
           "label": "검색 책읽기",
           "period": "주간",
-          "rank": 46
+          "rank": 45
         }
       ],
       "commentCount": 10,
@@ -842,7 +842,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -1203,7 +1203,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 713,
+      "salesPoint": 711,
       "rank": [],
       "rankError": "No explicit product-page rank found",
       "commentCount": 1,
@@ -1236,7 +1236,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1619,7 +1619,7 @@
         {
           "label": "검색 책읽기/글쓰기",
           "period": "주간",
-          "rank": 21
+          "rank": 20
         }
       ],
       "commentCount": 1,
@@ -1657,7 +1657,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -2070,7 +2070,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2445,7 +2445,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 635,
+      "salesPoint": 633,
       "rank": [],
       "rankError": "No explicit product-page rank found",
       "commentCount": 1,
@@ -2483,7 +2483,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2899,7 +2899,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -3277,12 +3277,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 2122,
+      "salesPoint": 2117,
       "rank": [
         {
           "label": "검색 우리 몸",
           "period": "주간",
-          "rank": 14
+          "rank": 12
         }
       ],
       "commentCount": 1,
@@ -3320,7 +3320,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3698,12 +3698,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 1373,
+      "salesPoint": 1468,
       "rank": [
         {
           "label": "검색 우리 몸",
           "period": "주간",
-          "rank": 22
+          "rank": 14
         }
       ],
       "commentCount": 1,
@@ -3741,7 +3741,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -4124,12 +4124,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 3309,
+      "salesPoint": 3297,
       "rank": [
         {
           "label": "검색 상식/교양",
           "period": "주간",
-          "rank": 31
+          "rank": 29
         }
       ],
       "commentCount": 0,
@@ -4167,7 +4167,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4531,7 +4531,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 2970,
+      "salesPoint": 2962,
       "rank": [
         {
           "label": "검색 사자성어/고사성어",
@@ -4554,7 +4554,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4923,12 +4923,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 4149,
+      "salesPoint": 4244,
       "rank": [
         {
           "label": "검색 상식/교양",
           "period": "주간",
-          "rank": 21
+          "rank": 16
         }
       ],
       "commentCount": 0,
@@ -4961,7 +4961,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5340,7 +5340,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 5978,
+      "salesPoint": 5926,
       "rank": [
         {
           "label": "검색 상식/교양",
@@ -5357,7 +5357,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5735,12 +5735,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 4269,
+      "salesPoint": 4254,
       "rank": [
         {
           "label": "검색 상식/교양",
           "period": "주간",
-          "rank": 39
+          "rank": 40
         }
       ],
       "commentCount": 0,
@@ -5778,7 +5778,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -6161,12 +6161,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 2925,
+      "salesPoint": 2852,
       "rank": [
         {
           "label": "검색 상식/교양",
           "period": "주간",
-          "rank": 9
+          "rank": 11
         }
       ],
       "commentCount": 0,
@@ -6204,7 +6204,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6592,7 +6592,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 7620,
+      "salesPoint": 7640,
       "rank": [
         {
           "label": "검색 초등 전학년",
@@ -6635,7 +6635,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6954,7 +6954,7 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 410,
+      "salesPoint": 375,
       "rank": [],
       "rankError": "No explicit product-page rank found",
       "commentCount": 0,
@@ -6966,7 +6966,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-27T05:26:26+09:00",
+    "t": "2026-12-27T09:00:58+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -7349,12 +7349,12 @@
       "overallRank": null,
       "childrenRank": null,
       "rankBasis": "주간 베스트 종합 / 어린이",
-      "salesPoint": 1360,
+      "salesPoint": 1660,
       "rank": [
         {
           "label": "검색 우리 몸",
           "period": "주간",
-          "rank": 8
+          "rank": 3
         }
       ],
       "commentCount": 0,
