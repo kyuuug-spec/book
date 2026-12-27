@@ -1,6 +1,6 @@
 {
   "literacy-1": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "literacy-1",
     "title": "초등 첫 문해력 신문",
     "isbn": "9791171177028",
@@ -421,7 +421,7 @@
     }
   },
   "literacy-2": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "literacy-2",
     "title": "초등 첫 문해력 신문 2",
     "isbn": "9791171179688",
@@ -842,7 +842,7 @@
     }
   },
   "literacy-3": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "literacy-3",
     "title": "초등 첫 문해력 신문 3",
     "isbn": "9791173573767",
@@ -958,7 +958,7 @@
         },
         {
           "name": "광교점",
-          "stock": 1,
+          "stock": 0,
           "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
         },
         {
@@ -1062,7 +1062,7 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 22,
+      "storeStockTotal": 21,
       "onlineStock": 7,
       "likeCount": 21,
       "flags": {
@@ -1236,7 +1236,7 @@
     }
   },
   "ai-literacy-newspaper": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "ai-literacy-newspaper",
     "title": "초등 첫 AI 문해력 신문",
     "isbn": "9791176612739",
@@ -1657,7 +1657,7 @@
     }
   },
   "future-science-1": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "future-science-1",
     "title": "장동선의 미래 과학 프로젝트 1",
     "isbn": "9791173576270",
@@ -1763,7 +1763,7 @@
         },
         {
           "name": "합정점",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
         },
         {
@@ -1877,8 +1877,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 28,
-      "onlineStock": 16,
+      "storeStockTotal": 27,
+      "onlineStock": 15,
       "likeCount": 43,
       "flags": {
         "mdChoice": true,
@@ -2070,7 +2070,7 @@
     }
   },
   "future-science-2": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "future-science-2",
     "title": "장동선의 미래 과학 프로젝트 2",
     "isbn": "9791173576287",
@@ -2176,7 +2176,7 @@
         },
         {
           "name": "합정점",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
         },
         {
@@ -2290,8 +2290,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 34,
-      "onlineStock": 9,
+      "storeStockTotal": 33,
+      "onlineStock": 8,
       "likeCount": 29,
       "flags": {
         "mdChoice": true,
@@ -2483,7 +2483,7 @@
     }
   },
   "future-science-3": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "future-science-3",
     "title": "장동선의 미래 과학 프로젝트 3",
     "isbn": "9791173576294",
@@ -2589,7 +2589,7 @@
         },
         {
           "name": "합정점",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
         },
         {
@@ -2703,8 +2703,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 33,
-      "onlineStock": 9,
+      "storeStockTotal": 32,
+      "onlineStock": 8,
       "likeCount": 13,
       "flags": {
         "mdChoice": true,
@@ -2899,7 +2899,7 @@
     }
   },
   "human-body-1": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "human-body-1",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 1",
     "isbn": "9791173578625",
@@ -2915,7 +2915,7 @@
       "stores": [
         {
           "name": "가든파이브점",
-          "stock": 2,
+          "stock": 1,
           "address": "서울특별시 송파구 충민로 66, 가든파이브 라이프 리빙관 현대시티몰 4층"
         },
         {
@@ -3119,8 +3119,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 45,
-      "onlineStock": 14,
+      "storeStockTotal": 44,
+      "onlineStock": 13,
       "likeCount": 91,
       "flags": {
         "mdChoice": true,
@@ -3320,7 +3320,7 @@
     }
   },
   "human-body-2": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "human-body-2",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 2",
     "isbn": "9791173578632",
@@ -3541,7 +3541,7 @@
         }
       ],
       "storeStockTotal": 49,
-      "onlineStock": 36,
+      "onlineStock": 35,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -3741,7 +3741,7 @@
     }
   },
   "yako-knowledge-1": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "yako-knowledge-1",
     "title": "빨간내복야코 어린이 상식 1",
     "isbn": "9791171178704",
@@ -3967,7 +3967,7 @@
         }
       ],
       "storeStockTotal": 43,
-      "onlineStock": 36,
+      "onlineStock": 32,
       "likeCount": 55,
       "flags": {
         "mdChoice": true,
@@ -4167,7 +4167,7 @@
     }
   },
   "yako-knowledge-2": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "yako-knowledge-2",
     "title": "빨간내복야코 어린이 상식 2",
     "isbn": "9791173571749",
@@ -4388,7 +4388,7 @@
         }
       ],
       "storeStockTotal": 46,
-      "onlineStock": 24,
+      "onlineStock": 19,
       "likeCount": 40,
       "flags": {
         "mdChoice": true,
@@ -4554,7 +4554,7 @@
     }
   },
   "yako-knowledge-3": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "yako-knowledge-3",
     "title": "빨간내복야코 어린이 상식 3",
     "isbn": "9791173573798",
@@ -4630,7 +4630,7 @@
         },
         {
           "name": "영등포점",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 멀티플렉스 2층"
         },
         {
@@ -4779,8 +4779,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 51,
-      "onlineStock": 34,
+      "storeStockTotal": 50,
+      "onlineStock": 32,
       "likeCount": 23,
       "flags": {
         "mdChoice": true,
@@ -4961,7 +4961,7 @@
     }
   },
   "yako-knowledge-4": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "yako-knowledge-4",
     "title": "빨간내복야코 어린이 상식 4",
     "isbn": "9791173574412",
@@ -5082,7 +5082,7 @@
         },
         {
           "name": "광교점",
-          "stock": 1,
+          "stock": 0,
           "address": "경기도 수원시 영통구 광교중앙로 145, 광교엘포트몰 지하 1층"
         },
         {
@@ -5186,8 +5186,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 51,
-      "onlineStock": 23,
+      "storeStockTotal": 50,
+      "onlineStock": 21,
       "likeCount": 20,
       "flags": {
         "mdChoice": true,
@@ -5357,7 +5357,7 @@
     }
   },
   "yako-knowledge-5": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "yako-knowledge-5",
     "title": "빨간내복야코 어린이 상식 5",
     "isbn": "9791173577598",
@@ -5578,7 +5578,7 @@
         }
       ],
       "storeStockTotal": 60,
-      "onlineStock": 3,
+      "onlineStock": 2,
       "likeCount": 25,
       "flags": {
         "mdChoice": true,
@@ -5778,7 +5778,7 @@
     }
   },
   "yako-knowledge-6": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "yako-knowledge-6",
     "title": "빨간내복야코 어린이 상식 6",
     "isbn": "9791173579073",
@@ -5949,7 +5949,7 @@
         },
         {
           "name": "광주상무점",
-          "stock": 4,
+          "stock": 3,
           "address": "광주광역시 서구 상무중앙로 58, 광주 타임스타워 3층"
         },
         {
@@ -6003,8 +6003,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 86,
-      "onlineStock": 39,
+      "storeStockTotal": 85,
+      "onlineStock": 35,
       "likeCount": 16,
       "flags": {
         "mdChoice": true,
@@ -6204,7 +6204,7 @@
     }
   },
   "human-report-20": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "human-report-20",
     "title": "정재승의 인간 탐구 보고서 20",
     "isbn": "9788950983529",
@@ -6225,7 +6225,7 @@
         }
       ],
       "overallRankSource": "weeklyBest API",
-      "reviewCount": 30,
+      "reviewCount": 31,
       "reviewScore": 9.8,
       "stores": [
         {
@@ -6235,7 +6235,7 @@
         },
         {
           "name": "강남점",
-          "stock": 11,
+          "stock": 10,
           "address": "서울특별시 서초구 강남대로 465, 교보타워 지하 1~지하 2층"
         },
         {
@@ -6255,7 +6255,7 @@
         },
         {
           "name": "동대문점",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 중구 장충단로13길 20, 현대시티아울렛 지하 1층"
         },
         {
@@ -6305,7 +6305,7 @@
         },
         {
           "name": "잠실점",
-          "stock": 11,
+          "stock": 9,
           "address": "서울특별시 송파구 올림픽로 269, 롯데 캐슬프라자 지하 1층"
         },
         {
@@ -6365,7 +6365,7 @@
         },
         {
           "name": "판교점",
-          "stock": 15,
+          "stock": 14,
           "address": "경기도 성남시 분당구 판교역로146번길 20, 현대백화점 지하 2층"
         },
         {
@@ -6430,12 +6430,12 @@
         },
         {
           "name": "칠곡점",
-          "stock": 5,
+          "stock": 4,
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 250,
-      "onlineStock": 126,
+      "storeStockTotal": 244,
+      "onlineStock": 121,
       "likeCount": 24,
       "flags": {
         "mdChoice": true,
@@ -6498,13 +6498,13 @@
         }
       ],
       "reviewStats": {
-        "whlRevwCont": 30,
-        "buyRevwNumc": 23,
+        "whlRevwCont": 31,
+        "buyRevwNumc": 24,
         "revwRvgrAvg": 9.8,
         "revwRvgrNumc1": 0,
         "revwRvgrNumc2": 1,
         "revwRvgrNumc3": 1,
-        "revwRvgrNumc4": 27
+        "revwRvgrNumc4": 28
       },
       "overallRankStatus": "explicit_source",
       "childrenRankStatus": "not_verified",
@@ -6635,7 +6635,7 @@
     }
   },
   "future-science-4": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "future-science-4",
     "title": "장동선의 미래 과학 프로젝트 4",
     "isbn": "9791173576300",
@@ -6741,7 +6741,7 @@
         },
         {
           "name": "합정점",
-          "stock": 1,
+          "stock": 0,
           "address": "서울특별시 마포구 월드컵로3길 14 딜라이트스퀘어 2차(지하 1층), 1차(지하 2층)"
         },
         {
@@ -6855,8 +6855,8 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 63,
-      "onlineStock": 22,
+      "storeStockTotal": 62,
+      "onlineStock": 20,
       "likeCount": 5,
       "flags": {
         "mdChoice": true,
@@ -6966,7 +6966,7 @@
     }
   },
   "human-body-3": {
-    "t": "2026-12-27T15:31:33+09:00",
+    "t": "2026-12-27T22:57:51+09:00",
     "book": "human-body-3",
     "title": "법의학자 유성호의 인체 탐구 프로젝트 3",
     "isbn": "9791173578649",
@@ -7172,7 +7172,7 @@
         },
         {
           "name": "전주점",
-          "stock": 1,
+          "stock": 0,
           "address": "전북 전주시 완산구 전주객사4길 24-47, NC웨이브 B관 지하 1층"
         },
         {
@@ -7191,9 +7191,9 @@
           "address": "대구광역시 북구 동암로 104, 3층"
         }
       ],
-      "storeStockTotal": 74,
-      "onlineStock": 54,
-      "likeCount": 14,
+      "storeStockTotal": 73,
+      "onlineStock": 51,
+      "likeCount": 13,
       "flags": {
         "mdChoice": true,
         "soldout": false,
