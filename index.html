@@ -182,7 +182,9 @@ function filteredBooks(){
 }
 function renderBookList(){
   const sel=selected();
-  $('#bookList').innerHTML=filteredBooks().map(b=>`
+  const visible=filteredBooks();
+  if(!visible.length){$('#bookList').innerHTML='<div class="empty" role="status">조건에 맞는 도서가 없습니다.</div>';return;}
+  $('#bookList').innerHTML=visible.map(b=>`
     <button class="book-row ${sel?.id===b.id?'active':''}" data-id="${esc(b.id)}">
       <img class="book-cover" src="${cover(b)}" onerror="this.style.visibility='hidden'">
       <div><div class="book-title">${favorites.has(String(b.id))?"★ ":""}${esc(b.title)}</div><div class="book-pub">아울북</div></div><div class="chev">›</div>
